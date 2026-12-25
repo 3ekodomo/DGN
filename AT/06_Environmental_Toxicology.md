@@ -68,6 +68,14 @@ flowchart LR
 ```
 
 ### Classical Shlokas
+* **जनपदोद्ध्वंस चिकित्सा सूत्र (*चरक संहिता, विमानस्थान ३/१३*):**
+  > **सत्यं भूतदया दानं बलिकर्मार्चनानि च ।**
+  > **मन्त्रौषधिप्रयोगश्च रसायनविधिस्तथा ॥**
+  * *Meaning:* Truthfulness, compassion toward living beings, charity, prayers, *Mantra*, *Aushadhi* (anti-toxic herbs), and **Rasayana** therapy are the supreme measures to survive *Janapadoddhvamsa* (epidemics/environmental disasters).
+* **विषाक्त वायु लक्षण (*सु. क. ३/१६*):**
+  > **धूम्रं दिशः प्रजायन्ते पतन्ति च विहङ्गमाः ।**
+  > **कासश्वासशिरोरुग्भिर्मोहश्चापि प्रजायते ॥**
+  * *Meaning:* Poisoned air makes the sky hazy/smoky, causes birds to fall from the sky, and induces cough, dyspnoea, headache, and confusion.
 * **विषाक्त जल लक्षण (*सु. क. ३/१८*):**
   > **पिच्छिलं फेनिलं सान्द्रं दुर्गन्धं कलुषं तथा ।**
   > **मत्स्यमण्डूकमरणं दुष्टं तोयं विभावयेत् ॥**
@@ -75,6 +83,10 @@ flowchart LR
 * **जल शुद्धीकरण (*सु. सू. ४५/१२*):**
   > **कतकगोमेदकबिसग्रन्थिमुक्तामणिभिरवसादनं, वस्त्रेण स्रावणं च ॥**
   * *Meaning:* Contaminated water is purified by sedimentation with *Kataka* (*Strychnos potatorum*), *Gomedaka*, lotus root, or pearls, and filtration through clean cloth.
+* **विषाक्त भूमि लक्षण (*सु. क. ३/२०*):**
+  > **विवर्णा कर्कशा रूक्षा भूमिश्च सविषा भवेत् ।**
+  > **तस्यां शस्यं न रोहेत् तु स्पर्शात् कण्ड्वादि जायते ॥**
+  * *Meaning:* Poisoned soil turns discoloured, rough, and dry; crops fail to grow, and skin contact produces itching, blisters, and oedema.
 
 ---
 

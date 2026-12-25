@@ -101,6 +101,14 @@ flowchart LR
 > **शीतलं स्तब्धगात्रं च विवर्णं गन्धवत् तथा ॥**
 * *Meaning:* Upon the departure of *Prana*, the body becomes insensible, cold (*Algor mortis*), stiff (*Rigor mortis*), discoloured (*Livor mortis*), and foul-smelling (*Putrefaction*).
 
+### High-Yield 5-Mark Comparison Tables
+1. **Rigor Mortis vs. Cadaveric Spasm:**
+   * *Rigor Mortis:* Delayed onset (1–2 hrs), affects **all muscles** (voluntary + involuntary), moderate force required to break, caused by ATP depletion.
+   * *Cadaveric Spasm:* **Instantaneous** (at moment of death), affects **only a group of voluntary muscles** in action (e.g., hand clutching weapon/weeds), **cannot be simulated**, great force needed to break.
+2. **Post-Mortem Staining (Livor Mortis) vs. Bruise (Contusion):**
+   * *Livor Mortis:* Strictly on **dependent parts**, uniform colour, **blanches on pressure** (before fixation), **no swelling/abrasion**, blood washes away on incision.
+   * *Bruise:* **Anywhere** on body, colour changes with age, **does not blanch**, **swelling present**, extravasated clotted blood **cannot be washed away**.
+
 ---
 
 ## 6. PYQ Corner & High-Yield MCQ Points

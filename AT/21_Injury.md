@@ -108,6 +108,10 @@ flowchart TD
 > **घृष्टमाहुस्तथा षष्ठं तेषां वक्ष्यामि लक्षणम् ॥**
 * *Meaning:* *Chinna* (incised), *Bhinna* (perforating), *Viddha* (punctured/stab), *Kshata* (lacerated), *Pichchita* (crushed), and *Ghrishta* (abraded) are the six classical types of traumatic wounds (*Sadyovrana*).
 
+### Ante-Mortem vs. Post-Mortem Wounds (5-Mark Booster)
+* **Ante-Mortem:** **Everted, gaping margins**, **profuse haemorrhage** with **firmly clotted blood** infiltrating tissues, **vital reaction** (inflammation, pus, granulation).
+* **Post-Mortem:** Margins do not gape, **no/minimal venous oozing**, no clotting, **no vital reaction**.
+
 ---
 
 ## 7. PYQ Corner & High-Yield MCQ Points

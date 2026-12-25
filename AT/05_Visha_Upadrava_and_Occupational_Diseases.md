@@ -92,10 +92,20 @@ flowchart TD
     OX --> ED["Endocrine Disruptors (BPA, DDT)<br/>PCOS, शुक्रक्षय, Thyroid Dysfunction"]
 ```
 
-### Classical Shloka — *विषोपद्रव चिकित्सा* (*सुश्रुत कल्पस्थान ५*)
-> **विषोपद्रवयुक्तानां दोषाणां शमनं हितम् ।**
-> **हृदयावरणं नित्यं विषघ्नांश्च प्रयोजयेत् ॥**
-* *Meaning:* In patients afflicted with *Visha Upadrava*, *Dosha-shaman* therapy tailored to the aggravated *Dosha*, continuous *Hridayavarana*, and *Vishaghna* formulations should be administered.
+### Classical Shlokas
+* **विषोपद्रव चिकित्सा (*सुश्रुत कल्पस्थान ५*):**
+  > **विषोपद्रवयुक्तानां दोषाणां शमनं हितम् ।**
+  > **हृदयावरणं नित्यं विषघ्नांश्च प्रयोजयेत् ॥**
+  * *Meaning:* In patients afflicted with *Visha Upadrava*, *Dosha-shaman* therapy tailored to the aggravated *Dosha*, continuous *Hridayavarana*, and *Vishaghna* formulations should be administered.
+* **शीतपित्त–कोठ निदान एवं लक्षण (*माधव निदान ५०/१–३*):**
+  > **शीतमारुतसंस्पर्शात् प्रदुष्टौ कफमारुतौ ।**
+  > **पित्तेन सह सम्भूय बहिरन्तर्विसर्पतः ॥**
+  > **वरटीदष्टसंस्थानः शोथः सञ्जायते बहिः ।**
+  * *Meaning:* Due to exposure to cold wind or allergens (*Asatmya/Visha*), aggravated *Kapha* and *Vata* combine with *Pitta* to produce wasp-sting-like wheals (*कोठ/शीतपित्त*) with intense itching and burning.
+
+### Key Drug-Induced Toxicity Protocols (5-Mark Booster)
+* **Paracetamol Overdose (>150 mg/kg or >7.5 g):** Metabolized to toxic **NAPQI** → depletes hepatic glutathione → centrilobular necrosis. **Antidote:** **N-Acetylcysteine (NAC)** (IV 150 mg/kg over 1 hr, then 50 mg/kg over 4 hrs, then 100 mg/kg over 16 hrs).
+* **Anti-Tubercular Therapy (ATT) Hepatotoxicity:** Caused by Isoniazid, Rifampicin, Pyrazinamide → stop hepatotoxic drugs, monitor LFTs, switch to non-hepatotoxic regimen (Streptomycin + Ethambutol), and support with *Bhumyamalaki, Kutaki, Arogyavardhini Vati*.
 
 ---
 

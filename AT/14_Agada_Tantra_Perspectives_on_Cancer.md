@@ -69,6 +69,11 @@ flowchart TD
     AR --> RX3["Chemo/Radio Toxicity Relief: बिल्वादि & दूषीविषारी अगद"]
 ```
 
+### Classical Shloka — *अर्बुद एवं ग्रन्थि चिकित्सा* (*सुश्रुत संहिता, चिकित्सास्थान १८*)
+> **अर्बुदानां प्रशमनं शोधनं रसायनं तथा ।**
+> **दोषघ्नं च प्रयुञ्जीत विषघ्नं बलवर्धनम् ॥**
+* *Meaning:* Management of *Arbuda* requires *Shodhana* (detoxification), *Dosha*-pacifying therapy, *Vishaghna* (anti-toxic) herbs, and *Rasayana* (immunomodulation) to restore *Ojas* and strength.
+
 ---
 
 ## 5. PYQ Corner

@@ -134,9 +134,16 @@ flowchart LR
 ```
 
 ### Classical Shlokas (*सुश्रुत संहिता, कल्पस्थान*)
+* **सर्प पञ्चविध जाति (*सु. क. ४/१०*):**
+  > **दर्वीकरा मण्डलिनो राजिमन्तस्तथैव च ।**
+  > **निर्विषा वैकरञ्जाश्च पञ्चधा सर्पजातयः ॥**
 * **सर्पदंष्ट्र प्रकार (*सु. क. ४/२१–२२*):**
   > **सर्पितं रदितं चैव निर्विषं सर्पाङ्गहतम् ।**
   > **चतुर्विधं तु दंष्ट्रं स्यात् सर्पाणां भिषजां मतम् ॥**
+* **दर्वीकर एवं मण्डली विशेष लक्षण (*सु. क. ४/३९–४०*):**
+  > **दर्वीकरविषे वातः प्रकुप्यति विशेषतः ।**
+  > **मण्डलिनां तु पित्तं स्यात् कफो राजिमतां तथा ॥**
+  * *Meaning:* *Darveekara* venom predominantly aggravates *Vata*, *Mandali* aggravates *Pitta*, and *Rajimanta* aggravates *Kapha*.
 * **जलसन्त्रास (Hydrophobia in Alarka Visha — *सु. क. ७/४८*):**
   > **स दष्टः सहसा त्रस्येत् जलं दृष्ट्वा शब्दं श्रुत्वा च ।**
   > **स जलसन्त्रास इति ज्ञेयोऽसाध्यः सर्वथा भिषजा ॥**
@@ -144,6 +151,10 @@ flowchart LR
 * **कीट संख्या (*सु. क. ८/४–७*):**
   > **सप्तषष्टिः कीटाः स्युः वातपित्तकफसन्निपातात्मकाः ।**
   > **अष्टादश वातिकाः, चतुर्विंशतिः पैत्तिकाः, त्रयोदश श्लैष्मिकाः, द्वादश सान्निपातिकाः ॥**
+
+### ASV Anaphylaxis & Reaction Management (5-Mark / Clinical Must-Know)
+* **Early Anaphylactic Reaction (10–180 min):** Urticaria, itching, bronchospasm, hypotension → **Stop ASV temporarily**, give **Adrenaline 0.5 mg (1:1000) IM** (anterolateral thigh), **Hydrocortisone 100 mg IV**, **Chlorpheniramine 10 mg IV**; resume ASV slowly once stabilized.
+* **Late (Serum Sickness, 5–24 days):** Fever, arthralgia, lymphadenopathy → Oral Prednisolone + Antihistamines.
 
 ---
 

@@ -88,6 +88,13 @@ flowchart TD
   > **मद्येनैव मद्यजं विषं हन्ति भिषग्वरः ।**
   > **पादांशिकक्रमेणैव त्याजयेन्मद्यमात्मवान् ॥**
   * *Meaning:* Alcohol-induced toxicity is counteracted by medicated/diluted *Madya* itself, followed by gradual tapering (*पादांशिक क्रम*).
+* **मदात्यय सामान्य लक्षण (*च. चि. २४/९०*):**
+  > **शरीरदुःखं बलवत् सम्मोहो हृदयव्यथा ।**
+  > **अरुचिः प्रतता तृष्णा ज्वरः शीतोग्र एव च ॥**
+  * *Meaning:* Severe bodyache, profound confusion, precordial distress, anorexia, continuous thirst, and fever with chills/heat are the general symptoms of *Madatyaya*.
+* **ध्वंसक एवं विक्षय (Chronic Alcohol Withdrawal — *च. चि. २४/२०१–२०४*):**
+  * **ध्वंसक (Dhvamsaka):** *श्लेष्मप्रसेक, कण्ठ-आस्य शोष, शब्दासहिष्णुता* (hyperacusis), *तन्द्रा, निद्रातियोग* (occurs when a chronic drinker suddenly stops alcohol and restarts/takes excess).
+  * **विक्षय (Vikshaya):** *हृत्-कण्ठ रोग, सम्मोह, छर्दि, अङ्गरुजा, ज्वर, तृष्णा, कास, शिरोभ्रम* (correlates with **Delirium Tremens**).
 * **अष्टाङ्ग लवण चूर्ण (*च. चि. २४/१७९*):** *सौवर्चल, सैन्धव, विड, सामुद्र, औद्भिद लवण + धान्यक, अम्लवेतस, मरिच, जीरक, त्रिकटु* — drug of choice in *Kapha-Sannipataja Madatyaya* and *Agnimandya*.
 
 ---

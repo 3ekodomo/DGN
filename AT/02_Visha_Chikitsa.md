@@ -162,6 +162,29 @@ flowchart LR
   > **दष्टमात्रस्य जन्तुभिः बध्नीयादरिष्टां ततः ।**
   > **दंशादूर्ध्वं चतुरङ्गुलं नातिगाढं न शिथिलम् ॥**
   * *Meaning:* Immediately after a bite, tie *Arishta Bandhana* **4 Angula above** the bite site — neither too tight (causing necrosis) nor too loose (allowing venom spread).
+* **रक्तमोक्षण एवं संज्ञाप्रस्थापन (*च. चि. २३/३८–४०*):**
+  > **रक्तमोक्षणमाशु स्यात् प्रदुष्टे शोणिते सति ।**
+  > **संज्ञाप्रस्थापनं कार्यं नस्याञ्जनविरेचनैः ॥**
+  * *Meaning:* When blood is vitiated by poison, immediate *Raktamokshana* (*Siravedha / Jalauka*) should be performed; in unconsciousness, *Sanjna Prasthapana* via *Nasya, Anjana,* and *Virechana* is indicated.
+
+### Specific Poison–Antidote Master Table (High-Yield for 10-Mark & MCQ)
+| Poison | Specific Antidote (Modern) | Ayurvedic *Prativisha / Yoga* |
+| :--- | :--- | :--- |
+| **Organophosphorus (OPC)** | **Atropine + Pralidoxime (PAM)** | *बिल्वादि अगद*, *वमन* |
+| **Opioids (*Ahiphena*)** | **Naloxone** | *हिङ्गु, शुण्ठी, गोघृत* |
+| **Dhattura / Belladonna** | **Physostigmine** | *वार्ताक / गोदुग्ध-घृत*, *ब्राह्मी* |
+| **Paracetamol** | **N-Acetylcysteine (NAC)** | *भूम्यामलकी, गुडूची, कटुकी* |
+| **Arsenic / Mercury / Gold** | **BAL (Dimercaprol) / DMSA** | *टङ्कण + मधु* (As); *गन्धक* (Hg) |
+| **Lead** | **Calcium Disodium EDTA + BAL** | *स्वर्णमाक्षिक, हंसपादी* |
+| **Copper / Wilson's** | **D-Penicillamine** / 1% $K_4[Fe(CN)_6]$ | *धान्याक + शर्करा, आमलकी* |
+| **Iron** | **Desferrioxamine** | *आमलकी, गोदुग्ध* |
+| **Cyanide** | **Amyl Nitrite + Na Nitrite + Na Thiosulphate / Hydroxocobalamin** | *मृतसञ्जीवनी अगद* |
+| **Carbon Monoxide** | **100% Oxygen / Hyperbaric $O_2$** | *प्राणायाम, शुद्ध वायु* |
+| **Oxalic Acid** | **IV Calcium Gluconate** | *सुधा जल, दुग्ध* |
+| **Methanol / Ethylene Glycol** | **Fomepizole / Ethanol** | *द्राक्षा-खर्जूर पानक* |
+| **Benzodiazepines** | **Flumazenil** | *तीक्ष्ण नस्य, वचा* |
+| **Beta-blockers** | **Glucagon** | *अर्जुन, हृदयावरण* |
+| **Warfarin** | **Vitamin K (Phytonadione) + FFP** | *दूर्वा, लोध्र, रक्तावस्थापन* |
 
 ### Viscera Preservation in Fatal Poisoning (5-Mark / Practical High-Yield)
 | Sample / Bottle | Contents Preserved | Preservative Used |

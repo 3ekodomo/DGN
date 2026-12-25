@@ -82,9 +82,17 @@ flowchart LR
 ```
 
 ### Additional Classical Shlokas
+* **बिल्वादि अगद फलश्रुति (*अ. हृ. उ. ३६/८५–८६*):**
+  > **भुजङ्गलूतोन्दुरुवृश्चिकानां विषूचिकाजीर्णगरज्वराणाम् ।**
+  > **आर्तान् नरान् भूतविषार्दितांश्च स्वस्थीकरोत्यञ्जनपाननस्यैः ॥**
+  * *Meaning:* Administered as *Anjana, Pana,* or *Nasya*, *Bilwadi Agada* cures bites of snakes, spiders, rats, scorpions, as well as *Visuchika*, indigestion, *Garavisha*, fever, and psychological afflictions.
 * **दशाङ्ग अगद (*अ. हृ. उ. ३७/२७–२८*):**
   > **वचा हिङ्गु विडङ्गानि सैन्धवं गजपिप्पली ।**
   > **पाठा प्रतिविषा व्योषं कीटदष्टे दशाङ्गकः ॥**
+* **पञ्चशिरीष अगद (*च. चि. २३/२१८*):**
+  > **शिरीषपुष्पस्वरसः पत्रमूलफलत्वचाम् ।**
+  > **पञ्चशिरीषको नाम्ना सर्वविषविनाशनः ॥**
+  * *Meaning:* The five parts (*पञ्चाङ्ग* — flower, leaf, root, fruit, bark) of *Shireesha* constitute *Panchashirisha Agada*, which destroys all poisons.
 * **अग्र्य विषघ्न द्रव्य (*च. सू. २५/४०*):**
   > **शिरीषो विषघ्नानाम् ॥**
   * *Meaning:* *Shireesha* (*Albizia lebbeck*) is the foremost among all *Vishaghna* (anti-toxic) herbs.

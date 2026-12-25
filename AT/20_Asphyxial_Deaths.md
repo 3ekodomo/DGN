@@ -91,6 +91,15 @@ flowchart TD
     MA --> DR["Drowning<br/>Fine persistent froth, Emphysema aquosum,<br/>Diatom Test +ve in bone marrow"]
 ```
 
+### Freshwater vs. Saltwater Drowning (5-Mark Classic!)
+| Feature | Freshwater Drowning | Saltwater (Marine) Drowning |
+| :--- | :--- | :--- |
+| **Osmolality** | **Hypotonic** (draws into blood) | **Hypertonic** (draws fluid into alveoli) |
+| **Blood Volume** | **Hypervolaemia** & Haemodilution | **Hypovolaemia** & Haemoconcentration |
+| **Electrolytes** | **Hyperkalaemia**, Hyponatraemia | Hypernatraemia, Hypermagnesaemia |
+| **RBCs** | **Haemolysis** | No haemolysis |
+| **Fatal Period** | **4–5 minutes** (Ventricular fibrillation) | **8–12 minutes** (Pulmonary oedema) |
+
 ---
 
 ## 7. PYQ Corner & High-Yield MCQ Points

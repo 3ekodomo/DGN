@@ -134,6 +134,10 @@ flowchart LR
 ```
 
 ### Additional Classical Shlokas
+* **सविष अन्न लक्षण (*सु. क. १/२८*):**
+  > **क्लिन्नमन्नं विषोपेतं चिरं पच्यते शीतलम् ।**
+  > **मयूरकण्ठवर्णाभं विवर्णं पूतिगन्धिकम् ॥**
+  * *Meaning:* Poisoned cooked food becomes soggy, takes long to cook, cools quickly, shows iridescent peacock-neck colours, discolouration, and emits a foul odour.
 * **प्राणी परीक्षा (*सु. क. १/२९–३०*):**
   > **चकोरस्य विरागं तु दृष्ट्वा चक्षुषी सविषेऽन्ने ।**
   > **हंसः स्खलति गच्छन् वै भृङ्गराजश्च कूजति ॥**
@@ -142,6 +146,10 @@ flowchart LR
   > **षण्ड्यान्ध्यविसर्पकोदरविस्फोटकोन्मादभगन्दराणाम् ।**
   > **मूर्च्छामदाध्मानगलग्रहाणां पाण्ड्वामयस्यामविषस्य चैव ॥**
   * *Meaning:* *Viruddha Ahara* causes impotency, blindness, erysipelas, ascites, blisters, insanity, fistula-in-ano, syncope, intoxication, flatulence, *Galagraha*, anaemia, and *Amavisha*.
+* **विरुद्ध आहार अपवाद (Exceptions when Viruddha does NOT harm — *च. सू. २६/१०५–१०६*):**
+  > **व्यायामस्निग्धदीप्ताग्निवयस्थबलशालिनाम् ।**
+  > **विरोध्यपि न पीडायै सात्म्यमल्पं च भोजनम् ॥**
+  * *Meaning:* Regular exercise (*व्यायाम*), unctuousness (*स्निग्ध*), strong digestive fire (*दीप्ताग्नि*), youth (*वयस्थ*), physical strength (*बल*), habituation (*सात्म्य*), and small quantity (*अल्प*) protect against the ill-effects of *Viruddha Ahara*.
 
 ---
 

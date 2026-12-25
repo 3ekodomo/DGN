@@ -103,6 +103,17 @@ flowchart TD
     ID --> MD["Molecular & Forensic<br/>DNA Profiling (STRs), Superimposition"]
 ```
 
+### Medico-Legal Importance of Age in India (5-Mark / MCQ High-Yield)
+| Age | Legal Significance |
+| :--- | :--- |
+| **< 7 years** | **Absolute criminal immunity** (*Doli incapax* — Sec. 82 IPC / Sec. 20 BNS) |
+| **7–12 years** | Criminal responsibility depends on maturity of understanding (*Sec. 83 IPC / 21 BNS*) |
+| **12 years** | Valid **consent for general physical examination** (Sec. 90 IPC) |
+| **14 years** | Minimum age for **employment** (Child Labour Act) |
+| **16–18 years** | Juvenile Justice Act (**<18 yrs = Juvenile**; 16–18 yrs tried as adult for heinous crimes) |
+| **18 years** | **Age of majority**, valid consent for **surgery/sexual intercourse**, voting, driving, **marriage (female)** |
+| **21 years** | **Marriage (male)** |
+
 ---
 
 ## 7. PYQ Corner & High-Yield MCQ Points

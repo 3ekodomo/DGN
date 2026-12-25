@@ -66,10 +66,15 @@ flowchart TD
     M2 --> M3["3. Systemic: रक्तमोक्षण (जलौका) + दूषीविषारी अगद"]
 ```
 
-### Classical Shloka — *अभ्यङ्गादि विष लक्षण* (*अ. हृ. सू. ७/२२–२३*)
-> **अभ्यङ्गे स्फोटपाकौ च कण्डूदाहौ विवर्णता ।**
-> **स्वेदः श्वयथुमांसादौ पादुकाभरणेषु च ॥**
-* *Meaning:* Application of poisoned oil (*अभ्यङ्ग*) or wearing poisoned footwear/ornaments (*पादुका/आभरण*) produces blisters, suppuration, itching, burning, discolouration, sweating, and local oedema.
+### Classical Shlokas (*सु. क. १*, *अ. हृ. सू. ७*)
+* **अभ्यङ्गादि विष लक्षण (*अ. हृ. सू. ७/२२–२३*):**
+  > **अभ्यङ्गे स्फोटपाकौ च कण्डूदाहौ विवर्णता ।**
+  > **स्वेदः श्वयथुमांसादौ पादुकाभरणेषु च ॥**
+  * *Meaning:* Application of poisoned oil (*अभ्यङ्ग*) or wearing poisoned footwear/ornaments (*पादुका/आभरण*) produces blisters, suppuration, itching, burning, discolouration, sweating, and local oedema.
+* **अञ्जन एवं वस्त्र विष चिकित्सा (*सु. क. १/४२–४४*):**
+  > **चन्दनं पद्मकं कुष्ठं हरिद्रे द्वे तथोत्पलम् ।**
+  > **एतैर्लेपः प्रशस्तः स्यादभ्यङ्गादिविकारिणाम् ॥**
+  * *Meaning:* Topical paste (*प्रलेप*) of *Chandana, Padmaka, Kushtha, Haridra, Daruharidra,* and *Utpala* is highly effective in skin lesions caused by poisoned oils, pastes, clothes, and ornaments.
 
 ---
 

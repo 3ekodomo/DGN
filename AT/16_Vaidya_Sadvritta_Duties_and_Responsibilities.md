@@ -111,6 +111,16 @@ flowchart TD
 > **प्रकृतिस्थेषु भूतेषु वैद्यवृत्तिश्चतुर्विधा ॥**
 * *Meaning:* Friendliness toward all, compassion toward the sick (*आर्त*), joy in treating curable cases, and equanimity (*उपेक्षा*) toward terminal/incurable cases constitute the fourfold ethical conduct of a physician.
 
+### Charaka Oath (*चरक संहिता, विमानस्थान ८/१३*)
+> **न कस्यचिद् द्वेष्यः स्यां न च कस्यचिद् अहितं चिन्तयेयम् ।**
+> **सर्वात्मना चातुराणामारोग्याय प्रयतेय ॥**
+* *Meaning:* A physician must harbour no malice toward anyone, never wish harm to any patient, and strive wholeheartedly for the health of the sick without greed or breach of confidentiality.
+
+### Exceptions Where Consent Is NOT Required
+1. **Medical Emergency:** Unconscious/critical patient where delay endangers life (**Sec. 92 IPC**).
+2. **Court-Ordered Examination:** Accused in criminal case (**Sec. 53 / 53A CrPC**).
+3. **Notifiable Diseases / Public Health:** Quarantine/immunization during epidemics.
+
 ---
 
 ## 8. PYQ Corner & High-Yield MCQ Points

@@ -126,6 +126,14 @@ flowchart TD
 ```
 
 ### Additional Classical Shlokas
+* **दूषीविष पूर्वरूप (*सु. क. २/२७*):**
+  > **निद्रा गुरुत्वं च विजृम्भणं च विश्लेषहर्षावथवाङ्गमर्दः ।**
+  > **ततः करोत्यन्नमदाविपाकौ ततोऽरोचकमण्डलकोठमोहान् ॥**
+  * *Meaning:* Excessive sleep, heaviness, yawning, looseness of joints, horripilation, and bodyache are the prodromal symptoms (*पूर्वरूप*) of *Dooshivisha*, followed by *Annamada, Avipaka, Arochaka, Mandala, Kotha,* and *Moha*.
+* **दूषीविष साध्यासाध्यता (*सु. क. २/३३*):**
+  > **साध्यमात्मवतः सद्यो याप्यं संवत्सरोत्थितम् ।**
+  > **दूषीविषमसाध्यं तु क्षीणस्याहितसेविनः ॥**
+  * *Meaning:* *Dooshivisha* of recent origin in a self-controlled patient is *Sadhya* (curable); one-year-old is *Yapya* (palliable); and in an emaciated patient indulging in unwholesome diet, it is *Asadhya* (incurable).
 * **हेम प्राशन in गरविष (*अ. हृ. उ. ३५/५४*):**
   > **शुद्धे हृदि ततः शाणं हेमचूर्णस्य दापयेत् ।**
   > **हेम सर्वविषघ्नं हि गरं हन्ति विशेषतः ॥**
@@ -135,6 +143,7 @@ flowchart TD
   > **कुटन्नटं नतं कुष्ठं यष्टीचन्दनगैरिकम् ॥**
   > **क्षौद्रेण युक्तं तच्चूर्णं दूषीविषमपोहति ॥**
   * *Meaning:* Fine powder of *Pippali, Dhyamaka, Jatamansi, Lodhra, Ela, Suvarchika, Kutannata, Tagara, Kushtha, Yashtimadhu, Chandana,* and *Gairika* mixed with **Madhu (honey)** completely eradicates *Dooshivisha*.
+* **अमृत घृत (*च. चि. २३/२४२*):** *शिरीष, अङ्कोल, अमृता, वचा, हरीतकी, पिप्पली* processed in *गोघृत* — potent formulation for *Garavisha* and *Dooshivisha* (*पाण्डु, उदर, श्वास*).
 
 ---
 

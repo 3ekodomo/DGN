@@ -121,10 +121,23 @@ flowchart LR
 | **Specific Antidote / Chelator** | Freshly prepared Ferric hydroxide; **BAL / DMSA** | $MgSO_4$ lavage; **EDTA + BAL** | Egg white/milk; **BAL / D-Penicillamine** | 1% Potassium ferrocyanide; **D-Penicillamine** |
 | **Ayurvedic Prativisha** | *टङ्कण + मधु*, *दूर्वा स्वरस* | *स्वर्णमाक्षिक*, *हंसपादी* | **गन्धक** (*गन्धकः पारदविषनाशनः*) | *धान्याक + शर्करा*, *आमलकी* |
 
-### Classical Shloka — *पारद विषनाशन* (*रसशास्त्र*)
-> **गन्धकः पारदस्यैव विषं हन्ति न संशयः ।**
-> **ताम्बूलपत्ररसश्चैव दुग्धं घृतसमन्वितम् ॥**
-* *Meaning:* *Gandhaka* (Sulphur), *Tambula* leaf juice, and milk mixed with ghee undoubtedly destroy *Parada* (Mercury) toxicity.
+### Classical Shlokas (*रसशास्त्र*)
+* **पारद विषनाशन (*रसशास्त्र*):**
+  > **गन्धकः पारदस्यैव विषं हन्ति न संशयः ।**
+  > **ताम्बूलपत्ररसश्चैव दुग्धं घृतसमन्वितम् ॥**
+  * *Meaning:* *Gandhaka* (Sulphur), *Tambula* leaf juice, and milk mixed with ghee undoubtedly destroy *Parada* (Mercury) toxicity.
+* **ताम्र अष्टमहादोषाः (*रसरत्नसमुच्चय ५/४४*):**
+  > **भ्रमो मूर्च्छा विदाहश्च स्वेदक्लेदवमिस्तथा ।**
+  > **अरुचिश्चित्तसन्तापो दोषास्ताम्रस्य कीर्तिताः ॥**
+  * *Meaning:* Unpurified *Tamra* causes 8 major toxicities (*अष्टमहादोषाः*): giddiness (*भ्रम*), syncope (*मूर्च्छा*), burning (*विदाह*), sweating (*स्वेद*), clamminess (*क्लेद*), vomiting (*वमि*), anorexia (*अरुचि*), and mental distress (*चित्तसन्ताप*).
+
+### Confirmatory Toxicological & Lab Tests (10-Mark Booster)
+| Metal | Key Screening & Confirmatory Tests |
+| :--- | :--- |
+| **Arsenic** | **Reinsch Test** (steel-grey/black deposit on copper foil); **Marsh Test** (arsine gas mirror); **Gutzeit Test**; **AAS / NAA** (hair & nails) |
+| **Lead** | Blood Lead Level (**BLL >10–25 µg/dL**); **Punctate basophilia** on peripheral smear; **Elevated Urinary $\delta$-ALA & Coproporphyrin III**; X-ray **Lead lines** at metaphyses |
+| **Mercury** | **Reinsch Test** (silvery deposit on copper foil); Urinary Hg; Slit-lamp **Mercuria lentis** |
+| **Copper** | Vomitus + $NH_4OH$ → **deep azure blue**; Serum Ceruloplasmin; Slit-lamp **KF ring** |
 
 ---
 

@@ -91,6 +91,15 @@ flowchart LR
     E2 --> E3["3. Re-Examination<br/>(Clarification only)"]
 ```
 
+### Dying Declaration vs. Dying Deposition (5-Mark Classic!)
+| Feature | Dying Declaration (Sec. 32 IEA / 26 BSA) | Dying Deposition |
+| :--- | :--- | :--- |
+| **Who Records** | Magistrate (or Doctor + 2 witnesses if urgent) | **Magistrate only** |
+| **Oath** | **NOT administered** | **Administered on oath** |
+| **Presence of Accused** | Not required | **Mandatory** (allows cross-examination) |
+| **Legal Value** | High, if corroborated; **invalid if person survives** | **Highest** (valid even if person survives, as prior testimony) |
+| **Use in India** | Commonly practised | Rarely practised in India |
+
 ---
 
 ## 6. PYQ Corner & High-Yield MCQ Points

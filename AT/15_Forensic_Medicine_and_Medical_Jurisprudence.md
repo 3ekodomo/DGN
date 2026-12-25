@@ -42,6 +42,17 @@ India's three foundational criminal laws were enacted in British India and recen
 
 ---
 
+## 3A. Visual Chart & Classical Reference
+
+### Chart 1: Old vs. New Criminal Laws in India (2023–24)
+| Law Domain | Old Act | New Sanhita (2023, w.e.f. 1 Jul 2024) | Key Medico-Legal Sections |
+| :--- | :--- | :--- | :--- |
+| **Substantive Criminal Law** | **IPC (1860)** | **Bharatiya Nyaya Sanhita (BNS)** | Criminal Negligence (`304A IPC` → `106 BNS`), Dowry Death (`304B` → `80`), Rape (`375` → `63`) |
+| **Criminal Procedure** | **CrPC (1973)** | **Bharatiya Nagarik Suraksha Sanhita (BNSS)** | Police Inquest (`174` → `194`), Magistrate Inquest (`176` → `196`), Duty to Inform (`39` → `33`) |
+| **Law of Evidence** | **IEA (1872)** | **Bharatiya Sakshya Adhiniyam (BSA)** | Dying Declaration (`32` → `26`), Expert Witness (`45` → `39`) |
+
+---
+
 ## 4. PYQ Corner & High-Yield MCQ Points
 * **SAQ:** Scope of *Vyavahara Ayurveda* *(Mar 2025 3011)*.
 * **MCQ:** **Sec. 304A IPC** deals with **Criminal negligence** *(Mar 2026 RS-7)*.

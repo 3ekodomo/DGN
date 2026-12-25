@@ -55,6 +55,24 @@ Describe the objectives, key provisions, and relevance to AYUSH practice of:
 
 ---
 
+## 2A. Visual Chart & Schedule E(1) Complete ASU Poison List
+
+### Chart 1: Key Medico-Legal & AYUSH Regulatory Acts
+```mermaid
+flowchart LR
+    ACT["Regulatory Acts in AYUSH"] --> D1["Drugs & Cosmetics Act 1940<br/>Schedule E(1): ASU Poisons<br/>Schedule T: GMP for ASU"]
+    ACT --> D2["NCISM Act 2020 & State Boards<br/>Registration & Ethics (BERISM)"]
+    ACT --> D3["Clinical Establishments Act 2010<br/>Registration & Emergency Stabilization"]
+    ACT --> D4["Medicare Violence Act 2008<br/>Cognizable, Non-bailable (3 yrs + ₹50k)"]
+```
+
+### Schedule E(1) — Poisonous Substances under ASU Systems (High-Yield for 5-Mark / MCQ)
+* **Ayurvedic Vegetable Origin (11):** *अहिफेन (Opium), अर्क (Calotropis), भल्लातक (Semecarpus), भङ्गा (Cannabis), धत्तूर (Datura), गुञ्जा (Abrus), जयपाल (Croton), करवीर (Nerium), लाङ्गली (Gloriosa), स्नुही (Euphorbia), विषतिन्दुक/कुपीलु (Strychnos), वत्सनाभ (Aconitum), सर्पविष (Snake venom)* (also *पारसीक यवानी, शृङ्गीविष*).
+* **Ayurvedic Mineral/Metallic Origin (8):** *गौरिपाषाण (Arsenic), हरिताल (Orpiment), मनःशिला (Realgar), पारद (Mercury), रसकर्पूर (Calomel), हिंगुल (Cinnabar), तुत्थ (Copper sulphate), नाग/सीसक (Lead)*.
+* **Mandatory Label:** *"Caution: To be taken under medical supervision"*.
+
+---
+
 ## 3. PYQ Corner & High-Yield MCQ Points
 * **SAQs:** Drugs & Cosmetics Act (**Schedule E(1)**); Medicare Violence Act; Clinical Establishments Act.
 * **MCQ:** **Schedule E(1)** of Drugs & Cosmetics Rules lists **Poisonous substances in Ayurveda, Siddha & Unani**; **Schedule T** is **GMP for ASU drugs**; **RPWD Act 2016** recognizes **21 disabilities** (including Acid Attack Victims).

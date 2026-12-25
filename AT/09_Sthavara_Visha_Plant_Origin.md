@@ -128,7 +128,7 @@ flowchart TD
     NP --> O["Somniferous (Miosis, Coma)<br/>अहिफेन — Antidote: Naloxone"]
 ```
 
-### Classical Shlokas (*रसतङ्गिणी २४* — Shodhana & Antidotes)
+### Classical Shlokas (*रसतङ्गिणी २४*, *भावप्रकाश*)
 * **वत्सनाभ प्रतिविष (*रसतङ्गिणी २४/५६*):**
   > **वत्सनाभविषे जाते टङ्कणं मधुना लिहेत् ।**
   > **अथवा घृतपानेन तद्विषं शाम्यति ध्रुवम् ॥**
@@ -136,6 +136,21 @@ flowchart TD
 * **कुपीलु शोधन (*रसतङ्गिणी २४/१६८*):**
   > **गोमूत्रे सप्तरात्रं तु स्थापयित्वा विषतिन्दुकम् ।**
   > **गोधूल्यां दोलिकायन्त्रे पाचयित्वा विशुध्यति ॥**
+* **भल्लातक विष एवं शमन (*रसतङ्गिणी २४/४७८*):**
+  > **भल्लातकविषे जाते नारिकेलोदकं पिबेत् ।**
+  > **नारिकेलस्य तैलेन लेपनं च प्रशस्यते ॥**
+  * *Meaning:* In *Bhallataka* toxicity, drinking tender coconut water and applying **नारिकेल तैल (coconut oil)** externally is the best remedy.
+* **अहिफेन एवं धत्तूर विष शमन (*भावप्रकाश / रसतङ्गिणी*):**
+  * *Ahiphena:* **हिङ्गु, शुण्ठी, गोघृत**; *Dhattura:* **वार्ताक फल रस / गोदुग्ध-घृत**; *Jayapala:* **निम्बु स्वरस + दधि-शर्करा**.
+
+### Post-Mortem Findings in Plant Poisoning (5-Mark / 10-Mark Booster)
+| Plant Poison | Key Post-Mortem Findings |
+| :--- | :--- |
+| **Dhattura** | Seeds/fragments in stomach; dilated pupils; pulmonary oedema; congestion of brain & viscera |
+| **Kupeelu** | Early onset & prolonged **rigor mortis**; asphyxial signs; seeds/fragments in stomach |
+| **Ahiphena** | **Pinpoint pupils**, dark fluid blood, severe pulmonary & cerebral oedema, opium odour in stomach |
+| **Vatsanabha** | Congestion of GI tract & heart; fragments of root in stomach |
+| **Gunja / Jayapala / Arka** | Intense haemorrhagic gastroenteritis; necrotic ulceration at **Sui** injection site (*Gunja*) |
 
 ### Quick Shodhana Reference Table (High-Yield for 5-Mark / Viva)
 | Upavisha | Primary Shodhana Media | Duration / Method |

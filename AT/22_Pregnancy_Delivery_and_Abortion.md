@@ -82,6 +82,11 @@ flowchart LR
     HT --> SB["Stillbirth: Lungs SINK<br/>(Sp. gr. 1.04–1.05)"]
 ```
 
+### Classical Shloka — *गर्भस्राव एवं गर्भपात* (*सुश्रुत संहिता, निदानस्थान ८/९*)
+> **आचतुर्थात् ततो मासात् प्रस्रवेद् गर्भविच्युतिः ।**
+> **ततः स्थिरशरीरस्य पातः पञ्चमषष्ठयोः ॥**
+* *Meaning:* Expulsion of the conceptus up to the **4th month** is termed **गर्भस्राव (Garbhasrava)**, while expulsion in the **5th or 6th month** (after stability of foetal parts) is termed **गर्भपात (Garbhapata)**.
+
 ---
 
 ## 5. PYQ Corner & High-Yield MCQ Points

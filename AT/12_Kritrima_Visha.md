@@ -134,6 +134,12 @@ flowchart TD
 | **Yellow Phosphorus** | **Acute yellow atrophy of liver**, garlic odour, luminous GI contents |
 | **OPC** | **Kerosene/garlic smell**, pulmonary oedema, froth at mouth/nostrils |
 
+### Organophosphorus (OPC) — 3 Clinical Syndromes & Atropinization (10-Mark Booster)
+1. **Acute Cholinergic Crisis (<24 hrs):** DUMBBELLS + fasciculations → **Atropine + Pralidoxime (PAM)**.
+   * *Endpoints of Atropinization:* Clear lung fields (no crepitations), Heart rate >100 bpm, Systolic BP >80 mmHg, Dry axillae, Dilated pupils.
+2. **Intermediate Syndrome (24–96 hrs):** Proximal limb weakness, **neck flexor weakness**, cranial nerve palsies, and **respiratory muscle paralysis** (resistant to Atropine/PAM → requires **mechanical ventilation**).
+3. **OPIDN (Organophosphate-Induced Delayed Neuropathy, 2–4 weeks):** Distal sensorimotor axonal degeneration ("glove-and-stocking" numbness, foot drop).
+
 ---
 
 ## 6. PYQ Corner & High-Yield MCQ Points
