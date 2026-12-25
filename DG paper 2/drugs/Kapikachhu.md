@@ -101,3 +101,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw an **S-shaped (sigmoid) pod of *Mucuna pruriens* covered with dense stinging bristles**, alongside a **trifoliate leaf with oblique lateral leaflets** and a **kidney-shaped glossy seed with linear hilum**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 2 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 1 | **Short Answer (3M):** 1 | **MCQ (1M):** 0
+* **Question Points Asked:** Karma & Doshaghnata, Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 7. Describe Karma, Rogagnatha and Dosha karma of following drugs a) Kapikachchu b) Lodhra c) Ajamoda d) Chakramarda

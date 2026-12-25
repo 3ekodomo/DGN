@@ -74,3 +74,12 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a **channelled piece of stem bark** showing rough fissured outer cork with lenticels and fibrous inner surface, plus a **simple coriaceous oblong leaf** with a small **cylindrical drupe** crowned by calyx lobes.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 9 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 5 | **Short Answer (3M):** 3 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 7. Describe Karma, Rogagnatha and Dosha karma of following drugs a) Kapikachchu b) Lodhra c) Ajamoda d) Chakramarda
+  * *[3611 | Page 11 | Question]:* 21. Which one of the following is basonym of ‘नागर’(Nagar)? A. Lodhra B. Shunthi C. Methika D. Kantakari
+  * *[3032 | 25-Aug-2026 | Short Answer (3M)]:* 22. Synonyms of Shatavari and Lodhra. ****** BAMS - 3032 - DRAVYAGUNA VIGNYANA - TP2 ( AUGUST-2026 )_APR-26
+  * *[1264 | 24-Feb-2026 | Short Answer (3M)]:* 18. Indications of Lodhra.

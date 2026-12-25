@@ -55,6 +55,14 @@
   * चूर्ण (Root Bark Powder): 1–2 g (excessive dose causes GI irritation/bleeding)
 * **विशिष्ट योग (Important Formulations):** चित्रकादि वटी (Chitrakadi Vati), चित्रक हरीतकी (Chitraka Haritaki), पञ्चकोल चूर्ण (Panchakola Churna), षड्धरण चूर्ण (Shaddharana Churna), अग्निमुख चूर्ण (Agnimukha Churna).
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):** *Plumbago capensis* (blue-flowered ornamental) and *Vogelia indica*; *Rakta Chitraka* (*P. indica*) is considered more potent and requires *Shodhana* in *Churnodaka* (lime water).
+* **प्रकार (Varieties of Chitraka):**
+  1. **श्वेत चित्रक (Shweta Chitraka):** *Plumbago zeylanica* L. (White flowers — most commonly used).
+  2. **रक्त चित्रक (Rakta Chitraka):** *Plumbago indica* L. / *P. rosea* (Red flowers — more *Tikshna* & potent, requires *Shodhana*).
+  3. **नील / कृष्ण चित्रक (Neela Chitraka):** *Plumbago auriculata* Lam. / *P. capensis* (Blue flowers — mainly ornamental/regional).
+* **शोधन विधि (Shodhana Procedure — especially for रक्त चित्रक):**
+  * Cut the *Chitraka* root into small pieces and soak in **चूर्णोदक (Churnodaka / lime water)** until the red colour subsides (changing lime water if required); then wash thoroughly with clean water, dry in shade, and store.
+* **अग्र्य कर्म (Charaka Su. 25):**
+  * **दीपनीय-पाचनीय-गुदशोथ-अर्शोघ्नानाम्** (Foremost among digestive stimulants, *Ama*-digestives, and drugs relieving anal inflammation and haemorrhoids).
 
 #### **8. Recent Research Updates**
 * Plumbagin stimulates digestive enzyme secretion (amylase, lipase, trypsin) and gastric motility, validating its supreme *Dipana-Pachana* status.
@@ -63,3 +71,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw an ovate leaf with clasping auriculate petiole base alongside a terminal spike of 5-lobed flowers with a tubular calyx covered in sticky stalked glands, and mention **Plumbagin** and **Takra** (buttermilk) as classic *Anupana* in *Arsha/Grahani*.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 21 total appearances — **LAQ (10M):** 2 | **SAQ (5M):** 10 | **Short Answer (3M):** 8 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Shodhana, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 5 | MCQ (1M)]:* 20. Useful part of Chitraka.. A. Leaf B. Flower C. Niryasa D. Root
+  * *[3611 | 25-Aug-2026 | SAQ (5M)]:* 7. Write the Morphology of a. Chitraka b. Haritaki
+  * *[3611 | 28-Aug-2025 | SAQ (5M)]:* 6. Specify useful parts with its रसपंचक(Rasa panchak) of following drugs – Jambu and chitraka.
+  * *[3032 | 11-Mar-2025 | SAQ (5M)]:* 6. Write Latin name, Family and Morphology of Chitraka and Kutaja.
+  * *[3032 | 24-Feb-2026 | Short Answer (3M)]:* 15. Contraindications of Chitraka

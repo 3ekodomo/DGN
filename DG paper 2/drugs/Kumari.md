@@ -76,3 +76,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a **rosette of thick, fleshy, lance-shaped leaves** with **marginal spines**, and an **erect raceme** bearing **pendulous tubular yellow flowers**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 15 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 9 | **Short Answer (3M):** 6 | **MCQ (1M):** 0
+* **Question Points Asked:** Agrya Karma, Botanical Name, Chemical Constituents, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3032 | 28-Aug-2025 | SAQ (5M)]:* 3. Write the Morphology of a)Pippali b)Kumari
+  * *[1264 | 15-Mar-2025 | Short Answer (3M)]:* 20. Therapeutic uses and important formulations of Kumari
+  * *[1264 | 25-Aug-2026 | SAQ (5M)]:* 4. Latin name, useful parts and chemical composition of a) Kumari b) Sarpagandha

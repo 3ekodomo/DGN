@@ -73,3 +73,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a **paripinnate leaf with 3 pairs of obovate leaflets**, a **long curved sickle-shaped pod**, and a **small rhombohedral glossy seed**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 6 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 3 | **Short Answer (3M):** 2 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Karma & Doshaghnata, Rasapanchaka
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 7. Describe Karma, Rogagnatha and Dosha karma of following drugs a) Kapikachchu b) Lodhra c) Ajamoda d) Chakramarda
+  * *[3611 | 25-Aug-2026 | SAQ (5M)]:* 9. Write the properties of a. Kantakari b. Chakramarda
+  * *[3032 | 11-Mar-2025 | SAQ (5M)]:* 9. Write the Guna Karma of Chakramarda and Sarshapa.

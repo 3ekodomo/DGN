@@ -77,3 +77,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat pencil diagram of the 3-winged twining stem, cordate leaf, funnel-shaped flower with large bracts, and the operculate capsule fruit.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 6 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 3 | **Short Answer (3M):** 2 | **MCQ (1M):** 0
+* **Question Points Asked:** Agrya Karma, Botanical Name, Dosage (Matra), Karma & Doshaghnata, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 28-Aug-2025 | SAQ (5M)]:* 8. Write अग्र्य (Agrya) karma of these drugs – Chitrak, Rasna, Chandan, Bilwa, Trivrut.

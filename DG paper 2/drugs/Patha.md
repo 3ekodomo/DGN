@@ -78,3 +78,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a twining stem with a **peltate, orbicular-reniform leaf** showing **palmate venation**, a female raceme with **large foliaceous bracts**, and a **T.S. of root** showing **wheel-like radiating xylem wedges** separated by broad medullary rays.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 5 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 2 | **Short Answer (3M):** 1 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Karma & Doshaghnata, Rasapanchaka, Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 11 | Question]:* 15. Which of the following is a climber? A. Mandukaprani B. Ajamoda C. Patha D. Bhunimba

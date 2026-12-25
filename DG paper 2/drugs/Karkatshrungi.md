@@ -74,3 +74,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean **curved, hollow horn-like gall** (resembling a crab's claw) showing longitudinal wrinkles, tapering tip, and a cross-section illustrating the hollow central cavity.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 1 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 0 | **Short Answer (3M):** 0 | **MCQ (1M):** 1
+* **Question Points Asked:** Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 28-Aug-2025 | MCQ (1M)]:* 13. What is useful part of कर्कटश्रुंगि (Karkatashrungi)? A. Fruit B. Galls C. Bark D. Root

@@ -67,6 +67,10 @@
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * **Adulterants:** *Carum carvi* (Krishna Jeeraka), *Plantago* seeds, or artificially dyed/exhausted cumin seeds and chaff.
   * **Substitute:** *Krishna Jeeraka* (*Carum carvi*) is used as a substitute/variant in digestive formulations.
+* **प्रकार (3 Types of Jeeraka — जीरकत्रितय):**
+  * **श्वेत जीरक (Shweta Jeeraka):** *Cuminum cyminum* L. (White/common cumin)
+  * **कृष्ण जीरक / कारवी (Krishna Jeeraka / Karavi):** *Carum carvi* L. (Caraway / Black cumin; *Nigella sativa* is *Kalajaji/Upakunchika*)
+  * **अरण्य जीरक / वनजीरक (Aranya Jeeraka / Vanajeeraka):** *Centratherum anthelminticum* (L.) Kuntze (Bitter/wild cumin, used in *Krimi* & *Kushtha*)
 
 #### **8. Recent Research Updates**
 * Clinical trials in overweight/obese patients show that cumin powder supplementation significantly reduces body weight, BMI, waist circumference, serum triglycerides, and LDL-cholesterol.
@@ -75,3 +79,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of a **compound umbel with filiform leaves**, an **elongated cremocarp fruit with ridges**, and a **T.S. of mericarp showing 5 primary ridges and 6 vittae**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 8 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 4 | **Short Answer (3M):** 3 | **MCQ (1M):** 1
+* **Question Points Asked:** Formulations (Vishishta Yoga), Karma & Doshaghnata, Rasapanchaka, Therapeutic Indications (Amayika Prayoga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 12 | Question]:* 29. What is मुख्यकर्म (Mukhya karma) of Jeeraka? A. Grahi B. Anuloman C. Pramathi D. Lekhan
+  * *[1264 | 25-Aug-2026 | Short Answer (3M)]:* 13. Amayika prayoga of Jeeraka

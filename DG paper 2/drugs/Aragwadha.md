@@ -66,3 +66,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Sketch a pendulous raceme of 5-petalled flowers alongside a long cylindrical pod cut longitudinally to show transverse septa and discoid seeds embedded in dark pulp.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 16 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 9 | **Short Answer (3M):** 5 | **MCQ (1M):** 2
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 25-Aug-2026 | MCQ (1M)]:* 13. Chaturangula is synonym for A. Karanja B. Aragvadha C. Eranda D. Shigru Page 1 of 3 BAMS - 3611 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP2 ( AUGUST-2026 )_APR-26
+  * *[3611 | Page 11 | Question]:* 22. What is Sankrit name of Achyranthesaspera? A. Ajamoda B. Apamarga C. Agnimanth D. Aragwadha
+  * *[3032 | 11-Mar-2025 | Short Answer (3M)]:* 14. Write the specific Karmas of Aragvadha.
+  * *[3032 | 25-Aug-2026 | Short Answer (3M)]:* 14. Write swaroopa and Charakoktavarga of a) Aragvadha b) Shalmali
+  * *[3010 | 15-Mar-2025 | Short Answer (3M)]:* 17. Useful part and uses of Aragwadha

@@ -70,6 +70,9 @@
   * महातिक्तक घृत (Mahatiktaka Ghrita)
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * **Adulterant / Related Drug:** *Cryptolepis buchanani* Roem. & Schult. (*Krishna Sariva*), *Ichnocarpus frutescens* (L.) W.T.Aiton (*Krishna Sariva* — darker roots, lacks vanilla-like aroma), and *Decalepis hamiltonii* Wight & Arn. (*Mahali Kizhangu* — thicker fleshy roots, similar aroma).
+* **प्रकार (Types of Sariva):**
+  * **श्वेत सारिवा (Shweta Sariva):** *Hemidesmus indicus* (L.) R. Br. (Official source with pleasant coumarin/vanilla-like aroma)
+  * **कृष्ण सारिवा (Krishna Sariva):** *Cryptolepis buchanani* Roem. & Schult. / *Ichnocarpus frutescens* (L.) W.T.Aiton (Darker roots, lacks vanilla-like aroma)
 
 #### **8. Recent Research Updates**
 * **2-Hydroxy-4-methoxybenzaldehyde** and *Hemidesmus indicus* root extracts exhibit potent antioxidant, anti-inflammatory, and renoprotective effects against aminoglycoside- and cisplatin-induced nephrotoxicity.
@@ -78,3 +81,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a twining stem showing **polymorphic opposite leaves** (linear & elliptic) with a **white streak along the midrib**, **paired slender divaricate follicles**, a **comose seed**, and a **tortuous dark-brown root** with **transverse cracks**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 19 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 8 | **Short Answer (3M):** 7 | **MCQ (1M):** 4
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 6 | Question]:* 28. Visista yoga of Sariva __________ A. Talisadi churna B. Katphala churna C. Pinda Taila D. None of the above
+  * *[3611 | Page 11 | Question]:* 17. Best दुर्गण्धहर (durgandhahara) drug according to Acharya Charak is ________ A. Jatiphala B. Ashwagandha C. Chandan D. Sariva
+  * *[3611 | Page 11 | Question]:* 20. Mocharasa is niryas of ______________ A. Sarja B. Shallaki C. Sariva D. Shalmali
+  * *[3611 | Page 12 | Question]:* 24. What is doshaghnata of Sariva? A. Vatahar B. Pittahar C. Kaphahar D. Tridoshahar
+  * *[3032 | 25-Aug-2026 | Short Answer (3M)]:* 15. Write types of a) Khadira b) Sariva

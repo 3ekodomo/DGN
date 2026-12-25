@@ -75,3 +75,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of a **violet crocus flower showing 3 protruding crimson tripartite stigmas**, a **zoomed-in trumpet-shaped toothed stigma**, and the **globose tunicated corm with linear leaves**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 7 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 4 | **Short Answer (3M):** 3 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[1264 | 24-Feb-2026 | Short Answer (3M)]:* 20. Guna karma of Kunkuma Kesara.

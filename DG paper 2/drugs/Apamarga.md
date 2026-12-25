@@ -75,3 +75,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw an **erect quadrangular stem** with **opposite obovate leaves** and a **long terminal spike** bearing **downward-pointing (deflexed) spiny flowers/fruits** (*Adhahshalya*).
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 11 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 5 | **Short Answer (3M):** 4 | **MCQ (1M):** 2
+* **Question Points Asked:** Botanical Name, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 5 | MCQ (1M)]:* 14. Botanical name of Apamarga _________ A. Achyranthes alata B. Asparagus achiranta C. Achyranthes aspera D. Achyranthes alba
+  * *[3611 | Page 11 | Question]:* 22. What is Sankrit name of Achyranthesaspera? A. Ajamoda B. Apamarga C. Agnimanth D. Aragwadha

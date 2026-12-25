@@ -71,6 +71,12 @@
   5. कण्टकार्यावलेह (Kantakaryavaleha)
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * *Justicia beddomei* (C.B.Clarke) Bennet (Small-leaved Vasa / Krishna Vasa) and *Ailanthus excelsa* (Mahanimba) leaves are sometimes used as substitutes/adulterants.
+* **प्रकार (Varieties):**
+  * **श्वेत वासा (Shweta Vasa):** *Justicia adhatoda* L. (White flowers; official/widely used)
+  * **रक्त / कृष्ण वासा (Rakta / Krishna Vasa):** *Justicia gendarussa* Burm.f. (Purplish-dark stems and pinkish-purple flowers)
+* **ग्राह्याग्राह्यत्व (Grahyagrahyatwa — Acceptability Criteria):**
+  * **ग्राह्य (Acceptable):** Fresh, mature, unblemished leaves and roots collected in *शरद्* (autumn) or *वसन्त* (spring), free from insect/fungal damage, possessing characteristic bitter taste and faint tea-like odour.
+  * **अग्राह्य (Unacceptable):** Yellowed, worm-eaten, moldy, excessively old/dried, or adulterated leaves.
 
 #### **8. Recent Research Updates**
 * Vasicine and vasicinone (from which synthetic bromhexine and ambroxol were derived) demonstrate potent bronchodilatory, mucolytic, and antitussive effects.
@@ -79,3 +85,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat labeled pencil diagram of an elliptic-lanceolate leaf with 8–12 pairs of arcuate lateral veins and a terminal bracteate spike with bilabiate ("lion-mouth") flowers.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 29 total appearances — **LAQ (10M):** 3 | **SAQ (5M):** 18 | **Short Answer (3M):** 8 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Grahyagrahyatwa & Adulterants, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 11. Describe varieties, grhyahrahyatwa, adulterants of following drugs a) Yashtimadhu b) Vasa Page 1 of 3 BAMS - 3611 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP2 ( FEBRUARY-2026 )_OCT-25
+  * *[3611 | 28-Aug-2025 | LAQ (10M)]:* 3. Describe morphology (external features) along with their respective morphology based synonyms with neat labelled diagram of Vasa and Nagakeshara.
+  * *[3032 | 11-Mar-2025 | Short Answer (3M)]:* 16. Write Four Synonyms of Vasa.
+  * *[3010 | 15-Mar-2025 | Short Answer (3M)]:* 16. Amayika prayoga of Vasa
+  * *[1264 | 15-Mar-2025 | Short Answer (3M)]:* 12. Write the Morphology features of Vasa leaves 10 x 3 = 30 Marks

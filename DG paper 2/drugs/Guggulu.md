@@ -87,6 +87,14 @@
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * **Adulteration:** Resins of *Boswellia serrata* (Shallaki), *Commiphora myrrha* (Bola), *Pinus roxburghii* (Sarala), or *Acacia* gum.
   * **Note on Shodhana:** Raw Guggulu causes gastric irritation, skin rash, and headache; hence *Svedana* in *Triphala Kwatha* or *Gomutra* is mandatory.
+* **प्रकार / भेद (5 Varieties of Guggulu):**
+  1. **महिषाक्ष (Mahishaksha):** Dark glossy like a buffalo's eye — **best for human use** (especially *Vata-Rakta* and *Kushtha*).
+  2. **महानील (Mahanila):** Deep bluish-black hue.
+  3. **कुमुद (Kumuda):** White like a water-lily.
+  4. **पद्म (Padma):** Reddish/ruby-coloured like a lotus.
+  5. **हिरण्य / कनक (Hiranya / Kanaka):** Golden-yellow — **best for human use** (alongside *Mahishaksha*, especially for *Rasayana* and *Medoroga*).
+* **शोधन विधि (Shodhana Procedure):**
+  * Break raw *Guggulu* into small pieces, remove physical impurities, tie in a cloth *Pottali*, and perform **Dolayantra स्वेदन (Swedana)** in **त्रिफला क्वाथ (Triphala Kwatha)** or **गोदुग्ध (Godugdha)** / **गोमूत्र (Gomutra)** until the resin dissolves into the liquid. Strain through cloth, discard residue, heat to concentrate into a semisolid mass, and **fry/smear with गोघृत (Go-ghrita)** before storing.
 
 ---
 
@@ -99,3 +107,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **thorny crooked branch of *Commiphora wightii*** showing *1–3 foliolate obovate leaves, papery peeling bark, and resinous tears* oozing from bark incisions.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 31 total appearances — **LAQ (10M):** 6 | **SAQ (5M):** 15 | **Short Answer (3M):** 9 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Shodhana, Synonyms (Paryaya), Test of Genuinity, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 9. Indicate the Kalpana(dosage form), Matra (Dose), Anupana (Vehicle), Marga (Route), Sevana kala (Time of administration), Kalavadhi (Duration) and Pathya-pathya ) of following drugs a) Guggulu b) Shatavari
+  * *[3611 | Page 9 | Question]:* 27. Kunduru is the niryasa of ___________ A. Shalmali B. Guggulu C. Shallaki D. Shaala
+  * *[3611 | 28-Aug-2025 | LAQ (10M)]:* 1. Write botanical name, family, habit, guna karma and types of Bala and Guggulu
+  * *[3032 | 11-Mar-2025 | SAQ (5M)]:* 7. Write the Synonyms and Important Phyto constituents of Guggulu and Vatsanabha.
+  * *[3032 | 24-Feb-2026 | SAQ (5M)]:* 5. Explain about the genuinity test of Madhu and Guggulu

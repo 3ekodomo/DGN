@@ -67,3 +67,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw an elliptic-oblong leaf showing the 2 characteristic glands at the base of the lamina, alongside a 5-winged woody fruit (*Panchapaksha Phala*) and its star-shaped transverse section.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 27 total appearances — **LAQ (10M):** 6 | **SAQ (5M):** 14 | **Short Answer (3M):** 6 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 5 | MCQ (1M)]:* 15. Arjuna included in __________ A. Udardaprashamana varga B. Shvayathuhara gana C. Jeevaneeya varga D. Pachaniya gana
+  * *[3611 | 25-Aug-2026 | SAQ (5M)]:* 6. Write the paryayas with meaning of a. Arjuna b. Haridra
+  * *[3032 | 28-Aug-2025 | SAQ (5M)]:* 6. Write the Paryayas and their meaning of a)Brahmi b)Arjuna
+  * *[1264 | 15-Mar-2025 | SAQ (5M)]:* 7. Write Latin name, family, synonyms and matra of a) Karanja b) Arjuna c) Brahmi
+  * *[1264 | 24-Feb-2026 | SAQ (5M)]:* 11. Write two important indications of Chitraka, Arjuna and Haritaki.

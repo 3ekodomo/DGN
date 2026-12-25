@@ -65,3 +65,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a paripinnate leaf with oblong-lanceolate leaflets alongside a dense corymb of 4-lobed scarlet flowers with long exserted stamens, and mention *Polyalthia longifolia* as the classic adulterant.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 20 total appearances — **LAQ (10M):** 2 | **SAQ (5M):** 10 | **Short Answer (3M):** 6 | **MCQ (1M):** 2
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Shodhana, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | LAQ (10M)]:* 1. Write the Botanical Name, family, synonyms, morphology, part used, rasa panchaka and uses of a) Ashoka b) Haridra
+  * *[3611 | Page 6 | Question]:* 31. Boswellia serrata is taken as source for_________ A. Manjista B. Karavira C. Shallaki D. Ashoka
+  * *[3611 | Page 11 | Question]:* 23. ________ is to be used after shodhan. A. Ativisha B. Ashoka C. Varun D. Vatsanabha Page 2 of 3 BAMS - 3611 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP2 ( AUGUST-2025 )_APR-25
+  * *[3032 | 24-Feb-2026 | SAQ (5M)]:* 3. Write the important synonys and phytoconstituents of Ashoka and Pippali
+  * *[3032 | 25-Aug-2026 | SAQ (5M)]:* 6. Write Karma, Rogaghnata and Amayika prayoga of a) Ashoka b) Tulasi

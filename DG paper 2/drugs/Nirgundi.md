@@ -80,3 +80,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **quadrangular stem** with **opposite palmately 5-foliolate leaves** (lanceolate leaflets, central leaflet largest), a **terminal panicle** of **bilabiate flowers**, and a **globose drupe** with persistent calyx.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 9 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 5 | **Short Answer (3M):** 3 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 6 | Question]:* 23. Rasa of Nirgundi mula or root a/c Bhavprakasha nighantu _________ A. Kasaya katu B. Kashaya madhura C. Tikta, Kasaya katu D. Amla
+  * *[1264 | 25-Aug-2026 | SAQ (5M)]:* 6. Uses of a) Nirgundi b) Bharangi

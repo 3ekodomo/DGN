@@ -92,6 +92,17 @@
   * गुडूच्यादि क्वाथ (Guduchyadi Kwatha)
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * **Adulteration:** *Tinospora malabarica* / *Tinospora sinensis* (larger hairy leaves, lacks strong bitterness) and *Tinospora crispa* (extremely bitter, hepatotoxic in excess) are often mixed. *Note: Neem-grown Guduchi (निम्बगुडूची) is considered therapeutically superior.*
+* **अग्र्य कर्म (Charaka Su. 25):**
+  * **संग्राहिक-वातहर-दीपनीय-श्लेष्मशोणितविबन्धप्रशमनानाम्** (Foremost among drugs that are *Sangrahika*, *Vatahara*, *Dipaniya*, and pacify *Kapha*, *Rakta* disorders, and constipation).
+* **गुडूची सत्त्व (Guduchi Sattwa — Preparation & Clinical Use):**
+  * **Preparation:** Fresh thumb-thick *Guduchi* stems are crushed, soaked in 4 times clean water overnight, macerated thoroughly by hand, and strained through a clean cloth. The milky filtrate is allowed to settle undisturbed; the supernatant water is decanted, and the white starchy sediment at the bottom is washed once and dried in shade to obtain **Guduchi Sattwa** (Dose: 1–2 g).
+  * **Clinical Use:** *Jirna Jwara*, *Daha* (burning sensation), *Pitta-pradhana Raktapitta*, *Trishna*, *Pandu*, and *Mutrakrichhra* (non-irritating, cooling *Rasayana*).
+* **प्रकार / स्रोतस्-अनुसार आमयिक प्रयोग (Srotas-wise Therapeutic Summary):**
+  * **रसवहा / रसगत (Jwara & Amavata):** *Guduchi Kwatha* / *Swarasa* (acts as *Amapachana* & *Jwaraghna*).
+  * **रक्तवहा (Vatarakta, Kamala, Kushtha):** *Guduchi Kwatha* with *Eranda Taila* or *Kaishora Guggulu*.
+  * **अन्नवहा (Amlapitta, Grahani, Chhardi):** *Guduchi Hima* / *Sattwa* with *Madhu* or *Sharkara*.
+  * **मूत्रवहा (Prameha, Mutrakrichhra):** *Guduchi Swarasa* with *Madhu* and *Haridra*.
+  * **प्राणवहा (Kasa, Shwasa, Rajayakshma):** *Guduchi* with *Pippali* and *Madhu*.
 
 ---
 
@@ -104,3 +115,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **cordate (heart-shaped) leaf with 7–9 palmate veins**, a **warty lenticellate stem**, and a **T.S. of Guduchi stem showing the characteristic cartwheel (Chakralakshanika) arrangement** of wedge-shaped xylem bundles.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 32 total appearances — **LAQ (10M):** 5 | **SAQ (5M):** 18 | **Short Answer (3M):** 6 | **MCQ (1M):** 3
+* **Question Points Asked:** Agrya Karma, Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Research Updates, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 5 | MCQ (1M)]:* 13. Tishya phala is the synonym of _________ A. Guduchi B. Amalaki C. Pippali D. Bharangi
+  * *[3611 | Page 5 | MCQ (1M)]:* 17. Habit of Guduchi __________ A. Shrub B. Climber C. Big tree D. Herb
+  * *[3611 | 28-Aug-2025 | LAQ (10M)]:* 2. Explain आमयिकप्रयोग(Therapeutic administration) used in disease pertaining to various Srotas and recent research updates on Guduchi.
+  * *[3611 | Page 12 | Question]:* 32. Which of the following is having ruksha, sheetaguna? A. Yashtimadhu B. Ashwgandha C. Amalaki D. Guduchi ***** Page 3 of 3 BAMS - 3611 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP2 ( AUGUST-2025 )_APR-25
+  * *[3010 | 25-Aug-2026 | SAQ (5M)]:* 5. Explain the role of Guduchi in the Samprapthi Vighatana of Jwara.

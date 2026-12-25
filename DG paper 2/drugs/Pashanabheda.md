@@ -76,3 +76,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **stout, dark-brown cylindrical rhizome** with transverse rings and rootlet scars, topped by **large orbicular ciliate leaves** and a **cymose panicle** of 5-petaled flowers on a leafless scape.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 5 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 2 | **Short Answer (3M):** 3 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Family, Formulations (Vishishta Yoga), Morphology (Swarupa), Rasapanchaka, Therapeutic Indications (Amayika Prayoga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3032 | 25-Aug-2026 | Short Answer (3M)]:* 17. Write Amayika Prayoga of a) Pippali b) Pashanabheda
+  * *[1264 | 24-Feb-2026 | SAQ (5M)]:* 8. Write Rasapanchaka and indications of Kupilu and Pashanabheda.

@@ -75,3 +75,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw an **opposite pair of simple ovate leaves**, a **terminal corymbose panicle** of small flowers, and a **globose drupe** seated on a **persistent saucer-shaped calyx**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 2 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 1 | **Short Answer (3M):** 0 | **MCQ (1M):** 1
+* **Question Points Asked:** Chemical Constituents, Formulations (Vishishta Yoga), Research Updates
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 10. Enlist active phyto-constituents & important formulations. Discuss research updates of following drugs a) Agnimantha b) Dhanyaka
+  * *[3611 | Page 11 | Question]:* 22. What is Sankrit name of Achyranthesaspera? A. Ajamoda B. Apamarga C. Agnimanth D. Aragwadha

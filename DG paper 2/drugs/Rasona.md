@@ -79,3 +79,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **compound tunicated bulb** showing **crescent-shaped cloves (bulblets)** inside papery scales, **flat linear keeled leaves**, and a **terminal umbel** enclosed by a **long-beaked membranous spathe**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 24 total appearances — **LAQ (10M):** 3 | **SAQ (5M):** 10 | **Short Answer (3M):** 8 | **MCQ (1M):** 3
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Research Updates, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 4. Write Botanical name, family, Rasapanchaka, Karma, Rogaghnata, part used and therapeutic uses of a) Palasha b) Rasona 8 x 5 = 40 Marks
+  * *[3611 | Page 9 | Question]:* 26. According to charakacharya _________ Vata haraanaam A. Raasna B. Shallaki C. Bilva D. Rasona
+  * *[3611 | Page 11 | Question]:* 16. Reserpine alkaloid is found in which of the following drug? A. Sarpagandha B. Haridra C. Rasona D. Rasna
+  * *[3611 | Page 12 | Question]:* 25. Which of the following is having Pancha rasa? A. Yashtimadhu B. Usheer C. Rasona D. Erand
+  * *[3032 | 11-Mar-2025 | LAQ (10M)]:* 1. Explain in detail about Rasona.

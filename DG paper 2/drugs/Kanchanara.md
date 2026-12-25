@@ -100,3 +100,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw the **characteristic bilobed (camel's-foot / butterfly-shaped) leaf of *Bauhinia variegata*** showing *9–13 radiating palmate veins*, alongside an *orchid-like 5-petaled flower* and a *flat elongated pod*.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 9 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 4 | **Short Answer (3M):** 5 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Dosage (Matra), Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3032 | 24-Feb-2026 | SAQ (5M)]:* 6. Explain morphology & two vishishta yogas of a) Kanchanara b) Punarnava
+  * *[3010 | 24-Feb-2026 | SAQ (5M)]:* 3. Write indications, part used, Dosage of Kanchanara and Jyotishmati.

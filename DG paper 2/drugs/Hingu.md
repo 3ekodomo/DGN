@@ -88,6 +88,11 @@
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * **Adulteration:** Commercial *Hingu* is heavily adulterated with *Acacia* gum, wheat/rice flour, starch, chalk, rosin (*Sarala Niryasa*), or galbanum. *(Pure Hingu dissolves in water to form a milky emulsion without sediment, and burns completely on a flame).*
   * **Substitute:** *नाडीहिङ्गु (Nadihingu — Gardenia gummifera)* in external or veterinary applications.
+* **प्रशस्त हिङ्गु लक्षण / शुद्धता परीक्षा (Tests of Genuinity / Purity):**
+  * **जल परीक्षा (Water Test):** Pure *Hingu* **dissolves completely in water** upon trituration, forming a **uniform milky-white emulsion** without leaving sandy/starchy sediment.
+  * **अग्नि परीक्षा (Flame Test):** When ignited, pure *Hingu* **burns completely with a bright, camphor-like flame** without leaving any ash or inorganic residue.
+* **शोधन विधि (Shodhana Procedure):**
+  * Raw *Hingu* is **fried in गोघृत (Go-ghrita)** on low heat until it swells, turns **crisp and golden-brown**, and loses its raw irritant pungency (*Bhartsana*).
 
 ---
 
@@ -100,3 +105,12 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **stout incised taproot of *Ferula asafoetida*** showing *oozing resinous tears*, alongside a **compound umbel** and a **winged cremocarp fruit** with oil vittae.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 22 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 10 | **Short Answer (3M):** 10 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Shodhana, Synonyms (Paryaya), Test of Genuinity, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 5 | MCQ (1M)]:* 18. Habitat of Hingu ____________ A. Afghanistan Iran B. Aquatic C. All over India D. Avenue sp
+  * *[3032 | 11-Mar-2025 | SAQ (5M)]:* 5. Write Gunakarma and Prayoga of Hingu.
+  * *[3032 | 28-Aug-2025 | Short Answer (3M)]:* 16. Hingu.
+  * *[3010 | 28-Aug-2025 | SAQ (5M)]:* 3. Write the botanical name, family and four synonyms for Hingu and Kamari.

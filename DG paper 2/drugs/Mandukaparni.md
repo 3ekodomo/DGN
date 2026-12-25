@@ -75,3 +75,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of a **creeping stolon rooting at nodes**, bearing **long-petioled reniform (kidney-shaped) crenate leaves with palmate venation**, and a **small axillary umbel**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 8 total appearances — **LAQ (10M):** 2 | **SAQ (5M):** 4 | **Short Answer (3M):** 1 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 5 | MCQ (1M)]:* 12. Describe external morphology, habitat, and officinal useful parts of following drugs. a) Mandukaparni b) Shankapushpi 20 x 1 = 20 Marks
+  * *[3010 | 15-Mar-2025 | LAQ (10M)]:* 1. Write the Paryaya, botanical name, habitat and habit, Rasapanchaka and Amayika prayoga of Mandukaparni and Punarnava.
+  * *[3010 | 24-Feb-2026 | Short Answer (3M)]:* 13. Write Latin name and family of Brahmi and Mandukaparni.

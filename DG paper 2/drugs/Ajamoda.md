@@ -72,3 +72,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a **compound umbel** inflorescence alongside a tiny **laterally compressed cremocarp** showing two **mericarps** with **5 slender primary ridges** each.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 8 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 4 | **Short Answer (3M):** 2 | **MCQ (1M):** 2
+* **Question Points Asked:** Botanical Name, Karma & Doshaghnata, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 7. Describe Karma, Rogagnatha and Dosha karma of following drugs a) Kapikachchu b) Lodhra c) Ajamoda d) Chakramarda
+  * *[3611 | Page 11 | Question]:* 15. Which of the following is a climber? A. Mandukaprani B. Ajamoda C. Patha D. Bhunimba
+  * *[3611 | Page 11 | Question]:* 22. What is Sankrit name of Achyranthesaspera? A. Ajamoda B. Apamarga C. Agnimanth D. Aragwadha

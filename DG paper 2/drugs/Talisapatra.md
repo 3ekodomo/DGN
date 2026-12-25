@@ -70,3 +70,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat pencil diagram of a branchlet showing comb-like (distichous) arrangement of flat needle leaves with notched tips and an erect cylindrical cone.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 1 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 0 | **Short Answer (3M):** 1 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Family
+* **Representative Past Questions:**
+  * *[3032 | 27-Mar-2023 | Short Answer (3M)]:* 15. Write the Latin Name and Family of Talisapatra.

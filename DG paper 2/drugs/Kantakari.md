@@ -101,3 +101,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **sinuate-lobed pinnatifid leaf of *Solanum virginianum* with sharp yellow spines along the midrib**, a **5-lobed purple flower with a central cone of 5 yellow anthers**, and a **globose yellow berry**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 11 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 7 | **Short Answer (3M):** 2 | **MCQ (1M):** 1
+* **Question Points Asked:** Full 10-Mark Drug Profile, Karma & Doshaghnata, Rasapanchaka, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 6. Write useful parts with its Rasapanchaka of following drugs a) Beejaka b) Dhataki c) Jyotishmati d) Kantakari
+  * *[3611 | 25-Aug-2026 | SAQ (5M)]:* 9. Write the properties of a. Kantakari b. Chakramarda
+  * *[3611 | Page 11 | Question]:* 21. Which one of the following is basonym of ‘नागर’(Nagar)? A. Lodhra B. Shunthi C. Methika D. Kantakari
+  * *[3032 | 24-Feb-2026 | Short Answer (3M)]:* 13. Rasa panchaka of Brahmi and Kantakari
+  * *[3010 | 24-Feb-2026 | LAQ (10M)]:* 1. Write in detail about Ashwagandha and Kantakari.

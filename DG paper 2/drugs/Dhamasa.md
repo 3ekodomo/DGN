@@ -100,3 +100,6 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **spiny nodal stem segment of *Fagonia cretica*** showing *opposite trifoliate/unifoliate leaves, 4 sharp stipular spines at the node, and a 5-lobed pyramidal capsule*.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **PYQ Frequency:** Not directly asked in the scanned 2014–2026 RGUHS question papers (prepare all 9 standard sections for MCQ/SAQ coverage).

@@ -100,3 +100,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **drooping panicle of *Celastrus paniculatus*** showing a **3-lobed yellow capsule dehiscing into 3 valves** to expose **seeds wrapped in bright red arils**, plus a *crenate-serrate broadly ovate leaf*.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 5 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 2 | **Short Answer (3M):** 3 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Dosage (Matra), Family, Formulations (Vishishta Yoga), Rasapanchaka, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 6. Write useful parts with its Rasapanchaka of following drugs a) Beejaka b) Dhataki c) Jyotishmati d) Kantakari
+  * *[3010 | 24-Feb-2026 | SAQ (5M)]:* 3. Write indications, part used, Dosage of Kanchanara and Jyotishmati.

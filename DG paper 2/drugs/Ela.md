@@ -75,3 +75,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of a **3-sided ovoid cardamom capsule with longitudinal striations** alongside a **cross-section (T.S.) showing trilocular arrangement with angular seeds** and a **single leaf with sheathing petiole**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 4 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 2 | **Short Answer (3M):** 1 | **MCQ (1M):** 1
+* **Question Points Asked:** Formulations (Vishishta Yoga), Karma & Doshaghnata, Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 12 | Question]:* 27. Which of the following is having अनुष्णवीर्य (Anushnaveerya)? A. Brungaraj B. Ela C. Kampillak D. Pippali
+  * *[3032 | 24-Feb-2026 | SAQ (5M)]:* 9. Explain amayika prayoga and vishishta yogas of ela, manjishta, kiratatika and shalmali

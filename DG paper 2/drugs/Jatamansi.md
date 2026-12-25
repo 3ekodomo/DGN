@@ -100,3 +100,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **stout rhizome of *Nardostachys jatamansi* wrapped in dense matted hair-like fibres (*Jata*)**, topped by *elongated-spathulate radical leaves* and a *terminal pink capitate flower head*.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 3 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 1 | **Short Answer (3M):** 2 | **MCQ (1M):** 0
+* **Question Points Asked:** Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[1264 | 15-Mar-2025 | Short Answer (3M)]:* 17. Write the synonyms of Jatamansi with its meaning

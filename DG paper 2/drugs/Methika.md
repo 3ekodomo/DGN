@@ -79,3 +79,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a trifoliate leaf with obovate dentate leaflets, a slender sickle-shaped beaked pod (*Shimbi*), and a magnified rhomboidal seed showing the characteristic **oblique furrow** dividing it into two unequal lobes.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 5 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 0 | **Short Answer (3M):** 3 | **MCQ (1M):** 2
+* **Question Points Asked:** Botanical Name, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 9 | Question]:* 24. English name for Methika is ___________ A. Fenugreek B. Greengram C. Mustard D. Coriander
+  * *[3611 | Page 11 | Question]:* 21. Which one of the following is basonym of ‘नागर’(Nagar)? A. Lodhra B. Shunthi C. Methika D. Kantakari

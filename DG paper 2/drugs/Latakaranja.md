@@ -73,3 +73,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a **broad, inflated pod densely covered with sharp wiry prickles** alongside a **globular, smooth, lead-grey seed** (*Kuberakshi*) showing concentric surface cracks.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 9 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 5 | **Short Answer (3M):** 4 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Family, Karma & Doshaghnata, Rasapanchaka, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3032 | 28-Aug-2025 | Short Answer (3M)]:* 20. Latakaranja.

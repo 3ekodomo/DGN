@@ -74,3 +74,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of a **twining stem with opposite elliptic-ovate leaves**, **small axillary umbellate cymes**, and **paired horn-like tapering follicles (*Meshashrungi*)** with a **comose (hairy-tufted) seed**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 5 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 3 | **Short Answer (3M):** 2 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Family, Formulations (Vishishta Yoga), Morphology (Swarupa), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3032 | 11-Mar-2025 | SAQ (5M)]:* 2. Write Sanskrit Name, Botanical Name, Family, Habit, part used and indications of Bilwa and Meshasringi. 10 x 5 = 50 Marks
+  * *[1264 | 15-Mar-2025 | SAQ (5M)]:* 10. Write the indications and Therapeutic uses of a) Prishniparni b) Meshashrungi
+  * *[1264 | 25-Aug-2026 | Short Answer (3M)]:* 16. Latin name, family and indications of Meshashringi

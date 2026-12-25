@@ -76,3 +76,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat labeled pencil diagram of the obovate leaf crowded at twig tips (with petiole glands) and a subglobose, velvety, 5-angled drupe fruit with a cross-section showing the single stony seed.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 5 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 5 | **Short Answer (3M):** 0 | **MCQ (1M):** 0
+* **Question Points Asked:** Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 28-Aug-2025 | SAQ (5M)]:* 4. Describe the रसपंचक(Rasa panchak), दोषघ्नता(Doshaghnata), formulation, indication of Maricha & Vibhitaki. 8 x 5 = 40 Marks

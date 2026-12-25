@@ -65,3 +65,12 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw the characteristic heart-shaped/obliquely ovoid black drupe seated atop the fleshy pyriform orange-red receptacle (hypocarp), and always mention *Shodhana* with *Ishtika Churna* (brick powder) and *Ghrita/Dugdha* as antidote.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 13 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 6 | **Short Answer (3M):** 7 | **MCQ (1M):** 0
+* **Question Points Asked:** Dosage (Matra), Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Shodhana, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3032 | 24-Feb-2026 | Short Answer (3M)]:* 22. Write about Vishakta lakshana of Ativisha and Bhallataka BAMS - 3032 - DRAVYAGUNA VIGNYANA - TP2 ( FEBRUARY-2026 )_OCT-25
+  * *[3032 | 25-Aug-2026 | Short Answer (3M)]:* 21. Contraindications of Bhallataka.
+  * *[3010 | 15-Mar-2025 | Short Answer (3M)]:* 13. Guna karmas of Bhallataka
+  * *[3010 | 24-Feb-2026 | SAQ (5M)]:* 7. Write Swaroopa of Bhallataka and Durva.

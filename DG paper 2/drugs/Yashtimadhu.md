@@ -71,6 +71,12 @@
   5. खदिरादि वटी (Khadiradi Vati)
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * *Abrus precatorius* L. (Gunja — sweet roots, *Bharatiya Yashtimadhu* substitute) and *Taverniera cuneifolia* (Jethimadh substitute) are used as adulterants; *G. glabra* roots are sometimes adulterated with exhausted liquorice or woody stems.
+* **प्रकार (Varieties):**
+  * **स्थलजा (Sthalaja):** *Glycyrrhiza glabra* L. — terrestrial variety, considered **best** (*Shreshtha*).
+  * **जलजा (Jalaja):** *Abrus precatorius* root / *मधूक* (*Madhuca* / aquatic variant mentioned in *Nighantus*).
+* **ग्राह्याग्राह्यत्व (Grahyagrahyatwa — Acceptability Criteria):**
+  * **ग्राह्य (Acceptable):** Smooth, peeled or unpeeled yellow-brown cylindrical roots/stolons with intensely sweet taste, fibrous fracture, and bright yellow interior with radiating medullary rays.
+  * **अग्राह्य (Unacceptable):** Moldy, decayed, exhausted (tasteless), or bitter/acrid adulterated roots (such as *Abrus precatorius* roots).
 
 #### **8. Recent Research Updates**
 * Glycyrrhizin and deglycyrrhizinated liquorice (DGL) accelerate peptic ulcer healing by stimulating gastric mucus secretion and inhibiting *Helicobacter pylori* adhesion.
@@ -79,3 +85,12 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat labeled pencil diagram of a cylindrical stolon piece (showing transverse cut with radiating medullary rays) alongside an imparipinnate compound leaf (9–17 leaflets) and compressed pod.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 12 total appearances — **LAQ (10M):** 4 | **SAQ (5M):** 4 | **Short Answer (3M):** 2 | **MCQ (1M):** 2
+* **Question Points Asked:** Botanical Name, Dosage (Matra), Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Grahyagrahyatwa & Adulterants, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 11. Describe varieties, grhyahrahyatwa, adulterants of following drugs a) Yashtimadhu b) Vasa Page 1 of 3 BAMS - 3611 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP2 ( FEBRUARY-2026 )_OCT-25
+  * *[3611 | Page 12 | Question]:* 25. Which of the following is having Pancha rasa? A. Yashtimadhu B. Usheer C. Rasona D. Erand
+  * *[3611 | Page 12 | Question]:* 32. Which of the following is having ruksha, sheetaguna? A. Yashtimadhu B. Ashwgandha C. Amalaki D. Guduchi ***** Page 3 of 3 BAMS - 3611 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP2 ( AUGUST-2025 )_APR-25
+  * *[1264 | 24-Feb-2026 | Short Answer (3M)]:* 21. Useful parts of Gokshura, Shalmali and Yastimadhu.

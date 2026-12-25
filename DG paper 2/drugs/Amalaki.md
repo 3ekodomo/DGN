@@ -67,3 +67,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat pencil diagram of a feathery branchlet bearing small distichous linear-oblong leaves alongside a 6-ridged globose fruit and its transverse section showing 6-lobed stony endocarp.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 24 total appearances — **LAQ (10M):** 4 | **SAQ (5M):** 15 | **Short Answer (3M):** 3 | **MCQ (1M):** 2
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 5 | MCQ (1M)]:* 13. Tishya phala is the synonym of _________ A. Guduchi B. Amalaki C. Pippali D. Bharangi
+  * *[3611 | 25-Aug-2026 | LAQ (10M)]:* 2. Write the botanical name, family, important paryayas, morphology, therapeutic uses and vishishta yogas of Amalaki
+  * *[3611 | 28-Aug-2025 | SAQ (5M)]:* 11. Explain Rasayan karma of Ashwagandha and amalaki.
+  * *[3611 | Page 12 | Question]:* 32. Which of the following is having ruksha, sheetaguna? A. Yashtimadhu B. Ashwgandha C. Amalaki D. Guduchi ***** Page 3 of 3 BAMS - 3611 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP2 ( AUGUST-2025 )_APR-25
+  * *[3032 | 24-Feb-2026 | LAQ (10M)]:* 1. Write about botanical name, family name, synonyms, external morphology, useful parts rasa panchaka, prayogarha vyadhi, amayika prayoga and vishist yogas of a) Kutaja b) Amalaki

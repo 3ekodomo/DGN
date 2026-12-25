@@ -102,3 +102,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a neat labelled cross-section of a **Pomegranate fruit (Balausta)** showing the *leathery pericarp, persistent calyx crown, membranous septa, and angular juicy arils*, alongside an *oblong-lanceolate leaf*.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 14 total appearances — **LAQ (10M):** 2 | **SAQ (5M):** 7 | **Short Answer (3M):** 5 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3010 | 25-Aug-2026 | SAQ (5M)]:* 4. Write the properties and actions of A) Dadima B) Lashoona
+  * *[3010 | 28-Aug-2025 | LAQ (10M)]:* 1. Explain in detail a) Dadima b) Eranda with respect to its Botanical name, Family, Swaroopa, two Synonyms, Rasapanchaka, part used and indications.
+  * *[1264 | 15-Mar-2025 | SAQ (5M)]:* 4. Write the Rasa panchaka and Vishista yoga of a) Dadima b) Chitraka

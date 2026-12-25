@@ -75,3 +75,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat pencil diagram of a **broadly cordate (heart-shaped) leaf with basal glands**, a **bilabiate trumpet-shaped flower**, and an **ovoid drupe fruit**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 3 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 2 | **Short Answer (3M):** 1 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka
+* **Representative Past Questions:**
+  * *[3032 | 15-Mar-2024 | SAQ (5M)]:* 4. Write Botanical name and Habit of a) Kumkuma b) Vacha c) Durva d) Gambhari e) Jatiphala
+  * *[3010 | 25-Jul-2024 | SAQ (5M)]:* 6. Write Rasapanchaka and Doshaghnata of a) Gambhari b) Nagakesara
+  * *[3010 | 15-Mar-2024 | Short Answer (3M)]:* 17. Gambhari

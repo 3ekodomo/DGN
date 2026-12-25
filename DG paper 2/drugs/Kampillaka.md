@@ -65,6 +65,10 @@
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * **Adulterants:** Brick dust (*Ishtika Churna*), red ochre (*Gairika*), sand, starch dyed with aniline/safflower, or powdered bark of *Mallotus* (detected by water-float test and ash value — pure Kamala has <10% ash and floats on water).
   * **Substitute:** *Vidanga* (*Embelia ribes*) for anthelmintic action.
+* **शुद्धता परीक्षा (Test of Genuinity):**
+  1. **जल परीक्षा (Water Float Test):** Pure *Kampillaka* **floats on the surface of water** without sinking and **does not impart red colour to water** (adulterants like brick dust/sand sink, while synthetic dyes colour the water).
+  2. **पत्र परीक्षा (Moist Paper Test):** When **rubbed on moist white paper**, pure *Kampillaka* leaves a **bright yellow-red stain**.
+  3. **अग्नि परीक्षा (Flash / Flame Test):** When sprinkled on a flame, pure *Kampillaka* **burns with a sudden flash like lycopodium powder** without leaving heavy gritty sand or brick-powder residue.
 
 #### **8. Recent Research Updates**
 * Rottlerin and *Mallotus philippensis* fruit gland extracts demonstrate significant cestocidal (anti-tapeworm) and larvicidal activity by disrupting parasite tegument and energy metabolism.
@@ -73,3 +77,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of an **alternate ovate 3-nerved leaf with 2 basal glands** and a **3-lobed globose capsule covered with red glandular hairs**; note the **float test in water** for purity.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 6 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 3 | **Short Answer (3M):** 3 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Family, Karma & Doshaghnata, Rasapanchaka, Test of Genuinity, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Representative Past Questions:**
+  * *[3010 | 15-Mar-2024 | SAQ (5M)]:* 4. Write the botanical source and two important therapeutic uses of the following plants: (a) Apamarga (b) Bharangi (c) Kampillaka (d) Brahmi.
+  * *[3010 | Page 46 | SAQ (5M)]:* 2. Useful part and Rasapanchaka of Bilva and Kampillaka
+  * *[1264 | 31-Mar-2023 | SAQ (5M)]:* 3. Useful part and rasapanchak of Bilva and Kampillaka.

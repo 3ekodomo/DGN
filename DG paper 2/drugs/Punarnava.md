@@ -71,6 +71,10 @@
   * सुकुमार घृत (Sukumara Ghrita)
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * **Adulterant / Substitute:** *Trianthema portulacastrum* L. (*Shveta Punarnava* / *Varshabhu* — succulent opposite leaves, solitary axillary flowers without panicles) is widely used in market samples.
+* **प्रकार (Types of Punarnava):**
+  * **रक्त पुनर्नवा (Rakta Punarnava):** *Boerhavia diffusa* L. (Pinkish-red flowers; official source)
+  * **श्वेत पुनर्नवा (Shweta Punarnava):** *Trianthema portulacastrum* L. / white-flowered *Boerhavia* species
+  * **नील पुनर्नवा (Nila Punarnava):** Mentioned in *Rajanighantu* (blue-flowered variety, rare/controversial)
 
 #### **8. Recent Research Updates**
 * Clinical trials confirm *Boerhavia diffusa* root extract significantly reduces proteinuria, serum creatinine, and edema in chronic kidney disease (CKD) and nephrotic syndrome patients.
@@ -79,3 +83,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a prostrate stem with **swollen nodes** bearing **opposite unequal-sized ovate leaves**, a **terminal panicle of small umbels**, a **5-ribbed glandular anthocarp fruit**, and a **T.S. of root** showing **concentric rings of vascular bundles (anomalous secondary growth)**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 12 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 5 | **Short Answer (3M):** 4 | **MCQ (1M):** 2
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Research Updates, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 6 | Question]:* 27. Rogaghna karma of Punarnava a/c Bhavprakasha A. Kamala hara B. Mutra stambhaka C. Shukra stambhaka D. Shothaghna
+  * *[3611 | Page 9 | Question]:* 30. Punarnava contains _________ A. Potassium nitrate B. Sodium nitrate C. Sodium Chloride D. Both B & C
+  * *[3611 | 28-Aug-2025 | SAQ (5M)]:* 9. Describe Punarnava. Brief about its research updates.
+  * *[3032 | 24-Feb-2026 | SAQ (5M)]:* 6. Explain morphology & two vishishta yogas of a) Kanchanara b) Punarnava
+  * *[3010 | 15-Mar-2025 | LAQ (10M)]:* 1. Write the Paryaya, botanical name, habitat and habit, Rasapanchaka and Amayika prayoga of Mandukaparni and Punarnava.

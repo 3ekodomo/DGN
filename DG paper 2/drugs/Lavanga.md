@@ -75,3 +75,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of a **nail-shaped clove bud** labelling the **4-angled cylindrical hypanthium**, **4 spreading calyx teeth**, and **globular unopened corolla dome**, plus a **L.S. showing incurved stamens and central style**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 12 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 7 | **Short Answer (3M):** 5 | **MCQ (1M):** 0
+* **Question Points Asked:** Chemical Constituents, Formulations (Vishishta Yoga), Karma & Doshaghnata, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 25-Aug-2026 | SAQ (5M)]:* 10. Write the therapeutic uses of a. Lavanga b. Bhumyamalaki
+  * *[1264 | 15-Mar-2025 | Short Answer (3M)]:* 16. Useful parts of a) Vamsha b) Lavanga c) Agaru

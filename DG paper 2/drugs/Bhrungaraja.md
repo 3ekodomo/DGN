@@ -56,6 +56,10 @@
   * चूर्ण (Powder): 3–6 g
 * **विशिष्ट योग (Important Formulations):** भृङ्गराज तैल (Bhrungaraja Taila), भृङ्गराजासव (Bhrungarajasava), नीलीभृङ्गादि तैल (Neelibhrungadi Taila), षड्बिन्दु तैल (Shadbindu Taila), सूतशेखर रस (Sutashekhara Rasa — *Bhavana*).
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):** *Wedelia chinensis* (Peeta Bhrungaraja — yellow flowers) and *Alternanthera sessilis* (Matsyakshi) are sometimes mixed in commercial markets.
+* **प्रकार (3 Types per Raja Nighantu):**
+  1. **श्वेत भृङ्गराज (Shweta Bhrungaraja):** White-flowered — *Eclipta alba* (L.) Hassk. (*syn. Eclipta prostrata* — most widely used classical source).
+  2. **पीत भृङ्गराज (Peeta Bhrungaraja):** Yellow-flowered — *Wedelia calendulacea* Less. (*syn. Wedelia chinensis*).
+  3. **नील भृङ्गराज (Neela Bhrungaraja):** Blue-flowered — *Tephrosia* / *Indigofera* spp. (occasionally *Eclipta* variants / *Stachytarpheta* in regional practice).
 
 #### **8. Recent Research Updates**
 * Wedelolactone and demethylwedelolactone exhibit potent hepatoprotective and anti-hepatotoxic activity against CCl4-, paracetamol-, and alcohol-induced liver injury, promoting hepatocyte regeneration.
@@ -64,3 +68,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw an opposite pair of oblong-lanceolate strigose leaves with a solitary white daisy-like capitulum (flower head) and a wedge-shaped achene without pappus.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 9 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 5 | **Short Answer (3M):** 3 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Family, Formulations (Vishishta Yoga), Morphology (Swarupa), Therapeutic Indications (Amayika Prayoga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 5 | MCQ (1M)]:* 16. Types of plant Bhringaraja according to Raja nighantu_________________ A. 8 B. 6 C. 7 D. 3
+  * *[3010 | 28-Aug-2025 | Short Answer (3M)]:* 16. Write two Aamayika prayoga for Bhringaraja and Pippali.

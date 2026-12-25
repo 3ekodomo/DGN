@@ -79,3 +79,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat pencil diagram of the tufted grass clump showing long narrow linear leaves, a terminal whorled panicle, and dense fibrous aromatic roots below.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 9 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 4 | **Short Answer (3M):** 4 | **MCQ (1M):** 1
+* **Question Points Asked:** Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Rasapanchaka, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 9 | Question]:* 28. Veerya and Vipaka of Usheera is ________ A. Sheeta Veerya – Katu Vipaka B. Ushna Veerya – Madhura Vipaka C. Sheeta Veerya – Madhura Vipaka D. Anushna Veerya – Katu Vipaka
+  * *[1264 | 15-Mar-2025 | SAQ (5M)]:* 3. Write the indication and useful parts of a) Katuki b) Usheera

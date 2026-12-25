@@ -80,3 +80,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat labeled pencil sketch of a tripinnate leaf with small elliptic leaflets, an elongated ribbed drumstick pod, and a 3-winged trigonous seed (*Shweta Maricha*).
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 5 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 4 | **Short Answer (3M):** 0 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Formulations (Vishishta Yoga), Karma & Doshaghnata, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 25-Aug-2026 | MCQ (1M)]:* 13. Chaturangula is synonym for A. Karanja B. Aragvadha C. Eranda D. Shigru Page 1 of 3 BAMS - 3611 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP2 ( AUGUST-2026 )_APR-26
+  * *[3010 | 28-Aug-2025 | SAQ (5M)]:* 6. Write Phytoconstituents of Arka and Shigru.

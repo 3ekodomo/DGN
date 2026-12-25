@@ -74,3 +74,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a **broadly ovate, gland-dotted leaf** with dentate margins, a **dense axillary raceme**, and a **small, black, compressed, 1-seeded pod** (*Krishnaphala*).
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 11 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 6 | **Short Answer (3M):** 5 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3032 | 25-Aug-2026 | Short Answer (3M)]:* 16. Family Name and Vishishta yoga of a) Ashwagandha b) Bakuchi
+  * *[1264 | 25-Aug-2026 | SAQ (5M)]:* 9. External morphology of a) Shatavari b) Bakuchi

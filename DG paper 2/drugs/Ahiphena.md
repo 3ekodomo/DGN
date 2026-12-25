@@ -68,6 +68,11 @@
   4. निद्रादय वटी (Nidradaya Vati)
   5. दुग्धवटी (Dugdha Vati)
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):** Crude opium is adulterated with *Acacia* gum, jaggery, starch, crushed poppy capsules, or cow dung; **Shodhana** (purification by *Bhavana* with *Ardraka Swarasa* 21 times) is mandatory before internal use. *(Note: Regulated under NDPS Act in India).*
+* **शोधन विधि (Shodhana Procedure):**
+  * Triturate (*Bhavana*) raw *Ahiphena* with fresh **आर्द्रक स्वरस (Ardraka Swarasa — ginger juice) 21 times** until completely dry; alternatively, dissolve raw opium in warm water, strain through fine cloth to remove insoluble impurities, evaporate to dryness, and give *Bhavana* with *Ardraka Swarasa*.
+* **विष लक्षण एवं चिकित्सा (Toxic Effects & Antidote):**
+  * **Toxic Effects:** **Pinpoint pupils (miosis)**, severe **bradypnea** (respiratory depression), cyanosis, hypothermia, deep stupor, and **coma**.
+  * **Antidote & Management:** Specific opioid antagonist **Naloxone** (IV), gastric lavage (stomach wash) with **$KMnO_4$ (potassium permanganate)** solution, and airway/ventilatory support.
 
 #### **8. Recent Research Updates**
 * **Morphine** and **Codeine** remain gold-standard clinical analgesics and antitussives acting via **μ-opioid receptors** in the CNS and spinal cord.
@@ -76,3 +81,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a **globose poppy capsule** crowned by a **stellate (star-shaped) 8–15-rayed stigmatic disc**, showing **vertical/oblique incisions** with oozing latex droplets and **pores** beneath the disc.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 10 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 4 | **Short Answer (3M):** 4 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Karma & Doshaghnata, Morphology (Swarupa), Shodhana, Toxic Effects & Management
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 12 | Question]:* 30. Ahiphena has ___________ phytoconstituent A. Papavarine B. Morphine C. Codeine D. All the above
+  * *[1264 | 15-Mar-2025 | SAQ (5M)]:* 6. Write the Latin name, family and Habitat of a) Ahiphena b) Tulasi c) Rakta Chandana
+  * *[1264 | 25-Aug-2026 | Short Answer (3M)]:* 12. Toxic effects of a) Ahiphena b) Karaveera 10 x 3 = 30 Marks

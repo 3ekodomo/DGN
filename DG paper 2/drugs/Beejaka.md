@@ -65,3 +65,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw an imparipinnate leaf with notched (emarginate) leaflet tips alongside the flat, circular, winged samara fruit, and note the bluish-yellow fluorescence of heartwood water infusion.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 2 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 2 | **Short Answer (3M):** 0 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Karma & Doshaghnata, Rasapanchaka, Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 6. Write useful parts with its Rasapanchaka of following drugs a) Beejaka b) Dhataki c) Jyotishmati d) Kantakari

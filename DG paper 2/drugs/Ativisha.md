@@ -64,3 +64,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw paired conical daughter tubers with a transverse section showing the pure white starchy interior with 4–6 dark vascular bundles in a ring, plus the helmet-shaped (*galea*) flower.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 14 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 6 | **Short Answer (3M):** 5 | **MCQ (1M):** 2
+* **Question Points Asked:** Agrya Karma, Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Shodhana, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 8 | Question]:* 14. Ativisha is Agrya Dravya for __________ A. Deepana – Pachana B. Sangrahi C. Sarvadoshahara D. All of the above
+  * *[3611 | Page 11 | Question]:* 23. ________ is to be used after shodhan. A. Ativisha B. Ashoka C. Varun D. Vatsanabha Page 2 of 3 BAMS - 3611 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP2 ( AUGUST-2025 )_APR-25
+  * *[3032 | 24-Feb-2026 | Short Answer (3M)]:* 22. Write about Vishakta lakshana of Ativisha and Bhallataka BAMS - 3032 - DRAVYAGUNA VIGNYANA - TP2 ( FEBRUARY-2026 )_OCT-25
+  * *[3010 | 24-Feb-2026 | Short Answer (3M)]:* 14. Mention Phytoconstituents of Ativisha and Musta.
+  * *[1264 | 25-Aug-2026 | SAQ (5M)]:* 5. Write synonyms of a) Guggulu b) Aragwadha c) Ativisha

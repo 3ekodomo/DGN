@@ -75,3 +75,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a **globular cremocarp** showing **wavy primary ridges and straight secondary ridges**, alongside **dimorphic leaves** (broadly lobed lower leaf vs. finely dissected upper leaf) and a **compound umbel** (*Chhatra*).
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 5 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 2 | **Short Answer (3M):** 3 | **MCQ (1M):** 0
+* **Question Points Asked:** Chemical Constituents, Formulations (Vishishta Yoga), Morphology (Swarupa), Research Updates, Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 10. Enlist active phyto-constituents & important formulations. Discuss research updates of following drugs a) Agnimantha b) Dhanyaka

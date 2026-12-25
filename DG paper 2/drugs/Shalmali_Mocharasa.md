@@ -83,3 +83,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat labeled pencil sketch of the palmately compound leaf (5–7 leaflets), a large crimson flower with numerous stamens, and a thorny trunk segment showing conical prickles.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 12 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 7 | **Short Answer (3M):** 3 | **MCQ (1M):** 2
+* **Question Points Asked:** Botanical Name, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 9 | Question]:* 27. Kunduru is the niryasa of ___________ A. Shalmali B. Guggulu C. Shallaki D. Shaala
+  * *[3611 | Page 11 | Question]:* 20. Mocharasa is niryas of ______________ A. Sarja B. Shallaki C. Sariva D. Shalmali
+  * *[3032 | 24-Feb-2026 | SAQ (5M)]:* 9. Explain amayika prayoga and vishishta yogas of ela, manjishta, kiratatika and shalmali
+  * *[3032 | 25-Aug-2026 | Short Answer (3M)]:* 14. Write swaroopa and Charakoktavarga of a) Aragvadha b) Shalmali
+  * *[1264 | 24-Feb-2026 | Short Answer (3M)]:* 21. Useful parts of Gokshura, Shalmali and Yastimadhu.

@@ -66,3 +66,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a prostrate creeping stem rooting at nodes with opposite, sessile, spatulate/obovate fleshy leaves and solitary axillary bell-shaped flowers; clearly distinguish from *Mandukaparni* (*Centella asiatica*) which has reniform leaves.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 20 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 15 | **Short Answer (3M):** 4 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Dosage (Matra), Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 8 | Question]:* 16. Botanical name of Brahmi A. Centella asciatica B. Bacopa monneri C. Centella indica D. Bacopa brahmi
+  * *[3032 | 11-Mar-2025 | SAQ (5M)]:* 3. Write Amayika Prayoga, Matra and Vishista yoga and Bramhi and Kutaja.
+  * *[3032 | 24-Feb-2026 | Short Answer (3M)]:* 13. Rasa panchaka of Brahmi and Kantakari
+  * *[3032 | 28-Aug-2025 | SAQ (5M)]:* 6. Write the Paryayas and their meaning of a)Brahmi b)Arjuna
+  * *[3010 | 15-Mar-2025 | Short Answer (3M)]:* 15. Brahmi

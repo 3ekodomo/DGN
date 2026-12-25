@@ -73,3 +73,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of a **thorny branch with opposite spines and obovate fascicled leaves**, and a **globose ribbed fruit crowned by calyx rim** alongside a **cut section showing seeds (*Madanaphala Pippali*) in dark pulp**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 12 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 6 | **Short Answer (3M):** 5 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Formulations (Vishishta Yoga), Karma & Doshaghnata, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 5 | MCQ (1M)]:* 21. Active Phytoconstituent of Madanaphala A. Suger B. Saponin C. Tamic acid D. Betomin
+  * *[3032 | 24-Feb-2026 | Short Answer (3M)]:* 17. List the important phytochemical constituents of Shankapushpi and Madanaphala
+  * *[3010 | 15-Mar-2025 | SAQ (5M)]:* 2. Write the collection method and different uses of Madanaphala and Guggulu. 10 x 5 = 50 Marks
+  * *[1264 | 25-Aug-2026 | SAQ (5M)]:* 10. Matra and Vishista Yoga of a) Vidanga b) Madanaphala c) Twak
+  * *[1264 | 25-Aug-2026 | Short Answer (3M)]:* 21. Useful part and Matra of a) Jeemutha b) Madanaphala

@@ -80,3 +80,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw an **opposite pair of elliptic spine-tipped leaves** with **3–4 sharp axillary spines** at the node, a **bilabiate golden-yellow flower**, and a **beaked ovoid 2-seeded capsule**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 2 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 1 | **Short Answer (3M):** 1 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Family, Morphology (Swarupa), Varieties (Bheda)
+* **Representative Past Questions:**
+  * *[3032 | 20-Feb-2020 | SAQ (5M)]:* 4. Write Botanical name and Habit of a) Devadaru b) Patala c) Vidari d) Saireyaka e) Shalaparni.
+  * *[3032 | 26-Feb-2021 | Short Answer (3M)]:* 15. Write the Latin Name and family of Pashanabheda and Saireyaka.

@@ -75,3 +75,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Sketch the **cylindrical rhizome** covered with **fish-scale-like imbricate leaf bases (*Matsyashakala*)** and a **transverse section** showing the central dark pith with a ring of 4–7 vascular bundles (*Chakrangi*).
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 17 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 12 | **Short Answer (3M):** 5 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Research Updates, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 25-Aug-2026 | SAQ (5M)]:* 4. Write the botanical name, family, important paryayas, morphology, active phyto- constituents,important formulations and research updates of katuki 8 x 5 = 40 Marks
+  * *[3032 | 11-Mar-2025 | SAQ (5M)]:* 4. Write Rasapanchaka and Doshagnata of Pushkaramoola and Katuki.
+  * *[3032 | 28-Aug-2025 | SAQ (5M)]:* 7. Write the Therapeutic uses of a)Gokshura b)Katuki
+  * *[3010 | 15-Mar-2025 | SAQ (5M)]:* 3. Write the botanical source and two important therapeutic uses of the following plants a. Eranda b. Asana c. Katuki d. Shunthi e. Changeri
+  * *[1264 | 15-Mar-2025 | SAQ (5M)]:* 3. Write the indication and useful parts of a) Katuki b) Usheera

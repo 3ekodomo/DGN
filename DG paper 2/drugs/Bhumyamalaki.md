@@ -65,3 +65,12 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a slender branchlet showing two rows of small oblong leaflets with tiny, smooth, 3-lobed globose capsules hanging neatly in a row on the *underside* of the branchlet.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 7 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 3 | **Short Answer (3M):** 4 | **MCQ (1M):** 0
+* **Question Points Asked:** Karma & Doshaghnata, Morphology (Swarupa), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 25-Aug-2026 | SAQ (5M)]:* 10. Write the therapeutic uses of a. Lavanga b. Bhumyamalaki
+  * *[3032 | 24-Feb-2026 | Short Answer (3M)]:* 16. Indications of a) Chopachini b) Bhumyamalaki c) Talmuli
+  * *[3010 | 25-Aug-2026 | Short Answer (3M)]:* 20. Write about Prayojyanga of Bhumyamalaki and Karjura.
+  * *[3010 | 28-Aug-2025 | SAQ (5M)]:* 10. Write the indications, part used and Samanya Swaroopa of Bhumyamalaki and Parijata.

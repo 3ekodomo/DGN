@@ -89,6 +89,21 @@
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * **Adulteration:** Fruits of *Terminalia citrina* or *Terminalia pallida* (regional variants) or insect-damaged/worm-eaten fruits.
   * **Substitute:** *आमलकी (Amalaki)* or *बिभीतकी (Bibhitaki)* in absence of specific *Triphala* component.
+* **प्रकार (7 Varieties of Haritaki — Bhavaprakasha):**
+  1. **विजया (Vijaya):** Gourd-shaped (*Alabu* shape) — **used in all diseases (*Sarvarogaghni*)**, best variety.
+  2. **रोहिणी (Rohini):** Round (*Vritta*) — used in **wound healing (*Vrana Ropana*)**.
+  3. **पूतना (Putana):** Small, thin pericarp with large stone/seed — used for **external application (*Pralepa*)**.
+  4. **अमृता (Amrita):** Fleshy, thick pericarp (*Mamsala*) — used for **purgation/Shodhana (*Virechana*)**.
+  5. **अभया (Abhaya):** 5 distinct ridges (*Pancha-rekha*) — used in **eye diseases (*Netraroga*)**.
+  6. **जीवन्ती (Jivanti):** Golden-yellow (*Swarnavarna*) — used in **all diseases / rejuvenation (*Sarvarogahara*)**.
+  7. **चेतकी (Chetaki):** 3 ridges (*Tri-rekha*, exists in *Shweta* & *Krishna* forms) — **drastic purgative** (*Virechana* even by holding/smelling in *Shweta* type).
+* **ऋतु हरीतकी (Ritu Haritaki — Seasonal Anupana for Rasayana):**
+  * **वर्षा (Monsoon):** *सैन्धव लवण* (Rock salt)
+  * **शरद् (Autumn):** *शर्करा* (Sugar)
+  * **हेमन्त (Early Winter):** *शुण्ठी* (Dry ginger)
+  * **शिशिर (Late Winter):** *पिप्पली* (Long pepper)
+  * **वसन्त (Spring):** *मधु* (Honey)
+  * **ग्रीष्म (Summer):** *गुड* (Jaggery)
 
 ---
 
@@ -101,3 +116,12 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw an **ovoid 5-ribbed dried fruit of *Terminalia chebula*** alongside its **transverse section** showing the *5 ridges, fibrous mesocarp, hard stony endocarp, and single seed*, plus an *ovate leaf with two petiolar glands*.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 20 total appearances — **LAQ (10M):** 3 | **SAQ (5M):** 14 | **Short Answer (3M):** 2 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 25-Aug-2026 | SAQ (5M)]:* 7. Write the Morphology of a. Chitraka b. Haritaki
+  * *[3611 | Page 11 | Question]:* 19. Main content of Agastya Haritaki is _____________ A. Nisha B. Dhatri C. Agastya D. Abhaya
+  * *[3032 | 28-Aug-2025 | SAQ (5M)]:* 5. Write the Vishishta Yogas of a)Guggulu b)Haritaki
+  * *[1264 | 24-Feb-2026 | SAQ (5M)]:* 11. Write two important indications of Chitraka, Arjuna and Haritaki.

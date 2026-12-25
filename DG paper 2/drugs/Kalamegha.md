@@ -73,3 +73,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of a **quadrangular (4-angled) stem with opposite decussate lanceolate leaves**, **bilabiate white-purple spotted flower**, and **slender linear-oblong capsule**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 2 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 1 | **Short Answer (3M):** 1 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Family, Morphology (Swarupa)
+* **Representative Past Questions:**
+  * *[3032 | FEB-2019 | SAQ (5M)]:* 3. Write Botanical name and Habit of a) Agaru b) Ashwagandha c) Karpura d) Kalamegha e) Palasha.
+  * *[3032 | 25-Jul-2024 | Short Answer (3M)]:* 15. Write the Latin Name and Family of Kalamegha and Syonaka.

@@ -92,6 +92,14 @@
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * **Adulteration:** Seeds of *Jatropha curcas* (Dravanti) or *Croton tiglium* (Jayapala — highly toxic) mixed in seed trade; mineral oil/cottonseed oil in castor oil.
   * **Substitute:** *निशोथ (Trivrit)* for purgation; *दशमूल (Dashamoola)* for Vatahara root action.
+* **प्रकार (Varieties — एरण्डयुगल):**
+  * **श्वेत एरण्ड (Shweta Eranda):** White-stemmed / greenish-white variety (*Ricinus communis* — common).
+  * **रक्त एरण्ड (Rakta Eranda):** Red-stemmed / crimson-petioled variety (*Ricinus communis* var. *purpurea* — more *Tikshna* and *Ushna*).
+* **विष लक्षण एवं चिकित्सा (Dose-related Toxic Effects of Eranda Beeja & Management):**
+  * **Toxic Principle:** **Ricin** (a water-soluble toxalbumin / glycoprotein present in the seed kernel/cake, *not* in cold-pressed oil) which potently inhibits ribosomal protein synthesis (inactivates 60S ribosomal subunit).
+  * **Toxic Symptoms:** Ingestion of raw/unprocessed seeds causes severe hemorrhagic gastroenteritis, burning pain in abdomen, persistent vomiting, bloody diarrhea, severe dehydration, electrolyte imbalance, hypotension, and convulsions.
+  * **Management:** Immediate gastric lavage, **activated charcoal**, aggressive **IV fluids & electrolyte replacement**, and symptomatic/supportive care.
+  * **Classical Precaution:** *बीज मज्जा* (seed kernel) must be used only in small therapeutic doses or processed as *क्षीरपाक (Kshirapaka)* (boiling denatures heat-labile Ricin).
 
 ---
 
@@ -104,3 +112,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **large peltate, palmately 7–9 lobed leaf** of *Ricinus communis*, a **3-lobed echinate (spiny) capsule**, and a **mottled oval seed with white caruncle**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 28 total appearances — **LAQ (10M):** 5 | **SAQ (5M):** 17 | **Short Answer (3M):** 5 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Toxic Effects & Management, Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 25-Aug-2026 | SAQ (5M)]:* 8. Write the phyto constituents with their Botanical name and family of a. Eranda b. Kapikacchu
+  * *[3611 | 25-Aug-2026 | MCQ (1M)]:* 13. Chaturangula is synonym for A. Karanja B. Aragvadha C. Eranda D. Shigru Page 1 of 3 BAMS - 3611 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP2 ( AUGUST-2026 )_APR-26
+  * *[3010 | 15-Mar-2025 | SAQ (5M)]:* 3. Write the botanical source and two important therapeutic uses of the following plants a. Eranda b. Asana c. Katuki d. Shunthi e. Changeri
+  * *[3010 | 28-Aug-2025 | LAQ (10M)]:* 1. Explain in detail a) Dadima b) Eranda with respect to its Botanical name, Family, Swaroopa, two Synonyms, Rasapanchaka, part used and indications.
+  * *[1264 | 15-Mar-2025 | SAQ (5M)]:* 2. Explain the drug Eranda in detail 10 x 5 = 50 Marks

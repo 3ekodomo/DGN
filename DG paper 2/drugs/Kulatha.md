@@ -74,3 +74,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of a **trifoliate leaf**, a **curved flat beaked pod**, and a **flattened ovoid reddish-brown seed with a white hilum**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 9 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 1 | **Short Answer (3M):** 7 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 12 | Question]:* 31. Action of Kulattha is ____________ A. Mutral B. Swedajanan C. Krumihara D. All the above
+  * *[3032 | 25-Aug-2026 | Short Answer (3M)]:* 18. Write Botanical Name of a) Kulattha b) Kokilaksha
+  * *[3010 | 25-Aug-2026 | Short Answer (3M)]:* 18. Write Botanical name of Swarna Ksheeri and Kulattha.

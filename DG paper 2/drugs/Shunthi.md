@@ -82,3 +82,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat pencil sketch of the sympodially branched palmate rhizome (*Shunthi/Ardraka*) with nodes/internodes, along with a leafy pseudostem and basal flower spike.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 6 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 3 | **Short Answer (3M):** 2 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Rasapanchaka, Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 11 | Question]:* 21. Which one of the following is basonym of ‘नागर’(Nagar)? A. Lodhra B. Shunthi C. Methika D. Kantakari
+  * *[3010 | 15-Mar-2025 | SAQ (5M)]:* 3. Write the botanical source and two important therapeutic uses of the following plants a. Eranda b. Asana c. Katuki d. Shunthi e. Changeri
+  * *[3010 | 25-Aug-2026 | SAQ (5M)]:* 7. Write Rasapanchaka and Therapeutic uses of A) Shunthi B) Nimba

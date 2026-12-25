@@ -79,3 +79,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw the **trigonous (triangular) stem** with basal linear leaves, terminal umbel with **involucral bracts**, and the underground **ovoid dark-brown tuber** showing transverse **annular rings** and creeping stolons.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 6 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 1 | **Short Answer (3M):** 4 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Karma & Doshaghnata, Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 6 | Question]:* 24. Veerya of Musta ___________ A. Usna B. Teekshna C. Shitoshna D. Sheeta
+  * *[3032 | 24-Feb-2026 | Short Answer (3M)]:* 21. Mention the action of a) Trivruth b) Musta
+  * *[3010 | 24-Feb-2026 | Short Answer (3M)]:* 14. Mention Phytoconstituents of Ativisha and Musta.

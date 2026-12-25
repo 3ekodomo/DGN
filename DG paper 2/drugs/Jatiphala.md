@@ -77,3 +77,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of an **ovoid nutmeg seed with reticulate furrows**, a **transverse section showing ruminate (marbled) endosperm**, and the **laciniate aril (Javitri)** wrapping around the seed.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 7 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 2 | **Short Answer (3M):** 2 | **MCQ (1M):** 2
+* **Question Points Asked:** Botanical Name, Karma & Doshaghnata, Morphology (Swarupa), Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 8 | Question]:* 22. The Paryaya of Jatiphala is _______ A. Jatipushpa B. Madashounda C. Ramapatra D. Jayphal
+  * *[3611 | Page 11 | Question]:* 17. Best दुर्गण्धहर (durgandhahara) drug according to Acharya Charak is ________ A. Jatiphala B. Ashwagandha C. Chandan D. Sariva
+  * *[3010 | 28-Aug-2025 | Short Answer (3M)]:* 15. Write part used in Jatiphala and Vidanga.

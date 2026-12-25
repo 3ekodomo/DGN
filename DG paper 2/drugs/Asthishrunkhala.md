@@ -73,3 +73,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a **4-angled (quadrangular), winged, jointed succulent stem** with **constricted nodes**, a **leaf-opposed tendril**, and a small **3-lobed leaf**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 2 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 0 | **Short Answer (3M):** 2 | **MCQ (1M):** 0
+* **Question Points Asked:** Morphology (Swarupa)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3032 | 28-Aug-2025 | Short Answer (3M)]:* 21. Asthishrunkhala.
+  * *[3010 | 24-Feb-2026 | Short Answer (3M)]:* 20. Mention habit of Asthishrunkhala, Kadamba, Babbula and Langali.

@@ -84,3 +84,12 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a branch of *Pluchea lanceolata* showing **alternate, sessile, oblong-lanceolate leathery leaves** with **silky pubescence** and **terminal corymbose flower heads (capitula)**, and mention the 3 regional botanical sources (*Pluchea*, *Alpinia*, *Vanda*) in a side note!
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 9 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 3 | **Short Answer (3M):** 4 | **MCQ (1M):** 2
+* **Question Points Asked:** Agrya Karma, Botanical Name, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 6 | Question]:* 30. Best drug for Vatavyadhi A. Panasa B. Rasna C. Jambu D. Kasayaka
+  * *[3611 | 28-Aug-2025 | SAQ (5M)]:* 8. Write अग्र्य (Agrya) karma of these drugs – Chitrak, Rasna, Chandan, Bilwa, Trivrut.
+  * *[3611 | Page 11 | Question]:* 16. Reserpine alkaloid is found in which of the following drug? A. Sarpagandha B. Haridra C. Rasona D. Rasna
+  * *[1264 | 25-Aug-2026 | Short Answer (3M)]:* 22. Write Botanical sources of Rasna ***** BAMS - 1264 - DRAVYAGUNA VIGNANA - DVTP2 ( AUGUST-2026 )_APR-26

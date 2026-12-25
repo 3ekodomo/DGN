@@ -82,3 +82,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **cordate-ovate lower leaf** and **stem-clasping (amplexicaul) upper leaf** with 5–7 basal nerves, alongside a **cylindrical composite fruiting spike (sorosis)** showing spirally arranged minute fruitlets.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 30 total appearances — **LAQ (10M):** 2 | **SAQ (5M):** 9 | **Short Answer (3M):** 16 | **MCQ (1M):** 3
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 5 | MCQ (1M)]:* 13. Tishya phala is the synonym of _________ A. Guduchi B. Amalaki C. Pippali D. Bharangi
+  * *[3611 | Page 6 | Question]:* 26. Dosha karma of Pippali __________ A. Kapha vatahara B. Vatapittahara C. Abhisyandi D. Pittahara
+  * *[3611 | Page 12 | Question]:* 27. Which of the following is having अनुष्णवीर्य (Anushnaveerya)? A. Brungaraj B. Ela C. Kampillak D. Pippali
+  * *[3032 | 24-Feb-2026 | SAQ (5M)]:* 3. Write the important synonys and phytoconstituents of Ashoka and Pippali
+  * *[3032 | 25-Aug-2026 | Short Answer (3M)]:* 17. Write Amayika Prayoga of a) Pippali b) Pashanabheda

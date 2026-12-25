@@ -74,3 +74,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of a **prickly stem with palmately arranged bipinnate leaves**, a **globose pink flower head**, and **jointed bristly lomentum pods**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 15 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 7 | **Short Answer (3M):** 8 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3010 | 25-Aug-2026 | Short Answer (3M)]:* 21. Write the Habit of A) Jeevanti B) Amra C) Badara D) Lajjalu

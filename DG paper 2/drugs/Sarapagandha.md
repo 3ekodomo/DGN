@@ -79,3 +79,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a stem node with a **whorl of 3–4 lanceolate leaves**, a **terminal corymbose cyme** with tubular flowers (showing **bright red pedicel/calyx**), **paired purplish-black drupes**, and a **tortuous (snake-like) taproot**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 8 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 3 | **Short Answer (3M):** 2 | **MCQ (1M):** 3
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Karma & Doshaghnata, Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 6 | Question]:* 29. Pharmacological action of Sarpagandha root ___________ A. Antihypertensive B. Aphrodisiac C. Laxative D. Anaestetic
+  * *[3611 | Page 9 | Question]:* 32. The phyto-constituent of Sarpagandha is _________ A. Reserpine B. Rauwolfinine C. Serpentine D. All of the above a)
+  * *[3611 | Page 11 | Question]:* 16. Reserpine alkaloid is found in which of the following drug? A. Sarpagandha B. Haridra C. Rasona D. Rasna
+  * *[3010 | 25-Aug-2026 | Short Answer (3M)]:* 17. Write Chemical composition of Sarpagandha and Punarnava.
+  * *[1264 | 25-Aug-2026 | SAQ (5M)]:* 4. Latin name, useful parts and chemical composition of a) Kumari b) Sarpagandha

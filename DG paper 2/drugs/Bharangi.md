@@ -64,3 +64,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a coarsely serrate obovate leaf (noting whorled arrangement of 3 leaves) alongside a zygomorphic blue flower with 4 long curved exserted stamens.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 6 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 4 | **Short Answer (3M):** 1 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 5 | MCQ (1M)]:* 13. Tishya phala is the synonym of _________ A. Guduchi B. Amalaki C. Pippali D. Bharangi
+  * *[1264 | 25-Aug-2026 | SAQ (5M)]:* 6. Uses of a) Nirgundi b) Bharangi

@@ -68,6 +68,10 @@
   4. इरिमेदादि तैल (Irimedadi Taila)
   5. लाक्षादि चूर्ण / अयोखदिरादि क्वाथ (Ayokhadiradi Kwatha)
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):** *Uncaria gambir* (Gambier / Pale catechu) is often substituted or adulterated for *Khadira Sara*; *Acacia polyacantha* (*Shweta Khadira*) and *Acacia ferruginea* are regional substitutes.
+* **प्रकार (Varieties of Khadira):**
+  * **खदिर (Khadira):** *Acacia catechu* (*Senegalia catechu*) — standard reddish heartwood variety
+  * **श्वेत खदिर / कदर (Shweta Khadira / Kadara):** *Acacia suma* / *Acacia polyacantha* — white-barked variety
+  * **विट्खदिर / अरिमेद (Vitkhadira / Arimeda):** *Acacia farnesiana* (*Vachellia farnesiana*) — foul-smelling bark variety
 
 #### **8. Recent Research Updates**
 * *Senegalia catechu* heartwood extract exhibited strong **antimicrobial, anti-plaque, and anti-gingivitis** effects in clinical dental trials.
@@ -76,3 +80,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a **bipinnate leaf** with a pair of **recurved stipular spines** at the base, alongside a **cylindrical flower spike** and **flat, thin pod** with 3–10 seeds.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 11 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 5 | **Short Answer (3M):** 5 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3032 | 25-Aug-2026 | Short Answer (3M)]:* 15. Write types of a) Khadira b) Sariva
+  * *[3010 | 28-Aug-2025 | SAQ (5M)]:* 5. Mention Rasapanchaka of Khadira and Sariva.

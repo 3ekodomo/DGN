@@ -81,3 +81,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw an **imparipinnate compound leaf** highlighting the **oblique, falcate (sickle-shaped), serrate leaflets**, alongside an **ellipsoidal 1-seeded drupe** and a **staminal tube** of the flower.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 9 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 5 | **Short Answer (3M):** 2 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Dosage (Matra), Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 5 | MCQ (1M)]:* 19. Leaf of Nimba ____________ A. Paripinnate B. Imparipinnate C. Palmate D. Peltae
+  * *[3010 | 25-Aug-2026 | SAQ (5M)]:* 7. Write Rasapanchaka and Therapeutic uses of A) Shunthi B) Nimba

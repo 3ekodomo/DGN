@@ -103,3 +103,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw an **elliptic-oblong leaf of *Syzygium cumini*** highlighting the **intramarginal vein** (characteristic of Myrtaceae), alongside an **ovoid berry** and **ellipsoid seed**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 12 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 6 | **Short Answer (3M):** 2 | **MCQ (1M):** 3
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | LAQ (10M)]:* 2. Write about Botanical source, family, Synonyms, swarupa, two chemical constituents, Rasa Panchaka, Karma and two formulations of a) Bala b) Jambu
+  * *[3611 | Page 6 | Question]:* 30. Best drug for Vatavyadhi A. Panasa B. Rasna C. Jambu D. Kasayaka
+  * *[3611 | Page 8 | Question]:* 18. Jambu is __________ shreshtam A. Vata Janana B. Vatra Shamana C. Pramehaghna D. Amlapitta
+  * *[3611 | 28-Aug-2025 | SAQ (5M)]:* 6. Specify useful parts with its रसपंचक(Rasa panchak) of following drugs – Jambu and chitraka.
+  * *[3611 | Page 11 | Question]:* 18. What is family of Jambu? A. Myrtaceae B. Malvaceae C. Mersinaceae D. Meliaceae

@@ -78,3 +78,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat pencil diagram of the trailing prostrate stem with linear-lanceolate sessile leaves and funnel-shaped (conch-like) solitary axillary flowers.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 1 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 1 | **Short Answer (3M):** 0 | **MCQ (1M):** 0
+* **Question Points Asked:** Synonyms (Paryaya)
+* **Representative Past Questions:**
+  * *[1264 | Page 80 | SAQ (5M)]:* 7. Write 2-2 synonyms of following drugs. Ashoka, vasa, shalmali, shankhapushpi, lodhra

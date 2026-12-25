@@ -78,3 +78,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat labeled pencil diagram showing a cluster of fusiform fasciculated tuberous roots (*Kanda*) and a stem branch with recurved spines and tufted needle-like cladodes.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 26 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 17 | **Short Answer (3M):** 8 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 9. Indicate the Kalpana(dosage form), Matra (Dose), Anupana (Vehicle), Marga (Route), Sevana kala (Time of administration), Kalavadhi (Duration) and Pathya-pathya ) of following drugs a) Guggulu b) Shatavari
+  * *[3032 | 25-Aug-2026 | Short Answer (3M)]:* 22. Synonyms of Shatavari and Lodhra. ****** BAMS - 3032 - DRAVYAGUNA VIGNYANA - TP2 ( AUGUST-2026 )_APR-26
+  * *[3010 | 15-Mar-2025 | SAQ (5M)]:* 6. External morphology and useful part of Shatavari
+  * *[1264 | 24-Feb-2026 | Short Answer (3M)]:* 14. Rasapanchaka of Shatavari.
+  * *[1264 | 25-Aug-2026 | SAQ (5M)]:* 9. External morphology of a) Shatavari b) Bakuchi

@@ -76,3 +76,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw **paired, slender, curved follicles** (follicles joined at the tip/base) alongside a **comose seed** (*Indrayava*) with a tuft of silky hairs at the apex (and note *Wrightia* has hairs at the base for viva!).
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 25 total appearances — **LAQ (10M):** 2 | **SAQ (5M):** 14 | **Short Answer (3M):** 9 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3032 | 11-Mar-2025 | SAQ (5M)]:* 3. Write Amayika Prayoga, Matra and Vishista yoga and Bramhi and Kutaja.
+  * *[3032 | 11-Mar-2025 | SAQ (5M)]:* 6. Write Latin name, Family and Morphology of Chitraka and Kutaja.
+  * *[3032 | 24-Feb-2026 | LAQ (10M)]:* 1. Write about botanical name, family name, synonyms, external morphology, useful parts rasa panchaka, prayogarha vyadhi, amayika prayoga and vishist yogas of a) Kutaja b) Amalaki

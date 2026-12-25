@@ -78,3 +78,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat pencil diagram of a compound rolled quill of inner bark (*Twak*) alongside an ovate-lanceolate leaf showing characteristic 3–5 prominent basal nerves.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 9 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 4 | **Short Answer (3M):** 4 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Formulations (Vishishta Yoga), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3010 | 28-Aug-2025 | Short Answer (3M)]:* 20. Mention four drugs where Twak is the useful part.
+  * *[1264 | 25-Aug-2026 | SAQ (5M)]:* 10. Matra and Vishista Yoga of a) Vidanga b) Madanaphala c) Twak

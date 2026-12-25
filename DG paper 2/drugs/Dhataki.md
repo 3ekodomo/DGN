@@ -99,3 +99,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **tubular curved flower of *Woodfordia fruticosa*** highlighting the *6-toothed persistent calyx tube, 12 long exserted stamens, and opposite lanceolate leaf* with black glandular dots.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 8 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 3 | **Short Answer (3M):** 5 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Morphology (Swarupa), Rasapanchaka, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 6. Write useful parts with its Rasapanchaka of following drugs a) Beejaka b) Dhataki c) Jyotishmati d) Kantakari
+  * *[3032 | 24-Feb-2026 | SAQ (5M)]:* 8. Write in detail about the botanical name, family name, external morphology and useful parts of a) Dhataki b) Gokshura

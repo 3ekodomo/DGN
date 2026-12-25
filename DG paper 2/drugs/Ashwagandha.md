@@ -65,3 +65,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw an ovate leaf alongside the characteristic fruit enclosed in an inflated, lantern-like persistent calyx, and a transverse section of the cylindrical root showing radial xylem rays.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 17 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 12 | **Short Answer (3M):** 2 | **MCQ (1M):** 2
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 28-Aug-2025 | SAQ (5M)]:* 11. Explain Rasayan karma of Ashwagandha and amalaki.
+  * *[3611 | Page 11 | Question]:* 17. Best दुर्गण्धहर (durgandhahara) drug according to Acharya Charak is ________ A. Jatiphala B. Ashwagandha C. Chandan D. Sariva
+  * *[3611 | Page 12 | Question]:* 26. Vipaka of Ashwagandha is ______________ A. Madhur B. Amla C. Katu D. Madhuramla
+  * *[3032 | 25-Aug-2026 | Short Answer (3M)]:* 16. Family Name and Vishishta yoga of a) Ashwagandha b) Bakuchi
+  * *[3010 | 24-Feb-2026 | LAQ (10M)]:* 1. Write in detail about Ashwagandha and Kantakari.

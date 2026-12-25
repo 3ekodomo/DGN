@@ -73,3 +73,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of a **5-petaled hibiscus flower with its characteristic long protruding staminal column**, **epicalyx bracteoles**, and an **ovate leaf with serrate upper margin**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 5 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 0 | **Short Answer (3M):** 5 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Family, Morphology (Swarupa), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3032 | 28-Aug-2025 | Short Answer (3M)]:* 18. Japa.

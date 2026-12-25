@@ -85,3 +85,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **trifoliate leaf** (large rhomboid terminal leaflet + 2 oblique lateral leaflets), a **parrot-beak shaped papilionaceous flower**, and a **flat 1-seeded pendulous pod** with a single apical **reniform seed**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 9 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 7 | **Short Answer (3M):** 1 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | SAQ (5M)]:* 4. Write Botanical name, family, Rasapanchaka, Karma, Rogaghnata, part used and therapeutic uses of a) Palasha b) Rasona 8 x 5 = 40 Marks
+  * *[3611 | Page 9 | Question]:* 25. The synonym of Palasha is __________ A. Kimshuka B. Kshara shreshta C. Raktapushpaka D. All of the above

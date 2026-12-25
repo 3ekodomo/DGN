@@ -75,3 +75,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of a **4-angled prickly stem with a whorl of 4 cordate, 5–7 nerved leaves**, and a **cylindrical reddish-brown root with T.S. showing thin red bark and porous wood**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 14 total appearances — **LAQ (10M):** 3 | **SAQ (5M):** 5 | **Short Answer (3M):** 6 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 25-Aug-2026 | LAQ (10M)]:* 1. Write the botanical name, family, important paryayas, morphology, properties and uses of Manjishta
+  * *[3032 | 24-Feb-2026 | SAQ (5M)]:* 9. Explain amayika prayoga and vishishta yogas of ela, manjishta, kiratatika and shalmali

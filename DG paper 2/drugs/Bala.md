@@ -57,6 +57,11 @@
   * स्वरस (Juice): 10–20 ml
 * **विशिष्ट योग (Important Formulations):** बला तैल (Bala Taila), क्षीरबला तैल (Ksheerabala Taila), चन्दनबला लाक्षादि तैल (Chandanabalalakshadi Taila), बलाद्य घृत (Baladya Ghrita), बलारिष्ट (Balarishta).
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):** Other *Sida* species like *Sida rhombifolia* (Mahabala), *Sida spinosa* (Nagabala), and *Abutilon indicum* (Atibala) are often mixed or used interchangeably.
+* **बला चतुष्टय (4 Varieties / Bala Chatushtaya):**
+  1. **बला (Bala):** *Sida cordifolia* L.
+  2. **अतिबला (Atibala):** *Abutilon indicum* (L.) Sweet
+  3. **महाबला (Mahabala):** *Sida rhombifolia* L.
+  4. **नागबला (Nagabala):** *Grewia hirsuta* Vahl / *Sida veronicifolia* Lam.
 
 #### **8. Recent Research Updates**
 * Ephedrine and vasicine alkaloids contribute to bronchodilator, sympathomimetic, and CNS-stimulating properties, while aqueous root extracts show neuroprotective and anti-Parkinsonian effects.
@@ -65,3 +70,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a cordate (heart-shaped) velvety leaf with crenate margins and a schizocarp fruit showing 10 mericarps with 2 characteristic apical awns.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 13 total appearances — **LAQ (10M):** 3 | **SAQ (5M):** 4 | **Short Answer (3M):** 5 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | LAQ (10M)]:* 2. Write about Botanical source, family, Synonyms, swarupa, two chemical constituents, Rasa Panchaka, Karma and two formulations of a) Bala b) Jambu
+  * *[3611 | Page 8 | Question]:* 15. The main Alkaloid present in Bala is _________ A. Atropin B. Codeine C. Ephedrine D. None of the above
+  * *[3611 | 28-Aug-2025 | LAQ (10M)]:* 1. Write botanical name, family, habit, guna karma and types of Bala and Guggulu
+  * *[3032 | 25-Aug-2026 | LAQ (10M)]:* 1. Write the Botanical Name, Family, Synonyms, Habit, Rasa Panchaka, Karma, useful parts, Therapeutic uses of a) Bala b) Vatsanabha.
+  * *[1264 | 24-Feb-2026 | SAQ (5M)]:* 10. Write two formulations of Bala, Brahati, Agaru.

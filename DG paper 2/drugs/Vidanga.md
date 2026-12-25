@@ -68,6 +68,10 @@
   5. विडङ्ग तैल (Vidanga Taila)
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * *Embelia tsjeriam-cottam* (Roem. & Schult.) A.DC. (Syn. *E. robusta* — larger fruits, lower embelin) and *Myrsine africana* L. (Chapra) are commonly used as substitutes/adulterants.
+* **अग्र्य कर्म (Charaka Samhita Su. 25):** *विडङ्गं क्रिमिघ्नानां श्रेष्ठम्* — Vidanga is the foremost drug among all anthelmintics (*Krimighna*).
+* **प्रकार एवं ग्राह्याग्राह्यत्व (Varieties & Acceptability):**
+  * **प्रकार:** *Embelia ribes* Burm.f. (genuine *Vidanga* — small 3–4 mm fruits, higher embelin) vs *Embelia tsjeriam-cottam* (larger fruits, lower embelin, commonly traded as substitute).
+  * **ग्राह्य लक्षण (Genuine Fruit):** Small, reddish-brown to blackish globular berries with a persistent 5-partite calyx, apical style beak, and a single reddish-brown **white-spotted seed (*चित्रतण्डुल / Chitratandula*)**.
 
 #### **8. Recent Research Updates**
 * Embelin exhibits significant anthelmintic, antibacterial, antifungal, and anti-biofilm activities against intestinal parasites and pathogens.
@@ -76,3 +80,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat labeled pencil diagram of a globose 1-seeded berry with a tiny apical beak and 5-partite persistent calyx (resembling black pepper), alongside the spotted seed (*Chitratandula*).
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 13 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 7 | **Short Answer (3M):** 5 | **MCQ (1M):** 0
+* **Question Points Asked:** Agrya Karma, Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3010 | 28-Aug-2025 | Short Answer (3M)]:* 15. Write part used in Jatiphala and Vidanga.
+  * *[1264 | 25-Aug-2026 | SAQ (5M)]:* 10. Matra and Vishista Yoga of a) Vidanga b) Madanaphala c) Twak

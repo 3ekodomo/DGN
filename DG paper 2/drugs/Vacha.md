@@ -78,3 +78,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat labeled pencil diagram of the horizontal jointed rhizome (showing V-shaped leaf scars above and rootlet scars below), sword-like leaves, and a lateral cylindrical spadix emerging from the spathe.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 15 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 4 | **Short Answer (3M):** 11 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Dosage (Matra), Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3032 | 25-Aug-2026 | SAQ (5M)]:* 4. Write Latin Name, Family Name and Botanical description of a) Ardraka b) Vacha
+  * *[3010 | 28-Aug-2025 | Short Answer (3M)]:* 13. Write the dosage of Vatsanabha and Vacha.
+  * *[1264 | 15-Mar-2025 | Short Answer (3M)]:* 21. Rasa Panchaka of Vacha

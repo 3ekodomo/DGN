@@ -101,3 +101,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **5-cocci spiny schizocarpic fruit of *Tribulus terrestris*** showing a *single wedge-shaped coccus with 2 long upper and 2 short lower spines*, plus an *abruptly pinnate leaf*.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 17 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 11 | **Short Answer (3M):** 4 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 8 | Question]:* 17. Synonym of Gokshura __________ A. Trikantaka B. Shwadamshtra C. Swadukantaka D. All of the above
+  * *[3032 | 24-Feb-2026 | SAQ (5M)]:* 8. Write in detail about the botanical name, family name, external morphology and useful parts of a) Dhataki b) Gokshura
+  * *[3032 | 28-Aug-2025 | SAQ (5M)]:* 7. Write the Therapeutic uses of a)Gokshura b)Katuki
+  * *[1264 | 15-Mar-2025 | SAQ (5M)]:* 5. Explain the Amayeeka Prayoga of Gokshura
+  * *[1264 | 24-Feb-2026 | Short Answer (3M)]:* 21. Useful parts of Gokshura, Shalmali and Yastimadhu.

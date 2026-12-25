@@ -74,3 +74,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat labeled pencil diagram of a trifoliate (3-leaflet) compound leaf, a flower with long exserted stamens, and a globose fruit borne on an elongated gynophore.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 6 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 2 | **Short Answer (3M):** 2 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Dosage (Matra), Family, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | LAQ (10M)]:* 3. Write the botanical name, family, synonyms, botanical description, rasa panchaka, useful parts, karma, rogaghnata, dose, therapeutic uses of a) M aricha b) Varuna
+  * *[3611 | Page 9 | Question]:* 29. Prabhava of Varuna is ________ A. Gandamaalahara B. Ashmaribhedana C. Pramehaghna D. Hridya

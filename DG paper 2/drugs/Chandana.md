@@ -58,6 +58,16 @@
   * तैल (Oil): 5–10 drops
 * **विशिष्ट योग (Important Formulations):** चन्दनासव (Chandanasava), चन्दनादि चूर्ण (Chandanadi Churna), चन्दनबला लाक्षादि तैल (Chandanabalalakshadi Taila), षडङ्ग पानीय (Shadanga Paniya), कामदुधा रस (Kamadudha Rasa).
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):** *Santalum spicatum* (Australian sandalwood), *Erythroxylum monogynum* (Bastard sandalwood), *Osyris wightiana*, and *Pterocarpus santalinus* (Raktachandana — used for different properties); oil is adulterated with cedarwood oil or castor oil.
+* **प्रकार (Types per Bhavaprakasha & Raja Nighantu):**
+  * **Bhavaprakasha (4 types):**
+    1. **श्वेत चन्दन (Shweta Chandana / श्रीखण्ड):** *Santalum album* L. (Best among all; *Shita Virya*).
+    2. **रक्त चन्दन (Rakta Chandana):** *Pterocarpus santalinus* L.f. (Fabaceae; reddish heartwood, *Tikta-Madhura*, *Shita*, non-aromatic).
+    3. **पीत चन्दन / कालीयक (Peeta / Kaliyaka Chandana):** *Coscinium fenestratum* (Gaertn.) Colebr. (yellowish wood).
+    4. **पत्राङ्ग / कुचन्दन (Patranga / Kuchandana):** *Caesalpinia sappan* L. (used as substitute for *Rakta Chandana*).
+  * **Raja Nighantu (5–7 types):** Includes *Shrikhanda*, *Peetachandana*, *Raktachandana*, *Kaliyaka*, *Barbarika (बर्बरिक)*, *Harichandana*, and *Shabari*.
+* **अग्र्य कर्म (Charaka Su. 25):**
+  * **श्वेत चन्दन:** *दाहप्रशमन-अङ्गरागप्रशस्तानाम्* (Foremost among drugs that pacify burning sensation and enhance body fragrance/complexion).
+  * **रक्त चन्दन vs श्वेत चन्दन:** *Shweta Chandana* is aromatic, cooling, and preferred for *Daha, Trishna, Mutrakrichhra,* and *Angaraga*; *Rakta Chandana* is non-aromatic, *Guru-Ruksha*, and specifically indicated in *Raktapitta, Netraroga, Vrana,* and *Kushtha*.
 
 #### **8. Recent Research Updates**
 * Alpha-santalol exhibits potent anti-inflammatory (inhibits COX-2 and pro-inflammatory cytokines), antimicrobial (especially against *Neisseria gonorrhoeae* and *Staphylococcus aureus*), and urinary antiseptic properties.
@@ -66,3 +76,12 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw an opposite pair of elliptic-ovate leaves with a small panicle of 4-lobed flowers and a globose drupe, and note **Alpha-santalol** as the key marker compound of the heartwood oil.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 17 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 5 | **Short Answer (3M):** 12 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Test of Genuinity, Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3032 | 24-Feb-2026 | Short Answer (3M)]:* 14. Types of Chandana according to Bhavaprakasha and Rajanighantu
+  * *[3010 | 15-Mar-2025 | SAQ (5M)]:* 5. Chandana dwaya and write prashasta chandana lakshana
+  * *[1264 | 15-Mar-2025 | SAQ (5M)]:* 6. Write the Latin name, family and Habitat of a) Ahiphena b) Tulasi c) Rakta Chandana
+  * *[1264 | 24-Feb-2026 | SAQ (5M)]:* 9. Write varieties of Haridra, Chandana and Karaveera.

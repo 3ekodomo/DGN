@@ -78,3 +78,11 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw an **opposite lanceolate leaf**, a **4-petaled white flower** with a dense central cluster of **stamens**, and a magnified single **stamen** showing the filament and **linear 2-celled anther** (official drug part).
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 7 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 3 | **Short Answer (3M):** 3 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 25-Aug-2026 | SAQ (5M)]:* 11. Write the botanical name, family, morphology and important uses of Nagakesara
+  * *[3611 | 28-Aug-2025 | LAQ (10M)]:* 3. Describe morphology (external features) along with their respective morphology based synonyms with neat labelled diagram of Vasa and Nagakeshara.
+  * *[3010 | 24-Feb-2026 | Short Answer (3M)]:* 16. Write two Aamayika prayogas of Manjista and Nagakesara.

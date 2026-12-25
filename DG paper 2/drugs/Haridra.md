@@ -89,6 +89,12 @@
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * **Adulteration:** Powder adulterated with *Curcuma aromatica* (Vanaharidra), *Curcuma zedoaria* (Karchura), starch, sawdust, or **metanil yellow** (toxic synthetic dye).
   * **Substitute:** *दारुहरिद्रा (Daruharidra — Berberis aristata)* in *Raktavikara* and *Netraroga*.
+* **प्रकार (Varieties of Haridra):**
+  * **हरिद्रा (Haridra):** *Curcuma longa* L. (official/common turmeric)
+  * **दारुहरिद्रा (Daruharidra):** *Berberis aristata* DC. (Tree turmeric)
+  * **आम्रगन्धि हरिद्रा (Amragandhi Haridra):** *Curcuma amada* Roxb. (Mango ginger)
+  * **वनहरिद्रा (Vanaharidra):** *Curcuma aromatica* Salisb. (Wild turmeric)
+  * **कर्पूरहरिद्रा (Karpuraharidra):** *Curcuma caesia* / *Curcuma aromatica* (Camphor-scented variety)
 
 ---
 
@@ -101,3 +107,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **branched rhizome of *Curcuma longa*** showing the *mother bulb, lateral fingers, transverse annular rings, and bud scars*, alongside a *broadly lanceolate leaf with parallel pinnate veins*.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 24 total appearances — **LAQ (10M):** 2 | **SAQ (5M):** 17 | **Short Answer (3M):** 4 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga), Varieties (Bheda)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 24-Feb-2026 | LAQ (10M)]:* 1. Write the Botanical Name, family, synonyms, morphology, part used, rasa panchaka and uses of a) Ashoka b) Haridra
+  * *[3611 | 25-Aug-2026 | SAQ (5M)]:* 6. Write the paryayas with meaning of a. Arjuna b. Haridra
+  * *[3611 | 28-Aug-2025 | SAQ (5M)]:* 7. Write two synonyms, दोषघ्नता(doshaghnata), विशिष्टयोग(vishishta yoga), मुख्यकर्म(Main action) and indication of Haridra.
+  * *[3611 | Page 11 | Question]:* 16. Reserpine alkaloid is found in which of the following drug? A. Sarpagandha B. Haridra C. Rasona D. Rasna
+  * *[3032 | 25-Aug-2026 | SAQ (5M)]:* 10. Write Botanical Name and Useful parts of a) Amragandhi Haridra b) Aparajita c) Vata d) Taruni e) Talamuli

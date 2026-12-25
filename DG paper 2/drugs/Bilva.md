@@ -68,3 +68,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a trifoliate leaf with axillary spines alongside a globose woody fruit cut in transverse section showing 8–15 locules filled with mucilage and seeds.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 25 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 18 | **Short Answer (3M):** 5 | **MCQ (1M):** 1
+* **Question Points Asked:** Agrya Karma, Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 9 | Question]:* 26. According to charakacharya _________ Vata haraanaam A. Raasna B. Shallaki C. Bilva D. Rasona
+  * *[3611 | 28-Aug-2025 | SAQ (5M)]:* 8. Write अग्र्य (Agrya) karma of these drugs – Chitrak, Rasna, Chandan, Bilwa, Trivrut.
+  * *[3032 | 11-Mar-2025 | SAQ (5M)]:* 2. Write Sanskrit Name, Botanical Name, Family, Habit, part used and indications of Bilwa and Meshasringi. 10 x 5 = 50 Marks
+  * *[3010 | 25-Aug-2026 | SAQ (5M)]:* 6. Write two Paryayas and their meaning of A) Bilwa B) Aragwadha
+  * *[1264 | 15-Mar-2025 | Short Answer (3M)]:* 19. Properties of Pakwaphala Majja of Bilva

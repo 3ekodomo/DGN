@@ -67,6 +67,12 @@
   5. महाविषगर्भ तैल (Mahavishagarbha Taila)
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * *Aconitum napellus* L., *Aconitum balfourii*, and *Aconitum heterophyllum* (Ativisha — non-toxic, distinct) or exhausted roots; *Aconitum deinorrhizum* is commonly traded in India.
+* **शोधन विधि (Shodhana Procedure):**
+  1. **गोमूत्र शोधन (Gomutra Method):** Cut raw *Vatsanabha* tubers into small pea-sized pieces (*Chanaka-matra*), tie in a clean cloth (*Pottali*), and immerse in *Gomutra* (cow's urine) under direct sunlight for **3 days**, replacing *Gomutra* daily. Thereafter, remove the outer skin, wash thoroughly with warm water, dry in shade, and store.
+  2. **गोदुग्ध शोधन (Godugdha Method):** Tie cut pieces in a *Pottali* and perform *Swedana* (boiling) in *Godugdha* (cow's milk) using a *Dolayantra* for **3 hours**; wash with warm water, peel, dry, and store.
+* **विष लक्षण एवं चिकित्सा (Toxic Effects & Antidote):**
+  * **Toxic Effects:** Perioral and lingual numbness/tingling, nausea, vomiting, profuse sweating, hypotension, **bradycardia**, ventricular **arrhythmias**, and **respiratory depression** / paralysis.
+  * **Antidote & Management:** Classical antidote is **टङ्कण भस्म (Tankana Bhasma / Purified Borax)** with **गोघृत (Go-ghrita)** and **मधु (Madhu)**, or *Arjuna Twak Kwatha*; modern management includes gastric lavage, activated charcoal, **Atropine** (for bradycardia), and supportive cardiac/respiratory care.
 
 #### **8. Recent Research Updates**
 * Analytical (HPLC/LC-MS) studies confirm that classical *Gomutra* and *Godugdha Shodhana* hydrolyzes highly toxic aconitine and pseudoaconitine into significantly safer benzoylaconine and aconine derivatives.
@@ -75,3 +81,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat labeled pencil diagram of the conical/calf-navel-shaped tuberous root (*Kanda*), palmately 5-lobed incised leaf, and the characteristic helmet-shaped ("monk's hood") blue flower.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 27 total appearances — **LAQ (10M):** 2 | **SAQ (5M):** 12 | **Short Answer (3M):** 12 | **MCQ (1M):** 1
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Dosage (Matra), Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Shodhana, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Toxic Effects & Management, Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 25-Aug-2026 | LAQ (10M)]:* 3. Write the botanical name, family, morphology, properties, actions, therapeutic dosage and shodhana procedure of Vatsanabha
+  * *[3611 | Page 11 | Question]:* 23. ________ is to be used after shodhan. A. Ativisha B. Ashoka C. Varun D. Vatsanabha Page 2 of 3 BAMS - 3611 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP2 ( AUGUST-2025 )_APR-25
+  * *[3032 | 11-Mar-2025 | SAQ (5M)]:* 7. Write the Synonyms and Important Phyto constituents of Guggulu and Vatsanabha.
+  * *[3032 | 25-Aug-2026 | LAQ (10M)]:* 1. Write the Botanical Name, Family, Synonyms, Habit, Rasa Panchaka, Karma, useful parts, Therapeutic uses of a) Bala b) Vatsanabha.
+  * *[3010 | 15-Mar-2025 | SAQ (5M)]:* 7. Shodhana of Vatsanabha and its formulations in the market

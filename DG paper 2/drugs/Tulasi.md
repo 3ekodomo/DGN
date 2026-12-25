@@ -79,3 +79,12 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat labeled pencil diagram of a quadrangular stem bearing opposite serrate ovate leaves and a terminal verticillaster spike (*Manjari*) with whorled flowers.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 15 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 7 | **Short Answer (3M):** 5 | **MCQ (1M):** 2
+* **Question Points Asked:** Botanical Name, Dosage (Matra), Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 6 | Question]:* 32. Dose of Tulasi swarasa______ A. 10 to 20ml B. 25 to 50ml C. 3 - 6 ml D. 1 pala a)
+  * *[3611 | Page 9 | Question]:* 31. The inflorescence of Tulasi is ____________ A. Racemose B. Cymose C. Verticillaster D. Cyathium
+  * *[3032 | 25-Aug-2026 | SAQ (5M)]:* 6. Write Karma, Rogaghnata and Amayika prayoga of a) Ashoka b) Tulasi
+  * *[1264 | 15-Mar-2025 | SAQ (5M)]:* 6. Write the Latin name, family and Habitat of a) Ahiphena b) Tulasi c) Rakta Chandana

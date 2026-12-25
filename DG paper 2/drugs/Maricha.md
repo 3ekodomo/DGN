@@ -75,3 +75,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a clean pencil diagram of a **climbing stem with swollen node and broadly ovate 5–7 nerved leaf**, a **pendulous fruiting spike**, and a **wrinkled globose fruit with L.S. showing hollow/mealy perisperm**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 14 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 7 | **Short Answer (3M):** 7 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Family, Formulations (Vishishta Yoga), Karma & Doshaghnata, Morphology (Swarupa), Rasapanchaka, Synonyms (Paryaya), Therapeutic Indications (Amayika Prayoga), Useful Part (Prayojyanga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | 28-Aug-2025 | SAQ (5M)]:* 4. Describe the रसपंचक(Rasa panchak), दोषघ्नता(Doshaghnata), formulation, indication of Maricha & Vibhitaki. 8 x 5 = 40 Marks
+  * *[3010 | 24-Feb-2026 | SAQ (5M)]:* 6. Substantiate the action of Maricha and Chitraka as Deepana.

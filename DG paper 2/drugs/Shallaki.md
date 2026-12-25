@@ -71,6 +71,11 @@
 * **अपमिश्रण / प्रतिनिधि (Adulterants / Substitutes):**
   * **Adulterant:** *Garuga pinnata* Roxb., *Lannea coromandelica* gum (*Jhingan*), or *Pinus roxburghii* resin (*Sarala* / *Gandhabiroja*) mixed with *Kunduru*.
   * **Substitute:** *Guggulu* (*Commiphora wightii*) in *Sandhivata* and *Amavata*.
+* **ग्राह्याग्राह्यत्व एवं शुद्धता परीक्षा (Test of Genuinity of Kunduru Niryasa):**
+  * **Appearance & Odour:** Genuine *Kunduru* occurs as **pale yellow to greenish-amber translucent tears**, possessing a pleasant **aromatic balsamic odour**.
+  * **Chewing Test:** **Softens when chewed**, turning into a smooth, non-gritty, slightly bitter-aromatic waxy mass.
+  * **Flame Test:** **Burns readily with a pleasant frankincense aroma** without heavy acrid smoke.
+  * **Water Trituration Test:** **Insoluble in water**, forming a **uniform white milky emulsion** when triturated with water.
 
 #### **8. Recent Research Updates**
 * **AKBA (3-O-acetyl-11-keto-β-boswellic acid)** is a selective, non-redox inhibitor of **5-lipoxygenase (5-LOX)**, blocking leukotriene synthesis without causing gastric mucosal irritation like NSAIDs.
@@ -79,3 +84,13 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw an **imparipinnate compound leaf** with **crenate-serrate leaflets**, an axillary raceme of 5-petaled flowers with an **annular disc**, a **trigonous 3-valved fruit**, and **golden-amber tears of oleo-gum-resin (*Kunduru*)**.
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 16 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 3 | **Short Answer (3M):** 7 | **MCQ (1M):** 5
+* **Question Points Asked:** Botanical Name, Chemical Constituents, Family, Karma & Doshaghnata, Rasapanchaka, Test of Genuinity, Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3611 | Page 6 | Question]:* 31. Boswellia serrata is taken as source for_________ A. Manjista B. Karavira C. Shallaki D. Ashoka
+  * *[3611 | Page 9 | Question]:* 26. According to charakacharya _________ Vata haraanaam A. Raasna B. Shallaki C. Bilva D. Rasona
+  * *[3611 | Page 9 | Question]:* 27. Kunduru is the niryasa of ___________ A. Shalmali B. Guggulu C. Shallaki D. Shaala
+  * *[3611 | 28-Aug-2025 | MCQ (1M)]:* 14. What is botanical name of Shallaki? A. Allium sativum B. Hemidesmusindicus C. Barleriaprionitis D. Boswelliaserrata Page 1 of 3 BAMS - 3611 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP2 ( AUGUST-2025 )_APR-25
+  * *[3611 | Page 11 | Question]:* 20. Mocharasa is niryas of ______________ A. Sarja B. Shallaki C. Sariva D. Shalmali

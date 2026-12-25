@@ -75,3 +75,9 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a **sinuate-lobed ovate leaf** with **prickles on the midrib**, a **blue-purple 5-lobed flower** with a **yellow anther cone**, and a **small globose berry** (orange-yellow when ripe).
+
+#### **10. PYQ Summary & Recently Asked Points**
+* **Exam Frequency (2014–2026):** 2 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 2 | **Short Answer (3M):** 0 | **MCQ (1M):** 0
+* **Question Points Asked:** Botanical Name, Family, Formulations (Vishishta Yoga), Full 10-Mark Drug Profile, Morphology (Swarupa), Therapeutic Indications (Amayika Prayoga)
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[1264 | 25-Aug-2026 | SAQ (5M)]:* 2. Explain in detail about Latin name, family, swaroopa and uses of a) Haridra b) Bruhati 10 x 5 = 50 Marks
