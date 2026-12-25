@@ -11,6 +11,8 @@
 4. Detail all **१० परादि गुण** with classical definitions, clinical/pharmaceutical examples, and research updates (`MK`).
 5. Prepare exam-ready notes on **स्निग्ध vs. रूक्ष गुण** (`SAQ`) and **शारीर गुण एवं चिकित्सा उपयोगिता** (`LAQ`).
 
+![41 Gunas & 20 Gurvadi Guna Chart](https://i.ibb.co/MxBQgnjd/chart-03-guna-41.png)
+
 ---
 
 ## 2. Etymology, Definition & Classification of 41 Gunas
@@ -44,6 +46,35 @@
 ---
 
 ## 3. विंशति गुर्वादि / शारीर गुण (All 20 Gurvadi Gunas in Detail)
+
+> **Classical Shloka (अष्टाङ्ग हृदय, सूत्रस्थान १/१८ — सम्पूर्ण २० गुर्वादि गुण):**
+> **गुरुमन्दहिमस्निग्धश्लक्ष्णसान्द्रमृदुस्थिराः ।**
+> **गुणाः ससूक्ष्मविशदा विंशतिः सविपर्ययाः ॥**
+>
+> *Meaning:* **गुरु** (heavy), **मन्द** (slow), **हिम / शीत** (cold), **स्निग्ध** (unctuous), **श्लक्ष्ण** (smooth), **सान्द्र** (dense), **मृदु** (soft), **स्थिर** (stable), **सूक्ष्म** (subtle), and **विशद** (clear) — these ten along with their ten opposites (**लघु, तीक्ष्ण, उष्ण, रूक्ष, खर, द्रव, कठिन, सर, स्थूल, पिच्छिल**) constitute the **२० गुर्वादि / शारीर गुण**.
+
+> **Classical Shlokas on Key Gunas (सुश्रुत संहिता, सूत्रस्थान ४६/५१५–५२४ & भावप्रकाश / हेमाद्रि):**
+> * **शीत एवं उष्ण (सुश्रुत सू. ४६/५१५–५१६):**
+>   **ह्लादनः स्तम्भनः शीतो मूर्च्छादाहतृषापहः ।**
+>   **उष्णस्तद्विपरीतः स्यात् पाचनश्च विशेषतः ॥**
+> * **स्निग्ध एवं रूक्ष (सुश्रुत सू. ४६/५१७–५१८):**
+>   **स्निग्धो वातहरः श्लेष्मकारी वृष्यो बलावहः ।**
+>   **रूक्षस्तद्विपरीतः स्याद्विशेषात् स्तम्भनः खरः ॥**
+> * **पिच्छिल एवं विशद (सुश्रुत सू. ४६/५१९–५२०):**
+>   **पिच्छिलो जीवनो बल्यः सन्धानः श्लेष्मलो गुरुः ।**
+>   **विशदो विपरीतश्च क्लेदाचूषणरोपणः ॥**
+> * **तीक्ष्ण एवं सूक्ष्म (सुश्रुत सू. ४६/५२१ & भावप्रकाश):**
+>   **तीक्ष्णः सङ्ग्राहको दाहपाकस्रावकरो मतः ।**
+>   **सूक्ष्मस्तु सूक्ष्मच्छिद्रेषु स्रोतःसु प्रविशेद् द्रुतम् ॥**
+> * **गुरु एवं लघु (भावप्रकाश / हेमाद्रि):**
+>   **गुरुर्वातहरः पुष्टिश्रेष्ठो बलावहः कफकृच्चिरपाकी च ।**
+>   **लघुः कफहरः शीघ्रपाकी रोपण एव च ॥**
+> * **हेमाद्रि कर्म-शक्ति लक्षण (अ.हृ. सू. १/१८ टीका):**
+>   **यस्य बृंहणे शक्तिः स गुरुः, यस्य लङ्घने शक्तिः स लघुः ।**
+>   **यस्य स्तम्भने शक्तिः स शीतः, यस्य स्वेदने शक्तिः स उष्णः ।**
+>   **यस्य क्लेदने शक्तिः स स्निग्धः, यस्य शोषणे शक्तिः स रूक्षः ।**
+>   **यस्य शोधने शक्तिः स तीक्ष्णः, यस्य विवरणे शक्तिः स सूक्ष्मः ।**
+>   **यस्य क्षालने शक्तिः स विशदः, यस्य लेपने शक्तिः स पिच्छिलः ॥**
 
 According to **सुश्रुत संहिता (सूत्रस्थान ४६/५१५–५२४)** and **हेमाद्रि** (commentary on अष्टाङ्ग हृदय सूत्रस्थान १/१८: *“कर्मणः शक्तिरेव गुणः”*), each of the 20 Gunas has a specific **लक्षण / कर्म** (*यस्य बृंहणे शक्तिः स गुरुः* — potency-based definition). They exist in **१० द्वन्द्व (10 opposite pairs)**:
 
@@ -288,3 +319,20 @@ According to **सुश्रुत संहिता (सूत्रस्�
 * **LAQ (Frequent):** *"Define Guna, classify 41 Gunas, and explain Paradi Guna with clinical examples."* (10 Marks)
 * **MCQ:** *"Number of Paradi Gunas according to Charaka:"* → **10**.
 * **MCQ:** *"Which Paradi Guna is responsible for Gunantaradhana (transformation of properties)?"* → **संस्कार**.
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 274 total appearances — **LAQ (10M):** 30 | **SAQ (5M):** 89 | **Short Answer (3M):** 137 | **MCQ (1M):** 18
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | 21-Feb-2026 | LAQ (10M)]:* 1. Write in detail about Shareera guna with its clinical utility.
+  * *[3610 | 21-Feb-2026 | SAQ (5M)]:* 9. Write Ingredients, Guna Karma of Brihmaneeva dashemani gana.
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 12. Describe Composition, Gunakarma and combined therapeutic effect of Chaturbeeja. 20 x 1 = 20 Marks
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 13. Dravya Guna Shastra deals with A. Guna B. Karma C. Prayoga D. All the above
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 14. Ahara dravyas are predominated by A. Rasa B. Guna C. Veerya D. Vipaka
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 15. xÉUÉå______mÉëÉå£üÈ || (saro__________proktah ||) A. pÉåSlÉ (Bhedana) B. AlÉÑsÉÉåqÉlÉ: (Anulomanah) C. xÉëÇxÉlÉ (Sramsana) D. UåcÉlÉ (Rechana) Page 1 of 3 BAMS - 3610 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP1 ( FEBRUARY-2026 )_OCT...
+* **Key 10-Mark LAQ Patterns:**
+  * *[3610 | 21-Feb-2026]:* 1. Write in detail about Shareera guna with its clinical utility.
+  * *[3610 | 21-Aug-2026]:* 1. Explain Paradi gunas along with their therapeutic utility
+  * *[3610 | 21-Aug-2026]:* 2. Enumerate Rasas, and write laxana, guna, karma , atiyogajanyavyadhis of Amla rasa and Kashaya rasa
+  * *[3610 | 22-Aug-2025]:* 1. Classify Guna. Write Guna karma, Clinical application and research updates of Shita & Ushna Guna

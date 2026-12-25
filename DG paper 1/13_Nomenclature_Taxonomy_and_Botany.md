@@ -34,6 +34,22 @@ Classical **निघण्टु** texts (such as **राजनिघण्ट
 | **6** | **वीर्य** | Based on pharmacological potency (**वीर्य**), dominant therapeutic action (**कर्म**), or clinical indication | • **ज्वरघ्नी** (for **गुडूची**): *ज्वरं हन्ति इति* (potent antipyretic)<br>• **कुष्ठघ्नी** (for **खदिर** — *Acacia catechu*): *कुष्ठं हन्ति इति* (specific for skin disorders)<br>• **मेध्या** (for **ब्राह्मी** — *Bacopa monnieri*): *मेधां वर्धयति* (enhances intellect/nootropic)<br>• **दीपनी** (for **अजमोदा** — *Apium graveolens*): *अग्निं दीपयति* (stimulates digestive fire) |
 | **7** | **इतरयोग** | Based on mythological association, legend, deity, or special external connection | • **अमृता** (for **गुडूची**): originated from drops of **अमृत** during **समुद्रमन्थन**<br>• **शिवप्रिया** (for **धत्तूर** — *Datura metel*): sacred offering to Lord Shiva<br>• **रुद्राक्ष** (*Elaeocarpus ganitrus*) — *रुद्रस्य अक्षि* (believed to originate from Shiva's tears)<br>• **अशोक** (*Saraca asoca*) — *न शोकः यस्मात्* (removes grief; associated with mythological legends) |
 
+### 2.1 धन्वन्तरि निघण्टु (Dhanvantari Nighantu) *(PYQ SAQ 5M — 3031 Mar 2025)*
+* **Author & Period:** Attributed to **महेन्द्र भोगिक** (Mahendra Bhogika); composed around **10th century CE** (some scholars place its earliest stratum between 8th–10th century CE).
+* **Alternative Name:** Originally titled **द्रव्यावली** (Dravyavali), later expanded with synonyms and properties as **धन्वन्तरि निघण्टु**.
+* **Structure — ७ वर्ग (7 Vargas):**
+  1. **गुडूच्यादि वर्ग** (herbs led by *गुडूची*)
+  2. **शतपुष्पादि वर्ग** (aromatic & carminative seeds/roots)
+  3. **चन्दनादि वर्ग** (fragrant woods, resins, and flowers)
+  4. **करवीरादि वर्ग** (toxic, purgative, and potent medicinal plants)
+  5. **आम्रादि वर्ग** (fruits, trees, and dietary plants)
+  6. **सुवर्णादि वर्ग** (metals, minerals, gems, and animal products)
+  7. **मिश्रकादि वर्ग** (compound groups like *त्रिफला, त्रिकटु, दशमूल, पञ्चकोल*, and pharmaceutical rules)
+* **Key Features & Historical Importance:**
+  * Recognized as the **earliest available independent निघण्टु** (lexicon of *द्रव्यगुण*) in Ayurveda.
+  * Bridges the **बृहत्त्रयी** era and medieval **निघण्टु** literature; served as the foundational model for later lexicons such as **मदनपाल निघण्टु**, **राजनिघण्टु**, and **भावप्रकाश निघण्टु**.
+  * Systematically documents **पर्याय** (synonyms), **रस-गुण-वीर्य-विपाक**, **दोषकर्म**, and **आमयिक प्रयोग** (therapeutic indications) in concise verse form, along with **मिथ्या-प्रयोग** / **मिश्रक** groupings.
+
 ---
 
 ## 3. वैदिक वर्गीकरण (Vedic Taxonomy)
@@ -190,3 +206,15 @@ A **Herbarium** is a repository of dried, pressed, and preserved plant specimens
 * **MCQ:** **वट** (*Ficus benghalensis*) belongs to which category in **बृहत्त्रयी**? → **वनस्पति**.
 * **MCQ:** Starting date for priority of botanical names under **ICN** is → **1 May 1753** (*Species Plantarum*).
 * **MCQ:** Standard dimensions of a **Herbarium Sheet** are → **$29 \times 41.5\text{ cm}$** ($11.5 \times 16.5\text{ inches}$).
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 92 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 70 | **Short Answer (3M):** 22 | **MCQ (1M):** 0
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3031 | 06-Mar-2025 | SAQ (5M)]:* 11. Dhanvantari Nighantu
+  * *[3031 | 21-Feb-2026 | SAQ (5M)]:* 10. Write about the importance of Rajanighantu
+  * *[3031 | 21-Aug-2026 | SAQ (5M)]:* 2. Write in detail about the basis of nomenclature of dravya 10 x 5 = 50 Marks
+  * *[3031 | 21-Aug-2026 | Short Answer (3M)]:* 18. Rajanighantu
+  * *[3031 | 22-Aug-2025 | SAQ (5M)]:* 9. Write a note on Dhanwantari nighantu.
+  * *[3009 | 11-Mar-2025 | SAQ (5M)]:* 9. Write about Dhanvantari nighantu

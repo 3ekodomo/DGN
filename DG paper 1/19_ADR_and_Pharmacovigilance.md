@@ -142,3 +142,19 @@ Launched by the **Ministry of AYUSH** in **2008** and revamped in **2018** as **
 * **MCQ:** Media used for **भल्लातक शोधन** to adsorb caustic bhilawanol is → **इष्टिका चूर्ण** (brick powder).
 * **MCQ:** Web-based software used for ADR reporting to WHO-UMC is → **VigiFlow**.
 * **MCQ:** Co-administration of **यष्टिमधु** with **Digoxin** increases toxicity risk due to → **Hypokalemia**.
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 62 total appearances — **LAQ (10M):** 3 | **SAQ (5M):** 31 | **Short Answer (3M):** 23 | **MCQ (1M):** 5
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | Page 6 | Question]:* 29. National Pharmacovigilance coordination Centre for ASU is located at A. All India Institute of Ayurveda, New Delhi B. National Institute of Ayurveda, Jaipur C. Banaras Hindu University, Varanasi D. All the above
+  * *[3610 | Page 8 | Question]:* 21. Twak, ela, patra and Naga kesara comes under __________ A. Chaturjataka B. Chaturusana C. Chaturbadra D. None of the above
+  * *[3610 | Page 9 | Question]:* 28. National Pharmacovigilance Coordination Center (NPvCC) is _____________ A. All India Institute of Ayurveda New Delhi B. BHU Varnasi C. IPGTRI Jamnagar D. GAMC Tvm
+  * *[3610 | Page 11 | Question]:* 24. Karma of Nagakeshara is A. Anulomana B. Pachana C. Samshamana D. Samshodhana
+  * *[3610 | Page 11 | Question]:* 25. An unique database “Vigibase” related to A. Pharmaceutics B. Pharmacotherapeutics C. Pharmacovigilance D. Pharmacodynamics
+  * *[3031 | 06-Mar-2025 | LAQ (10M)]:* 1. Define Rasa, Meaning of Rasa in various contexts. Write Shadrasa Guna Karma.
+* **Key 10-Mark LAQ Patterns:**
+  * *[3031 | 06-Mar-2025]:* 1. Define Rasa, Meaning of Rasa in various contexts. Write Shadrasa Guna Karma.
+  * *[3009 | 21-Aug-2026]:* 1. Define Rasa. Write the laxana, guna and karma of Tikta rasa. Write the clinical importance of Shadrasa.
+  * *[1263 | 21-Aug-2026]:* 1. Explain Dravyasya panchabhoutikatwam and panchabhoutika composition of shadrasas.

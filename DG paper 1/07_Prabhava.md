@@ -200,3 +200,17 @@ Modern pharmacology deciphers **प्रभाव** (**अचिन्त्य
 11. **MCQ:** **अर्जुन** (*Terminalia arjuna*) acts as a specific **हृद्य** agent despite having **कषाय रस** due to: → **प्रभाव** (**व्याधिप्रत्यनीक**).
 12. **MCQ:** According to **चक्रपाणिदत्त**, **प्रभाव** arises from: → **विचित्रमहाभूतसन्निवेश** (**द्रव्यस्वभावविशेष**).
 13. **MCQ:** **खदिर** in **कुष्ठ** and **भल्लातक** in **अर्श** are examples of: → **व्याधिप्रत्यनीक प्रभाव**.
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 47 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 25 | **Short Answer (3M):** 17 | **MCQ (1M):** 4
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | 21-Feb-2026 | SAQ (5M)]:* 5. Dravya vargeekarana on the bases of Yoni bheda and Prabhava bheda.
+  * *[3610 | 21-Feb-2026 | SAQ (5M)]:* 8. What is meant by Prabhava and write its clinical application and research updates.
+  * *[3610 | Page 5 | Question]:* 19. Rasa will be suppressed by vipak veerya prabhava, when they posses A. Samana bala. B. Vishama bala. C. Prabala bala. D. None of the above
+  * *[3610 | 21-Aug-2026 | SAQ (5M)]:* 8. Describe Samanapratyayarabdha and Vichitrapratyayarabdha with examples
+  * *[3610 | 21-Aug-2026 | MCQ (1M)]:* 14. According to Vagbhata classification of dravya on basis of dosha prabhava__________ A. Shamana, kopana, swasthahita B. Langhana brumhana C. Vriddi kshaya D. None of the above
+  * *[3610 | 22-Aug-2025 | MCQ (1M)]:* 12. Explain Prabhava Laxana and differentiate Prabhava and Vichitra Pratyarabdhata 20 x 1 = 20 Marks
+* **Key 10-Mark LAQ Patterns:**
+  * *[3009 | 13-Mar-2024]:* 1. Define Prabhava. Write the concept of Prabhava with examples.

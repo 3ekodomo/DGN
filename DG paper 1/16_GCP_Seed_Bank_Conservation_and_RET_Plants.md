@@ -157,3 +157,15 @@ The **International Union for Conservation of Nature (IUCN)** classifies species
 | **Seed Bank** | **$-18^\circ\text{C}$ to $-20^\circ\text{C}$** (long-term) | Dried **Orthodox seeds** ($< 5\%$ moisture) | Decades to 100+ years | **अश्वगन्धा, तुलसी, शतावरी** |
 | **Cryopreservation** | **$-196^\circ\text{C}$** (Liquid $\text{N}_2$) | Embryos, shoot tips, pollen, somatic embryos | Indefinite | **Recalcitrant seeds** (**निम्ब, अशोक, रक्तचन्दन**) |
 | **Tissue Culture** | **$22\text{–}25^\circ\text{C}$** (*in-vitro*) | Nodal segments, meristems, callus | Short-to-medium (subculturing) | Rapid mass propagation of **अतिविषा, कुटकी, गुग्गुलु** |
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 20 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 8 | **Short Answer (3M):** 10 | **MCQ (1M):** 2
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | Page 6 | Question]:* 26. Conservation of medicinal plants promotes A. Good agriculture practices B. Good collection practices C. Good storage practices D. All the above
+  * *[3610 | Page 8 | Question]:* 25. Sexual and asexual methods are example for__________ A. Collection B. Propagation C. Preparation D. Conservation
+  * *[3031 | 21-Aug-2026 | SAQ (5M)]:* 10. State the reasons for threat and conservation of medicinal plants
+  * *[3009 | 11-Mar-2025 | SAQ (5M)]:* 11. Write briefly about endangered species
+  * *[3009 | 21-Feb-2026 | Short Answer (3M)]:* 18. Mention two endangered species of medicinal plants.
+  * *[3009 | 22-Aug-2025 | Short Answer (3M)]:* 21. Cultivation of Medicinal Plants

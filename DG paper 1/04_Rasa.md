@@ -12,6 +12,8 @@
 5. Explain **अनुरस** and differentiate it from **प्रधान रस** (`MK`).
 6. Explain **रस सेवनक्रम** in **आहार** vs. **औषध** with complete physiological and clinical justification (`MK`).
 
+![Shadrasa, Taste Pathway & Sevanakrama Chart](https://i.ibb.co/HTqCyJY5/chart-04-shadrasa-pathway.png)
+
 ---
 
 ## 2. Etymology, Definition & Meanings in Various Contexts
@@ -38,15 +40,27 @@
 ## 3. रसोत्पत्ति एवं पाञ्चभौतिकत्व (Origin & Five-Elemental Constitution)
 
 ### A. रसोत्पत्ति (Origin of Rasas — चरक संहिता, सूत्रस्थान २६/९)
-* **जल** (water) is the **अधिष्ठान (material cause)** and **पृथ्वी** is the **आधार (base)** of all Rasas.
-* Initially, atmospheric water (**अन्तरिक्ष जल**) is **अव्यक्त रस** (unmanifest/tasteless).
-* As it falls to the earth and interacts with the **पञ्च महाभूत**, **ऋतु (seasons)**, and **सूर्य-चन्द्र (solar/lunar energies)**, six distinct Rasas (**षड्रस**) manifest depending on which **महाभूत** predominates.
+> **Classical Shloka (चरक संहिता, सूत्रस्थान २६/९):**
+> **खं सलिलं तेजो वायुः पृथिवी चेति पञ्च महाभूतानि ।**
+> **तेषां षण्णां रसानां योनिरुदकम् ॥**
+>
+> * **जल** (water) is the **अधिष्ठान (material cause)** and **पृथ्वी** is the **आधार (base)** of all Rasas.
+> * Initially, atmospheric water (**अन्तरिक्ष जल**) is **अव्यक्त रस** (unmanifest/tasteless).
+> * As it falls to the earth and interacts with the **पञ्च महाभूत**, **ऋतु (seasons)**, and **सूर्य-चन्द्र (solar/lunar energies)**, six distinct Rasas (**षड्रस**) manifest depending on which **महाभूत** predominates.
 
-### B. पाञ्चभौतिक Constitution (चरक vs. सुश्रुत)
+### B. पाञ्चभौतिक Constitution (चरक vs. सुश्रुत vs. वाग्भट)
 
 > **Classical Shloka (चरक संहिता, सूत्रस्थान २६/४०):**
 > **सोमातिरेकान्मधुरः, पृथिव्यग्निभ्यामम्लः, तोयाग्निभ्यां लवणः,**
 > **वाय्वग्निभ्यां कटुकः, वाय्वाकाशाभ्यां तिक्तः, वायुपृथिवीभ्यां कषायः ॥**
+
+> **Classical Shloka (अष्टाङ्ग हृदय, सूत्रस्थान १०/१–६ — षड्रस उत्पत्ति एवं लक्षण):**
+> **क्ष्माम्भोऽग्निमरुदम्बराणि पृथक् पञ्चैव भूतयः ।**
+> **क्ष्माम्भोभ्यां मधुरो जातः, क्ष्माग्निभ्यामम्ल उच्यते ॥ (१)**
+> **तोयाग्निभ्यां तु लवणो, वाय्वग्निभ्यां कटुः स्मृतः ।**
+> **वाय्वाकाशाभ्यां तिक्तः स्यात्, कषायो वायुभूमिजः ॥ (२)**
+> **तेषां विद्याद् रसं खलु प्राग् रसनोपनिपातिनम् ।**
+> **उदकाधारमव्यक्तं व्यक्तं पञ्चसु भूततः ॥ (३–६)**
 
 | # | रस | चरक संहिता (सूत्रस्थान २६/४०) | सुश्रुत संहिता (सूत्रस्थान ४२/३) | Chemical Constituents |
 | :-: | :--- | :--- | :--- | :--- |
@@ -84,10 +98,12 @@
 
 ## 5. षड्रस: लक्षण, गुण, कर्म एवं अतियोग (Detailed Study of Each of the 6 Rasas)
 
-> **Classical Shloka (चरक संहिता, सूत्रस्थान २६/४३ — संक्षिप्त परिचय):**
+> **Classical Reference (*चरक संहिता, सूत्रस्थान २६/४३*):**
 > Detailed *लक्षण*, *गुण*, *दोष–धातु–मल कर्म*, and *अतियोग लक्षण* of each of the six Rasas:
 
 ### 1. मधुर रस (Sweet Taste)
+> **शास्त्रीय श्लोक (*चरक सू. २६/४३(१)*):**
+> **तत्र मधुरो रसः शरीरसात्म्याद्रसरुधिरमांसमेदोऽस्थिमज्जौजःशुक्राभिवर्धन आयुष्यः षडिन्द्रियप्रसादनो बलवर्णकरः पित्तविषमारुतघ्नस्तृष्णादाहप्रशमनस्त्वच्यः केश्यः कण्ठ्यो बल्यः प्रीणनो जीवनस्तर्पणो बृंहणः स्थैर्यकरः क्षीणक्षतसन्धानकरो घ्राणमुखकण्ठौष्ठजिह्वाप्रह्लादनो दाहमूर्च्छाप्रशमनः षट्पदपिपीलिकानामिष्टतमः स्निग्धः शीतो गुरुश्च ॥**
 * **महाभूत:** पृथ्वी + जल.
 * **गुण:** **स्निग्ध, शीत, गुरु** (मृदु, पिच्छिल).
 * **लक्षण:** *मुखोपलेपः, आस्वादयतः प्रह्लादनं, देह-इन्द्रिय-मनः प्रीतिः* — Coats the oral cavity, imparts immediate pleasure, and satisfies the senses and mind.
@@ -97,6 +113,8 @@
 * **Chemical Constituents & Examples:** Sugars, polysaccharides, glycosides — **यष्टीमधु** (*Glycyrrhiza glabra*), **द्राक्षा** (*Vitis vinifera*), **शतावरी, इक्षु, गोदुग्ध, घृत, मधूक**.
 
 ### 2. अम्ल रस (Sour Taste)
+> **शास्त्रीय श्लोक (*चरक सू. २६/४३(२)*):**
+> **अम्लो रसो भक्तं रोचयति, अग्निं दीपयति, देहं बृंहयति, ऊर्जयति, मनो बोधयति, इन्द्रियाणि दृढीकरोति, बलं वर्धयति, वातमनुलोमयति, हृदयं तर्पयति, आस्यमास्रावयति, भुक्तमपकर्षयति, क्लेदयति, जरयति, प्रीणयति, लघुरुष्णः स्निग्धश्च ॥**
 * **महाभूत:** पृथ्वी + अग्नि *(चरक)* / जल + अग्नि *(सुश्रुत)*.
 * **गुण:** **स्निग्ध, उष्ण, लघु**.
 * **लक्षण:** *दन्तहर्षः, मुखस्रावः, स्वेदनं, मुखविशोधनं, कण्ठ-उरो-विदाहः* — Sets teeth on edge (**दन्तहर्ष**), induces profuse salivation, and cleanses the mouth.
@@ -106,6 +124,8 @@
 * **Chemical Constituents & Examples:** Citric, ascorbic, tartaric, malic acids — **आमलकी** (*Emblica officinalis*), **दाडिम** (*Punica granatum*), **तिन्तिडीक, अम्लवेतस, निम्बू, तक्र**.
 
 ### 3. लवण रस (Salty Taste)
+> **शास्त्रीय श्लोक (*चरक सू. २६/४३(३)*):**
+> **लवणो रसः पाचनः क्लेदनो दीपनश्छेदनो भेदनस्तीक्ष्णः सरो विकास्यधःस्रंस्यवकाशकरो वातहरः स्तम्भबन्धसंघातविधमनः सर्वरसप्रत्यनीकभूतो मास्यमास्रावयति, कफं विष्यन्दयति, मार्गान् विशोधयति, सर्वशरीरावयवान् मृदूकरोति, रोचयत्याहारम्, आहारयोगी, नात्यर्थं गुरुः स्निग्ध उष्णश्च ॥**
 * **महाभूत:** जल + अग्नि *(चरक)*.
 * **गुण:** **स्निग्ध, उष्ण, गुरु / तीक्ष्ण**.
 * **लक्षण:** *मुखक्लेदनं, विलायनं, कण्ठ-कपोल-दाहः* — Immediately moistens the mouth, liquefies Kapha, and causes mild burning in throat/cheeks.
@@ -115,6 +135,8 @@
 * **Chemical Constituents & Examples:** Inorganic salts (NaCl, KCl, sulphates) — **सैन्धव लवण** (rock salt), **सौवर्चल, बिड, सामुद्र, औद्भिद लवण**.
 
 ### 4. कटु रस (Pungent Taste)
+> **शास्त्रीय श्लोक (*चरक सू. २६/४३(४)*):**
+> **कटुको रसो वक्त्रं शोधयति, अग्निं दीपयति, भुक्तं शोषयति, घ्राणमास्रावयति, चक्षुर्विरेचयति, स्फुटीकरोतीन्द्रियाणि, अलसकश्वयथूपचयोदर्दाभिष्यन्दस्नेहस्वेदक्लेदमलानुपहन्ति, रोचयत्यशनं, कण्डूर्विनाशयति, व्रणानवसादयति, क्रिमीन् हिनस्ति, मांसं विलिखति, शोणितसंघातं भिनत्ति, बन्धांश्छिनत्ति, मार्गान् विवृणोति, श्लेष्माणं शमयति, लघुरुष्णो रूक्षश्च ॥**
 * **महाभूत:** वायु + अग्नि.
 * **गुण:** **रूक्ष, उष्ण, लघु**.
 * **लक्षण:** *जिह्वाग्र-उद्वेजनं, चिमिचिमायनं, अक्षि-नासा-आस्य स्रावः, कपोलदाहः* — Irritates/tingles the tip of the tongue, induces watering of eyes/nose, and produces warmth.
@@ -124,6 +146,8 @@
 * **Chemical Constituents & Examples:** Volatile oils, piperine, capsaicin, gingerol — **पिप्पली** (*Piper longum*), **मरिच** (*Piper nigrum*), **शुण्ठी, चित्रक, लशुन, हिङ्गु**.
 
 ### 5. तिक्त रस (Bitter Taste)
+> **शास्त्रीय श्लोक (*चरक सू. २६/४३(५)*):**
+> **तिक्तो रसः स्वयमरोचिष्णुरप्यरोचकघ्नो विषघ्नः क्रिमिघ्नो मूर्च्छादाहकण्डूकुष्ठतृष्णाप्रशमनस्त्वङ्मांसयोः स्थिरीकरणो ज्वरघ्नो दीपनः पाचनः स्तन्यशोधनो लेखनः क्लेदमेदोवसामज्जलसीकापूयस्वेदमूत्रपुरीषपित्तश्लेष्मोपशोषणो रूक्षः शीतो लघुश्च ॥**
 * **महाभूत:** वायु + आकाश.
 * **गुण:** **रूक्ष, शीत, लघु**.
 * **लक्षण:** *रसन-प्रतिहन्ति, मुख-विशोधनं, कण्ठ-शोषणं, अरोचक-हरं* — Masks/clears other tastes from the tongue, removes oral stickiness, and stimulates appetite despite being unpalatable.
@@ -133,6 +157,8 @@
 * **Chemical Constituents & Examples:** Alkaloids, bitter glycosides, sesquiterpene lactones — **निम्ब** (*Azadirachta indica*), **किराततिक्त, गुडूची, कटुकी, दारुहरिद्रा**.
 
 ### 6. कषाय रस (Astringent Taste)
+> **शास्त्रीय श्लोक (*चरक सू. २६/४३(६)*):**
+> **कषायो रसः संशमनः संग्राही सन्धानकरः पीडनो रोपणः शोषणः स्तम्भनः श्लेष्मरक्तपित्तप्रशमनः शरीरक्लेदस्योपयोक्ता रूक्षः शीतोऽलघुश्च ॥**
 * **महाभूत:** वायु + पृथ्वी.
 * **गुण:** **रूक्ष, शीत, गुरु**.
 * **लक्षण:** *जिह्वा-स्तम्भनं, कण्ठबन्धः, हृदय-उद्वेजनं, मुख-शोषणं* — Stiffens the tongue, constricts the throat, and dries the oral mucosa.
@@ -185,3 +211,24 @@ Unlike आहार, **औषध सेवनक्रम** does **not** follow 
 * **SAQ (5 Marks):** *"Explain Rasopalabdhi with modern taste receptors and neural pathway."*
 * **MCQ:** *"Prithvi + Agni Mahabhuta forms which Rasa according to Charaka?"* → **अम्ल रस** (whereas सुश्रुत states जल + अग्नि).
 * **MCQ:** *"Which receptor mediates Bitter (तिक्त) taste?"* → **T2R (GPCR)** (Sweet: T1R2/T1R3; Salty: ENaC; Sour: OTOP1).
+* **SAQ / Short Note (3031 Mar 2025): सम्पत् विरुद्ध (चरक संहिता, सूत्रस्थान २६/९५):**
+  > **सम्पद्विरुद्धं — अजातातिक्रान्तविपन्नरसमसम्पद्विरुद्धं विद्यात् ॥** *(चरक सू. २६/९५)*
+  * *Definition:* Consuming a substance whose natural **रस** and potency (**सम्पत्**) are either **अजात** (unripe/unmanifested), **अतिक्रान्त** (over-matured/spoiled), or **विपन्न** (destroyed/altered) is called **सम्पत् विरुद्ध**.
+  * *Examples:* Unripe sour **आम्र** (before **मधुर रस** develops), over-fermented or rotten fruits, and stale/worm-eaten grains.
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 249 total appearances — **LAQ (10M):** 18 | **SAQ (5M):** 100 | **Short Answer (3M):** 119 | **MCQ (1M):** 12
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | 21-Feb-2026 | LAQ (10M)]:* 2. Define Rasa. Enumerate rasa. Describe with justification Rasa Sevana krama in Ahara and Aushadha.
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 14. Ahara dravyas are predominated by A. Rasa B. Guna C. Veerya D. Vipaka
+  * *[3610 | Page 5 | Question]:* 16. pÉÉåeÉlÉÉaÉëå xÉSÉ mÉjrÉÇ _________ pÉ¤ÉhÉqÉç|| (bhojanagre sada pathyam___________bhakshanam ||) A. sÉuÉhÉ (Lavana) B. AÉSìïMü (Ardraka) C. Both A and B D. SÍkÉ( Dadhi)
+  * *[3610 | Page 5 | Question]:* 17. Rasavipaka vada is a synonym of A. Aniyata vipaka vada B. Dvividha vipaka vada C. Trividha vipaka vada D. All the above
+  * *[3610 | Page 5 | Question]:* 19. Rasa will be suppressed by vipak veerya prabhava, when they posses A. Samana bala. B. Vishama bala. C. Prabala bala. D. None of the above
+  * *[3610 | 21-Aug-2026 | LAQ (10M)]:* 2. Enumerate Rasas, and write laxana, guna, karma , atiyogajanyavyadhis of Amla rasa and Kashaya rasa
+* **Key 10-Mark LAQ Patterns:**
+  * *[3610 | 21-Feb-2026]:* 2. Define Rasa. Enumerate rasa. Describe with justification Rasa Sevana krama in Ahara and Aushadha.
+  * *[3610 | 21-Aug-2026]:* 2. Enumerate Rasas, and write laxana, guna, karma , atiyogajanyavyadhis of Amla rasa and Kashaya rasa
+  * *[3610 | 21-Aug-2026]:* 3. Define and describe rasayana and vajikarana karma along with correlation with contemporary pharmacological action, examples and clinical application
+  * *[3610 | 22-Aug-2025]:* 2. Write Panchabhautikata, lakshana (Characteristics), Guna Karma (properties & actions) and Ati sevanajanya vikara (excess usage) of Katu Rasa

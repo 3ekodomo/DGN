@@ -10,6 +10,8 @@
 3. Explain the mutual relationship and hierarchy of strength (**बलाबल**) among **रस, गुण, वीर्य, विपाक,** and **प्रभाव** (`DK`).
 4. Describe the physician's duty regarding **भेषज ज्ञान**, **चिकित्सा चतुष्पाद**, and utility across **अष्टाङ्ग आयुर्वेद** (`NK`).
 
+![Sapta Padartha & Balabala Chart](https://i.ibb.co/mr1LWy0Q/chart-01-sapta-padartha.png)
+
 ---
 
 ## 2. Etymology & Classical Definitions (निरुक्ति एवं परिभाषा)
@@ -74,13 +76,21 @@ The compound term **द्रव्यगुण विज्ञान** comprise
 
 ## 4. सप्त पदार्थ (Seven Fundamental Principles of Dravyaguna)
 
-**द्रव्यगुण विज्ञान** rests upon **सप्त पदार्थ** (Seven Fundamental Principles). **द्रव्य** is the physical substratum (**आश्रय**), whereas **गुण, रस, विपाक, वीर्य,** and **प्रभाव** are the dependent attributes/potencies (**आश्रयी / आधेय**) residing in **द्रव्य** to manifest **कर्म** (pharmacological action).
+**द्रव्यगुण विज्ञान** rests upon **सप्त पदार्थ** (Seven Fundamental Principles). **आचार्य यादवजी त्रिकमजी** (*द्रव्यगुण विज्ञानम्*) explicitly enumerates these **७ पदार्थ** as **द्रव्य, गुण, रस, वीर्य, विपाक, प्रभाव,** and **कर्म**. **द्रव्य** is the physical substratum (**आश्रय**), whereas **गुण, रस, विपाक, वीर्य,** and **प्रभाव** are the dependent attributes/potencies (**आश्रयी / आधेय**) residing in **द्रव्य** to manifest **कर्म** (pharmacological action).
+
+> **Classical Shloka (*चरक संहिता, सूत्रस्थान १/६८–६९* — Importance & Foundational Classification of Dravya):**
+> **किञ्चिद्दोषप्रशमनं किञ्चिद्धातुप्रदूषणम् ।**
+> **स्वस्थवृत्तौ मतं किञ्चित्त्रिविधं द्रव्यमुच्यते ॥ (६७/६८)**
+> **तत्पुनस्त्रिविधं प्रोक्तं जङ्गमौद्भिदपार्थिवम् ।**
+> **मधूनि गोरसाः पित्तं वसा मज्जाऽसृगामिषम् ॥ (६८/६९)**
+>
+> *Meaning:* Every substance (**द्रव्य**) in therapeutics is classified into three functional categories (**दोषप्रशमन, धातुप्रदूषण, स्वस्थहित**) and three natural sources (**जङ्गम, औद्भिद, पार्थिव**), establishing **द्रव्य** and its **गुण-कर्म** as the core foundation of clinical Ayurveda.
 
 > **Classical Shloka (*चरक संहिता, सूत्रस्थान २६/१३* & *आचार्य प्रियव्रत शर्मा*):**
 > **द्रव्यं रसो गुणो वीर्यं विपाकः शक्तिरेव च ।**
 > **कर्म च सप्तमं प्रोक्तं द्रव्यगुणविचक्षणैः ॥**
 >
-> *Meaning:* **द्रव्य** (substance), **रस** (taste), **गुण** (property), **वीर्य** (potency), **विपाक** (post-digestive transformation), **शक्ति / प्रभाव** (specific inexplicable power), and **कर्म** (pharmacological action) — these seven are the fundamental principles recognized by scholars of **द्रव्यगुण**.
+> *Meaning:* **द्रव्य** (substance), **रस** (taste), **गुण** (property), **वीर्य** (potency), **विपाक** (post-digestive transformation), **शक्ति / प्रभाव** (specific inexplicable power), and **कर्म** (pharmacological action) — these seven are the fundamental principles recognized by **आचार्य यादवजी त्रिकमजी** and scholars of **द्रव्यगुण**.
 
 ### Structural & Functional Hierarchy (Textual Hierarchy)
 * **Level 1 — Substratum (आश्रय):** **१. द्रव्य** (Physical substance; *समवायि कारण*)
@@ -216,7 +226,24 @@ To ensure **सम्पत्** (optimal potency), classical texts prescribe st
 
 ### PYQ Spotlight
 * **MCQ (RS-7, Feb 2026):** *"Dravyaguna Shastra deals with:"* → **गुण, कर्म, प्रयोग** (All of the above).
+* **MCQ (RS-7, Aug 2026):** *"Number of padarthas in Dravyaguna shastra according to Yadavji Trikamji Acharya:"* → **७ (सप्त पदार्थ: द्रव्य, गुण, रस, वीर्य, विपाक, प्रभाव, कर्म)**.
 * **MCQ:** *"How many Padarthas are accepted in Dravyaguna Vigyana?"* → **७ (सप्त पदार्थ)**.
 * **MCQ:** *"Which among Rasa, Virya, Vipaka, and Prabhava is the strongest when all are of equal strength?"* → **प्रभाव** (*चरक सू. २६/७१*).
 * **SAQ (3/5 Marks):** *"Define Dravyaguna Vigyana and explain Sapta Padartha with their mutual hierarchy."*
 * **SAQ (5 Marks):** *"Describe Bheshaja Chaturguna and the scope of Dravyaguna in Ashtanga Ayurveda."*
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 32 total appearances — **LAQ (10M):** 3 | **SAQ (5M):** 2 | **Short Answer (3M):** 25 | **MCQ (1M):** 2
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 13. Dravya Guna Shastra deals with A. Guna B. Karma C. Prayoga D. All the above
+  * *[3610 | 21-Aug-2026 | MCQ (1M)]:* 13. Number of padarthas in Dravyaguna shastra according to Yadavji Trivikramji Acharya _______ A. 5 B. 7 C. 9 D. 3
+  * *[3009 | 11-Mar-2025 | Short Answer (3M)]:* 22. Antihelmentic ****** BAMS - 3009 - DRAVYAGUNA VIGYANA - DVTP1 ( MARCH-2025 )_OCT-24
+  * *[3009 | 21-Feb-2026 | Short Answer (3M)]:* 22. What is Viruddha, give an example. ****** BAMS - 3009 - DRAVYAGUNA VIGYANA - DVTP1 ( FEBRUARY-2026 )_OCT-25
+  * *[3009 | 21-Aug-2026 | Short Answer (3M)]:* 22. Haemopoetic ****** BAMS - 3009 - DRAVYAGUNA VIGYANA - DVTP1 ( AUGUST-2026 )_APR-26
+  * *[3009 | 22-Aug-2025 | Short Answer (3M)]:* 22. Antimalarial ****** BAMS - 3009 - DRAVYAGUNA VIGYANA - DVTP1 ( AUGUST-2025 )_APR-25
+* **Key 10-Mark LAQ Patterns:**
+  * *[3009 | 24-Mar-2023]:* 1. Write Dravyaguna Shastra paribhasha and explain Lakshanas of Saptapadarthas of Dravya Guna Vijnana.
+  * *[1263 | Page 59]:* 1. What are the seven padarthas of Dravyaguna Sastra? Describe briefly about all of them
+  * *[1263 | Page 65]:* 1. Write dravyaguna sastra lakshanam and give brief description about sapthapadartham

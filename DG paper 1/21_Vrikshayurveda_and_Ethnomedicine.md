@@ -136,3 +136,11 @@ Unlike conventional drug discovery (*Lab → Animal → Human*, taking 12–15 y
 * **MCQ:** **कुणपजल** is diluted in what ratio before root application? → **1:10**.
 * **MCQ:** **TKDL** translates classical texts into how many international languages? → **5 languages**.
 * **MCQ:** **Picroliv** (hepatoprotective) is derived from → **कुटकी** (*Picrorhiza kurroa*); **Asiaticoside** from → **मण्डूकपर्णी** (*Centella asiatica*).
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 2 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 0 | **Short Answer (3M):** 0 | **MCQ (1M):** 2
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | Page 6 | Question]:* 31. Vrikshayurveda of Surapala consists of ________ sections A. 21 B. 25 C. 15 D. 12
+  * *[3610 | Page 12 | Question]:* 27. Kunapajala refers to A. Solid manure B. Lake C. Well D. Liquid manure

@@ -10,6 +10,8 @@
 3. Classify **द्रव्य** comprehensively under the **सप्तविध वर्गीकरण** (Seven-fold Classification) with classical shlokas and examples (`MK`).
 4. Differentiate **आहार द्रव्य** and **औषध द्रव्य** in detail (`DK`).
 
+![Seven-Fold Dravya Classification Chart](https://i.ibb.co/v6cSdRZr/chart-02-dravya-classification.png)
+
 ---
 
 ## 2. Etymology, Definition & Classical Lakshana (निरुक्ति एवं लक्षण)
@@ -26,10 +28,11 @@
 >
 > *Meaning:* That substratum in which **कर्म** (action) and **गुण** (properties) reside inseparably, and which serves as their **समवायि कारण** (inseparable material cause), is called **द्रव्य**. Conversely, **गुण** is passive (**निश्चेष्ट**) and inheres in **द्रव्य**.
 
-#### 2. आचार्य सुश्रुत (*सुश्रुत संहिता, सूत्रस्थान ४०/३*)
-> **द्रव्यलक्षणं तु — क्रियागुणवत् समवायिकारणमिति ॥**
+#### 2. आचार्य सुश्रुत (*सुश्रुत संहिता, सूत्रस्थान ४०/३–४*)
+> **द्रव्यलक्षणं तु — क्रियागुणवत् समवायिकारणमिति ॥ (४०/३)**
+> **तत्र द्रव्यं प्रधानं, व्यपदेशात्, व्यवस्थितत्वात्, नित्यत्वात्, स्वजात्यवस्थानात्, पञ्चेन्द्रियग्रहणात्, आश्रयत्वात्, आरम्भसामर्थ्यात्, शास्त्रप्रामाण्यात्, क्रमापेक्षणात्, एकदेशसाध्यत्वाच्च ॥ (४०/४)**
 >
-> *Meaning:* आचार्य सुश्रुत adopts the concise **वैशेषिक** definition, stating that possessing **क्रिया** (action) and **गुण** (properties) while acting as the **समवायि कारण** constitutes the essential **लक्षण** of **द्रव्य**.
+> *Meaning:* आचार्य सुश्रुत adopts the concise **वैशेषिक** definition, stating that possessing **क्रिया** (action) and **गुण** (properties) while acting as the **समवायि कारण** constitutes the essential **लक्षण** of **द्रव्य**. Furthermore, he establishes **द्रव्य प्राधान्य** (supremacy of **द्रव्य** over **रस, गुण, वीर्य, विपाक**) on ten logical grounds including permanence (**नित्यत्व**), serving as the substratum (**आश्रयत्व**), and perceptibility by all five senses (**पञ्चेन्द्रियग्रहण**).
 
 #### 3. वैशेषिक दर्शन (*कणाद सूत्र १/१/१५*)
 > **क्रियागुणवत् समवायिकारणमिति द्रव्यलक्षणम् ॥**
@@ -123,10 +126,15 @@ For comprehensive academic and clinical classification, **द्रव्य** i
 | **Risk of Toxicity** | Safe unless consumed as **विरुद्ध** or **अतिमात्रा** | May cause **व्यापत्** (adverse effects) if misused |
 | **Classical Examples** | **षष्टिक शालि, गोधूम, मुद्ग, गोदुग्ध, गोघृत, द्राक्षा** | **चित्रक, गुग्गुलु, कुटज, हरीतकी, दन्ती, वत्सनाभ** |
 
-### ४. प्रभाव / कार्य भेद (Based on Biological Effect — *चरक संहिता, सूत्रस्थान १/६७*)
+### ४. प्रभाव / कार्य भेद (Based on Biological Effect — *चरक संहिता, सूत्रस्थान १/६७* & *अष्टाङ्ग हृदय, सूत्रस्थान १/१५*)
 > **Classical Shloka (*चरक संहिता, सूत्रस्थान १/६७*):**
 > **किञ्चिद्दोषप्रशमनं किञ्चिद्धातुप्रदूषणम् ।**
 > **स्वस्थवृत्तौ मतं किञ्चित् त्रिविधं द्रव्यमुच्यते ॥**
+>
+> **Classical Shloka (*अष्टाङ्ग हृदय, सूत्रस्थान १/१५* — दोष-प्रभावानुसार वाग्भट वर्गीकरण):**
+> **शमनं कोपनं स्वस्थहितं द्रव्यमिति त्रिधा ॥**
+>
+> *Meaning:* Based on **दोष प्रभाव**, **आचार्य वाग्भट** classifies **द्रव्य** into three categories: **शमन** (pacifies vitiated **दोष**), **कोपन** (aggravates/vitiates **दोष-धातु**), and **स्वस्थहित** (maintains health).
 
 1. **दोषप्रशमन (Pacifying Vitiated दोष):** Normalizes aggravated **वात, पित्त, कफ** without harming healthy **धातु** — **गुडूची, हरीतकी, चन्दन, पिप्पली, वासा, कुटज**.
 2. **धातुप्रदूषण (Vitiating धातु & दोष):** Disrupts tissue homeostasis or acts as poison — **वत्सनाभ, भल्लातक (अशुद्ध), मद्य (अतिमात्र), कोद्रव, विरुद्ध आहार**. *(Used medicinally only after **शोधन** in micro-doses).*
@@ -203,3 +211,20 @@ Divided into **६ रस स्कन्ध** (Taste-based drug groups):
 13. **PYQ (RS-7, Feb 2026):** *"Ahara dravyas are predominated by:"* → **रस**.
 14. **PYQ (RS-5, Mar 2025):** *"Dravya laxana"* (3 Marks) → Quote *चरक सू. १/५१* & *वैशेषिक दर्शन* with **समवायि कारणत्व**.
 15. **PYQ (Frequent):** *"Nanaushadhibhutam jagati kinchit dravyam"* — Explain with reference to **पाञ्चभौतिकत्व** and **युक्ति** (*चरक सू. २६/१२*).
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 316 total appearances — **LAQ (10M):** 18 | **SAQ (5M):** 140 | **Short Answer (3M):** 139 | **MCQ (1M):** 19
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | 21-Feb-2026 | SAQ (5M)]:* 5. Dravya vargeekarana on the bases of Yoni bheda and Prabhava bheda.
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 13. Dravya Guna Shastra deals with A. Guna B. Karma C. Prayoga D. All the above
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 14. Ahara dravyas are predominated by A. Rasa B. Guna C. Veerya D. Vipaka
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 15. xÉUÉå______mÉëÉå£üÈ || (saro__________proktah ||) A. pÉåSlÉ (Bhedana) B. AlÉÑsÉÉåqÉlÉ: (Anulomanah) C. xÉëÇxÉlÉ (Sramsana) D. UåcÉlÉ (Rechana) Page 1 of 3 BAMS - 3610 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP1 ( FEBRUARY-2026 )_OCT...
+  * *[3610 | Page 5 | Question]:* 18. Veerya is active principle of dravya according to A. P. V. Sharma B. Yadavji Trikamji Acharya C. Bhavamishra D. Vaidya Bapalalji
+  * *[3610 | Page 5 | Question]:* 24. Bheshaja pareeksha vidhi is explained in which sthana of Charak samhita A. Sutrasthana B. Nidanasthana C. Vimanasthana D. All the above Page 2 of 3 BAMS - 3610 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP1 ( FEBRUARY-2026 )_OCT-25
+* **Key 10-Mark LAQ Patterns:**
+  * *[3610 | 22-Aug-2025]:* 2. Write Panchabhautikata, lakshana (Characteristics), Guna Karma (properties & actions) and Ati sevanajanya vikara (excess usage) of Katu Rasa
+  * *[3031 | 24-Mar-2023]:* 1. Define Dravya and Dravyaguna Shastra. Explain ‘Dravyameva Rasaadeenaam Shreshtam’.
+  * *[3031 | 16-Jul-2021]:* 1. Write the Nirukthi, Lakshana, Panchabhoutikatva and Vargeekarana of Dravya in detail.
+  * *[3031 | 21-Feb-2026]:* 1. Derive and define dravya. Write in detail about dravyavargeekarana with suitable examples

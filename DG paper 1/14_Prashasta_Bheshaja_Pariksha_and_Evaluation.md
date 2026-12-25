@@ -159,3 +159,14 @@ Measures **pharmacological potency** on living biological systems when chemical 
 * **MCQ:** **Keller-Kiliani test** is specific for → **Cardiac glycosides (deoxy sugars)**.
 * **MCQ:** **Shinoda test** is used to detect → **Flavonoids**.
 * **MCQ:** **Swelling Index** evaluates drugs rich in → **Mucilage / Gums** (e.g., **ईषद्गोल**).
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 19 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 7 | **Short Answer (3M):** 12 | **MCQ (1M):** 0
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3031 | 06-Mar-2025 | SAQ (5M)]:* 8. Prashasta Bheshaja (Ideal Drug)
+  * *[3031 | 21-Aug-2026 | Short Answer (3M)]:* 12. Write a short note on drug adulteration 10 x 3 = 30 Marks
+  * *[3009 | 11-Mar-2025 | Short Answer (3M)]:* 12. Prashasta bheshaja 10 x 3 = 30 Marks
+  * *[3009 | 22-Aug-2025 | Short Answer (3M)]:* 20. Prashasta Bheshaja
+  * *[1263 | 21-Feb-2026 | SAQ (5M)]:* 10. Prashasta Bheshaja

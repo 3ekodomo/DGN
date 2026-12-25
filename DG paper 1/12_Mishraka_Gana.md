@@ -10,6 +10,8 @@
 
 ---
 
+![18 Mishraka Ganas Chart](https://i.ibb.co/cXkvM6w9/chart-08-mishraka-gana.png)
+
 ## 2. Introduction & Master Summary Table
 **मिश्रक गण** (Compound Herbal Groups) are classical polyherbal combinations of 3, 4, 5, 6, or 10 medicinal plants grouped together by the ancient Ayurvedic seers (**चरक, सुश्रुत, वाग्भट, शार्ङ्गधर, भावमिश्र**) based on shared botanical morphology, synergistic **रसपञ्चक** (pharmacodynamics), and targeted therapeutic action.
 
@@ -80,6 +82,10 @@
   * *Uses:* ज्वर (fever), दाह (burning sensation), मूत्रकृच्छ्र (dysuria), शोथ (renal/cardiac edema), दौर्बल्य (debility).
 
 > #### **दशमूल (Ten Roots) = बृहत्पञ्चमूल (`12.1`) + लघुपञ्चमूल (`12.2`)** *(PYQ RS-5 Mar 2025)*
+> **मूल श्लोक (भावप्रकाश निघण्टु, गुडूच्यादि वर्ग):**
+> बिल्वश्योनाकगम्भारीपाटलागणिकारिकाः । दीपनं कफवातघ्नं पञ्चमूलमिदं महत् ॥
+> शालपर्णी पृश्निपर्णी वार्ताकी कण्टकारिका । गोक्षुरः पञ्चमश्चैतत् कनिष्ठं पञ्चमूलकम् ॥
+> उभाभ्यां दशमूलं स्यात्सन्निपातज्वरापहम् । कासश्वासहरात् तन्द्रापार्श्वशूलनिबर्हणम् ॥
 > * **संयोजन (Composition):** All 10 roots listed in `12.1` and `12.2` in equal parts.
 > * **रसपञ्चक:** कषाय-तिक्त-मधुर रस, लघु-रूक्ष गुण, **अनुष्ण/ईषत् उष्ण वीर्य**, कटु विपाक, **त्रिदोषहर** (सर्वोत्कृष्ट **वातहर** — supreme Vata-pacifying group).
 > * **सामूहिक प्रभाव:** Balances the hot/drying nature of बृहत्पञ्चमूल with the nourishing/cooling nature of लघुपञ्चमूल, making it safe and effective across **शोथ** (all types of inflammation/edema), **कास-श्वास** (respiratory distress), **ज्वर** (fever), **पार्श्वशूल** (pleuritic pain), and **सूतिकारोग** (postpartum care — **दशमूलारिष्ट**).
@@ -139,6 +145,9 @@
 ---
 
 ### `12.6` पञ्चवल्कल (Five Tree Barks)
+> **मूल श्लोक (भावप्रकाश निघण्टु, वटादि वर्ग):**
+> न्यग्रोधोदुम्बराश्वत्थपारीषप्लक्षपादपाः । पञ्चैते क्षीरिणो वृक्षास्तेषां त्वक् पञ्चवल्कलम् ॥
+> पञ्चवल्कलकः शीतः कषायो व्रणदाहहा । योनिदोषहरो मेदःपित्तश्लेष्मविनाशनः ॥
 * **घटक द्रव्य (Ingredients — 5 Milky Latex Tree Barks / क्षीरीवृक्ष):**
   1. **न्यग्रोध (वट)** — *Ficus benghalensis* (त्वक् / Stem bark)
   2. **उदुम्बर** — *Ficus racemosa* (त्वक् / Stem bark)
@@ -157,6 +166,9 @@
 ---
 
 ### `12.7` त्रिफला (Three Fruits)
+> **मूल श्लोक (भावप्रकाश निघण्टु, हरीतक्यादि वर्ग):**
+> पथ्याबिभीतधात्रीणां फलैः स्यात्त्रिफला समैः । फलत्रिकं च त्रिफला सा वरा च प्रकीर्तिता ॥
+> त्रिफला कफपित्तघ्नी मेहकुष्ठहरा सरा । चक्षुष्या दीपनी रुच्या विषमज्वरनाशिनी ॥
 * **घटक द्रव्य (Ingredients — 3 Myrobalan Fruits; ratio 1:2:4 or 1:1:1):**
   1. **हरीतकी** — *Terminalia chebula* (फलत्वक् / Pericarp — 1 part)
   2. **बिभीतकी** — *Terminalia bellirica* (फलत्वक् / Pericarp — 2 parts)
@@ -174,6 +186,9 @@
 ---
 
 ### `12.8` त्रिकटु (Three Pungents)
+> **मूल श्लोक (भावप्रकाश निघण्टु, हरीतक्यादि वर्ग):**
+> विश्वोपकुल्यामरिचैस्त्रयं त्रिकटुकं मतम् । कटुत्रिकं तु त्रिकटु त्र्यूषणं व्योष उच्यते ॥
+> त्र्यूषणं दीपनं हन्ति श्वासकासत्वगामयान् । गुल्ममेहकफस्थौल्यमेदोश्लीपदपीनसान् ॥
 * **घटक द्रव्य (Ingredients — 3 Pungent Spices):**
   1. **शुण्ठी** — *Zingiber officinale* (शुष्क कन्द / Dried rhizome)
   2. **मरिच** — *Piper nigrum* (फल / Fruit)
@@ -223,6 +238,9 @@
 ---
 
 ### `12.11` पञ्चकोल (Five Pungents)
+> **मूल श्लोक (भावप्रकाश निघण्टु, हरीतक्यादि वर्ग):**
+> पिप्पली पिप्पलीमूलं चव्यचित्रकनागरैः । पञ्चभिः कोलमात्रं यत् पञ्चकोलं तदुच्यते ॥
+> पञ्चकोलं रसे पाके कटुकं रुचिकृन्मतम् । तीक्ष्णोष्णं पाचनं श्रेष्ठं दीपनं कफवातनुत् । गुल्मप्लीहोदरानाहशूलघ्नं पित्तकोपनम् ॥
 * **घटक द्रव्य (Ingredients — Each drug taken in 1 कोल = ~6 g):**
   1. **पिप्पली** — *Piper longum* (फल / Fruit)
   2. **पिप्पलीमूल** — *Piper longum* (मूल / Root)
@@ -260,6 +278,9 @@
 ---
 
 ### `12.13` चतुर्बीज (Four Seeds) *(PYQ RS-7, Feb 2026 — 5 Marks)*
+> **मूल श्लोक (भावप्रकाश निघण्टु, हरीतक्यादि वर्ग):**
+> मेथिका चन्द्रशूरश्च कालाजाजी यवानिका । एतच्चतुष्टयं युक्तं चतुर्बीजमिति स्मृतम् ॥
+> तच्चूर्णं भक्षितं नित्यं निहन्ति पवनामयम् । अजीर्णं शूलमाध्मानं पार्श्वशूलं कटिव्यथाम् ॥
 * **घटक द्रव्य (Ingredients — 4 Medicinal Seeds):**
   1. **मेथिका** — *Trigonella foenum-graecum* (बीज / Fenugreek seeds)
   2. **चन्द्रशूर (आशालिका)** — *Lepidium sativum* (बीज / Garden cress seeds)
@@ -293,6 +314,9 @@
 ---
 
 ### `12.15` चतुर्जातक (Four Aromatics)
+> **मूल श्लोक (भावप्रकाश निघण्टु, कर्पूरादि वर्ग):**
+> त्वगेलापत्रकैस्तुल्यैस्त्रिसुगन्धि त्रिजातकम् । नागकेशरसंयुक्तं चतुर्जातकमुच्यते ॥
+> तद्वयं रोचनं रूक्षं तीक्ष्णोष्णं मुखगन्धहृत् । लघु पित्ताग्निकृद्वर्ण्यं कफवातविषापहम् ॥
 * **घटक द्रव्य (Ingredients):**
   1. **त्वक्** — *Cinnamomum verum* (त्वक्)
   2. **एला** — *Elettaria cardamomum* (बीज)
@@ -383,3 +407,15 @@
 * **Short Answer (RS-5, Mar 2025):** *"Trimada (त्रिमद)."* (3 Marks)
 * **MCQ:** *"Difference between त्रिजातक and चतुर्जातक is addition of:"* → **नागकेशर** (*Mesua ferrea*).
 * **MCQ:** *"Which of the following is NOT in पञ्चकोल?"* → **मरिच** (it is added in **षडूषण**).
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 99 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 22 | **Short Answer (3M):** 74 | **MCQ (1M):** 3
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 12. Describe Composition, Gunakarma and combined therapeutic effect of Chaturbeeja. 20 x 1 = 20 Marks
+  * *[3610 | Page 5 | Question]:* 22. Gokshura is included in A. Dashamoola B. Laghu panchamoola C. Kantaka pachamoola D. All the above
+  * *[3610 | 21-Aug-2026 | SAQ (5M)]:* 9. Describe composition, Guna karma and combined therapeutic effect of Dashamula and Trikatu
+  * *[3610 | Page 8 | Question]:* 21. Twak, ela, patra and Naga kesara comes under __________ A. Chaturjataka B. Chaturusana C. Chaturbadra D. None of the above
+  * *[3610 | 22-Aug-2025 | SAQ (5M)]:* 11. Trikatu & Trimada
+  * *[3031 | 06-Mar-2025 | SAQ (5M)]:* 5. Enlist Dashamoola and write its Guna Karma.

@@ -11,6 +11,8 @@
 4. Describe **कर्म** of **उष्ण वीर्य** and **शीत वीर्य** on **दोष, धातु, अग्नि,** and **मल** (`MK`).
 5. Explain **वीर्योपलब्धि**, **वीर्य अपवाद**, and correlate **वीर्य** with **thermogenesis, receptor activation,** and **active phytoconstituents** (`MK`).
 
+![Vipaka & Virya Chart](https://i.ibb.co/C3n3yYcn/chart-05-vipaka-virya.png)
+
 ---
 
 ## 2. Etymology & Classical Definitions (निरुक्ति एवं परिभाषा)
@@ -20,21 +22,27 @@
 
 ### B. Classical Definitions Across Authorities (परिभाषा)
 
-#### 1. आचार्य चरक (*चरक संहिता, सूत्रस्थान २६/६५*)
+#### 1. आचार्य चरक (*चरक संहिता, सूत्रस्थान २६/६४–६५*)
+> **मृदुतीक्ष्णगुरुलघुस्निग्धरूक्षोष्णशीतलम् ।**
+> **वीर्यमष्टविधं केचिद् द्विविधं केचिदाहुरिह ॥ (६४)**
 > **वीर्यं तु क्रियते येन या क्रिया नावीर्यं किञ्चित् कुर्वते ।**
-> **सर्वा वीर्यकृता हि सा ॥**
+> **सर्वा वीर्यकृता हि सा ॥ (६५)**
 >
-> *Meaning:* **वीर्य** is that potency by which any pharmacological action (**क्रिया / कर्म**) is performed. No substance can produce any therapeutic action without **वीर्य**, for all actions of a drug are mediated by **वीर्य**.
+> *Meaning:* Some authorities classify **वीर्य** into **८ types** (**मृदु, तीक्ष्ण, गुरु, लघु, स्निग्ध, रूक्ष, उष्ण, शीत**) and others into **२ types** (**उष्ण, शीत**). **वीर्य** is that potency by which any pharmacological action (**क्रिया / कर्म**) is performed; no substance can produce any therapeutic action without **वीर्य**.
 
 #### 2. आचार्य सुश्रुत (*सुश्रुत संहिता, सूत्रस्थान ४०/५*)
+> **उष्णं शीतं स्निग्धं रूक्षं विशदं पिच्छिलं मृदु तीक्ष्णं चेत्यष्टविधं वीर्यम् ।**
 > **यत्कर्मणा समर्थं तद्वीर्यमित्यभिधीयते ॥**
 >
-> *Meaning:* That functional capacity within a substance which is capable of executing therapeutic action (**कर्म**) is termed **वीर्य**.
+> *Meaning:* **आचार्य सुश्रुत** enumerates **८ Viryas** (**उष्ण, शीत, स्निग्ध, रूक्ष, विशद, पिच्छिल, मृदु, तीक्ष्ण**) and defines **वीर्य** as that functional capacity within a substance which is capable of executing therapeutic action (**कर्म**).
 
-#### 3. आचार्य वाग्भट (*अष्टाङ्ग हृदय, सूत्रस्थान ९/१४*)
-> **येन कुर्वन्ति तद्वीर्यम् ॥**
+#### 3. आचार्य वाग्भट (*अष्टाङ्ग हृदय, सूत्रस्थान ९/१२–१६*)
+> **गुरुस्निग्धहिममृदुलघुरूक्षोष्णतीक्ष्णकम् ।**
+> **वीर्यं वदन्त्यष्टविधं, द्विविधं केचिदत्र तु ॥ (९/१२–१४)**
+> **नानात्मकमपि द्रव्यमग्निसोमौ महाबलौ ।**
+> **व्यक्ताव्यक्तं जगदिव नातिक्रामति जातुचित् ॥ (९/१५–१६)**
 >
-> *Meaning:* That active power through which **द्रव्य** perform their actions is **वीर्य** (*शक्तिरूप*).
+> *Meaning:* Although **द्रव्य** is diverse in **रस** and **गुण**, it never transcends the two supreme primordial forces — **अग्नि (उष्ण)** and **सोम (शीत)** — just as the manifest and unmanifest universe does not transcend them; hence **द्विविध वीर्य** is universally accepted.
 
 #### 4. आचार्य नागार्जुन (*रसवैशेषिक* / *चक्रपाणि उद्धरण*)
 > **शक्तिरेव हि वीर्यम्, न तु गुणविशेषः ॥**
@@ -208,3 +216,18 @@ Normally, **मधुर-तिक्त-कषाय** Rasas are **शीत �
 11. **गुडूची** and **बृहत् पञ्चमूल** exhibit **उष्ण वीर्य** despite **तिक्त-कषाय रस**.
 12. **PYQ (RS-5, Mar 2025):** *"Veeryopalabdhi"* (3 Marks) → Quote *निपातेनाधिवासेन वीर्यं समुपलभ्यते* with examples.
 13. **PYQ (Frequent):** *"Differentiate Guna and Virya."* (5 Marks).
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 113 total appearances — **LAQ (10M):** 2 | **SAQ (5M):** 55 | **Short Answer (3M):** 46 | **MCQ (1M):** 10
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | 21-Feb-2026 | SAQ (5M)]:* 7. Reasons to accept Dvividha Veerya and write about Veeryopalabdi.
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 14. Ahara dravyas are predominated by A. Rasa B. Guna C. Veerya D. Vipaka
+  * *[3610 | Page 5 | Question]:* 18. Veerya is active principle of dravya according to A. P. V. Sharma B. Yadavji Trikamji Acharya C. Bhavamishra D. Vaidya Bapalalji
+  * *[3610 | Page 5 | Question]:* 19. Rasa will be suppressed by vipak veerya prabhava, when they posses A. Samana bala. B. Vishama bala. C. Prabala bala. D. None of the above
+  * *[3610 | 21-Aug-2026 | SAQ (5M)]:* 7. Viryaopalabdhi (Determination of Virya) and understanding of Virya with respect to actions of active constituents
+  * *[3610 | 21-Aug-2026 | MCQ (1M)]:* 15. Yasya dravyasya sthambhane karmani shakti ________ A. Sheeta B. Snigdha C. Usna D. Guru
+* **Key 10-Mark LAQ Patterns:**
+  * *[3610 | 22-Aug-2025]:* 1. Classify Guna. Write Guna karma, Clinical application and research updates of Shita & Ushna Guna
+  * *[1263 | 11-Mar-2025]:* 1. Write nirukti and lakshana of Veerya, and Explain Veerya vadha in detail.

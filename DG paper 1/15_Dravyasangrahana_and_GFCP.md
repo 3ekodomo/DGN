@@ -159,3 +159,15 @@ The **World Health Organization (WHO, 2003)** and **National Medicinal Plants Bo
 * **MCQ:** Shelf life (**सवीर्यता अवधि**) of **चूर्ण** per **शार्ङ्गधर संहिता** is → **2 months**; **घृत/तैल** → **16 months**.
 * **MCQ:** Ring-barking (girdling) is strictly prohibited under → **GFCP**.
 * **MCQ:** Which drugs are preferred when **पुराण** (aged)? → **विडङ्ग, पिप्पली, गुड, धान्य, घृत, मधु**.
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 31 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 10 | **Short Answer (3M):** 16 | **MCQ (1M):** 5
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | Page 5 | Question]:* 20. Prajasthapana karma removes the vitiation of A. Ritu B. Kshetra C. Beeja D. All the above
+  * *[3610 | Page 6 | Question]:* 25. Ideal season to collect pushpa and phala according to Acharya Charak is A. Varsha B. Yatharitu C. Hemanta D. Grishma
+  * *[3610 | Page 6 | Question]:* 26. Conservation of medicinal plants promotes A. Good agriculture practices B. Good collection practices C. Good storage practices D. All the above
+  * *[3610 | Page 8 | Question]:* 25. Sexual and asexual methods are example for__________ A. Collection B. Propagation C. Preparation D. Conservation
+  * *[3610 | 22-Aug-2025 | MCQ (1M)]:* 13. Chikitsa Chatushpada does NOT include A. Bhishak B. Dravya C. Bheshajagara D. Upasthata
+  * *[3031 | 06-Mar-2025 | Short Answer (3M)]:* 13. Bheshajagara

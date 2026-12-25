@@ -159,3 +159,17 @@ All 8 **अष्टवर्ग** herbs are high-altitude Himalayan **RET** spe
 * **MCQ:** **लवङ्ग** is used as a substitute for → **जातीपुष्प**.
 * **MCQ:** **काश्मर्य फल** is the substitute for → **द्राक्षा**; **लोध्र / काञ्चनार** for → **अशोक**.
 * **MCQ:** **वाराहीकन्द** (*Dioscorea bulbifera*) is the classical substitute for → **ऋद्धि** and **वृद्धि**.
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 73 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 39 | **Short Answer (3M):** 24 | **MCQ (1M):** 9
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | 21-Feb-2026 | SAQ (5M)]:* 5. Dravya vargeekarana on the bases of Yoni bheda and Prabhava bheda.
+  * *[3610 | 21-Feb-2026 | SAQ (5M)]:* 8. What is meant by Prabhava and write its clinical application and research updates.
+  * *[3610 | Page 5 | Question]:* 19. Rasa will be suppressed by vipak veerya prabhava, when they posses A. Samana bala. B. Vishama bala. C. Prabala bala. D. None of the above
+  * *[3610 | Page 6 | Question]:* 27. Substitutes for Meda and Mahameda according to Bhavamishra A. Ashwagandha B. Shatavari C. Vidarikanda D. Varahikanda
+  * *[3610 | 21-Aug-2026 | MCQ (1M)]:* 14. According to Vagbhata classification of dravya on basis of dosha prabhava__________ A. Shamana, kopana, swasthahita B. Langhana brumhana C. Vriddi kshaya D. None of the above
+  * *[3610 | Page 8 | Question]:* 22. Malayaja is synonym of Chandana and is an example for_________ A. Upama B. Swabhava C. Deshokti D. Virya
+* **Key 10-Mark LAQ Patterns:**
+  * *[3009 | 13-Mar-2024]:* 1. Define Prabhava. Write the concept of Prabhava with examples.

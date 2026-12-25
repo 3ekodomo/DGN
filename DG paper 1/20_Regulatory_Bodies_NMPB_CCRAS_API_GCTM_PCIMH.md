@@ -118,3 +118,10 @@ While **CDSCO** (Central Drugs Standard Control Organization, under Ministry of 
 * **MCQ:** **e-Charak** portal is an initiative of → **NMPB**.
 * **MCQ:** **AYUSH-64** and **CCRAS-SPARK** fellowship are initiatives of → **CCRAS**.
 * **MCQ:** Special provisions for ASU drugs in the Drugs & Cosmetics Act, 1940 are under → **Chapter IVA** (GMP under **Schedule T**; Poisonous drugs under **Schedule E(1)**).
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 1 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 0 | **Short Answer (3M):** 0 | **MCQ (1M):** 1
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | Page 6 | Question]:* 30. SPARK (Studentship Program for Ayurveda Research Ken) is the initiative of A. CSIR B. CCRAS C. NMPB D. All the above

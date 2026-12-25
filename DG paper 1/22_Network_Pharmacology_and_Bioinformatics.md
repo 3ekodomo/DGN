@@ -124,3 +124,12 @@ Coined by **Andrew L. Hopkins (2007/2008)**, **Network Pharmacology** integrates
 * **MCQ:** Database used to construct **Protein–Protein Interaction (PPI)** networks is → **STRING**; open-source software to visualize them is → **Cytoscape**.
 * **MCQ:** Cytoscape plugin used to detect densely connected modules is → **MCODE** (and **CytoHubba** for hub genes).
 * **MCQ:** **AutoDock Vina** predicts ligand–receptor binding affinity expressed in → **$\text{kcal/mol}$**.
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 3 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 0 | **Short Answer (3M):** 0 | **MCQ (1M):** 3
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | Page 6 | Question]:* 32. Who introduced Network Pharmacology A. Hopkins B. Yildirim C. Bhushan Patwardhan D. Paolini ***** Page 3 of 3 BAMS - 3610 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP1 ( FEBRUARY-2026 )_OCT-25
+  * *[3610 | Page 9 | Question]:* 31. The concept of network pharmacology was proposed by __________ A. Edward B. Hopkins C. J.C.Bose D. Nuton
+  * *[3610 | Page 9 | Question]:* 32. Tools and resources that aid in the analysis of data, program such as FASTA and PSI-BLAST is related to ___________ A. Biology B. Biopharmacy C. Bioinformatics D. None of the above a)

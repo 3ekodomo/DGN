@@ -9,6 +9,8 @@
 2. Explain all **20 classical Karmas** (`9.1`–`9.20`) with Devanagari **शार्ङ्गधर संहिता** shlokas, **महाभूत-गुण** basis, mechanisms, modern pharmacological correlations, classical examples, indications, and contraindications (`MK`).
 3. Differentiate high-yield Karma pairs for LAQ and SAQ examinations (`MK`).
 
+![20 Classical Karmas Chart](https://i.ibb.co/jPVh5n2M/chart-06-karma-classification.png)
+
 ---
 
 ## 2. निरुक्ति, लक्षण एवं वर्गीकरण (Definition, Characteristics & Classification)
@@ -37,7 +39,8 @@
 
 ### 9.1 दीपन (Appetizer / Agni-Kindling)
 > **शार्ङ्गधर संहिता (पू.ख. ४/१):**
-> **पचेन्नामं वह्निकृच्च दीपनं तद्यथा मिशिः ॥**
+> **पचेन्नामं वह्निकृच्च दीपनं तद्यथा मिशिः ।**
+> **नानाविधं यच्चान्यद् वह्निदीप्तिकरं परम् ॥**
 * **Meaning & Mechanism:** A drug that kindles **जाठराग्नि** (digestive fire / appetite) without directly digesting **आम** (undigested metabolic toxins).
 * **महाभूत & गुण Basis:** **अग्नि + वायु महाभूत** dominant; **उष्ण, तीक्ष्ण, लघु, रूक्ष गुण**; **कटु-अम्ल-लवण रस**.
 * **Modern Correlation:** Gastric secretagogue, orexigenic (appetite stimulant), cephalic/gastric phase acid & enzyme trigger.
@@ -222,9 +225,15 @@
 * **Contraindications:** **ओजःक्षय**, **वातव्याधि**, **सन्धि-शैथिल्य**, **दुर्बलता**, **गर्भिणी**.
 
 ### 9.18 रसायन (Rejuvenator / Immunomodulator)
-> **शार्ङ्गधर संहिता (पू.ख. ४/१३ — अष्टाङ्गहृदय उ. ३९):**
+> **शार्ङ्गधर संहिता (पू.ख. ४/१३):**
 > **रसायनं तज्ज्ञेयं यज्जरा-व्याधि-नाशनम् ।**
-> *(तथा चरक चि. १/७: **लाभोपायो हि शस्तानां रसादीनां रसायनम् ॥**)*
+> **यथाऽमृता रुदन्ती च गुग्गुलुश्च हरीतकी ॥**
+>
+> **चरक संहिता (चिकित्सास्थान १/१/७–८):**
+> **दीर्घमायुः स्मृतिं मेधामारोग्यं तरुणं वयः ।**
+> **प्रभावर्णस्वरौदार्यं देहेन्द्रियबलं परम् ॥**
+> **वाक्सिद्धिं प्रणतिं कान्तिं लभते ना रसायनात् ।**
+> **लाभोपायो हि शस्तानां रसादीनां रसायनम् ॥**
 * **Meaning & Mechanism:** Nourishes **रसादि सप्तधातु**, prevents premature aging (**जरा**) and disease (**व्याधि**), enhances **ओजस्**, **बल**, **मेधा**, and longevity (**आयु**).
 * **महाभूत & गुण Basis:** **मधुर-तिक्त-कषाय रस**, **स्निग्ध-मृदु-शीत गुण** (or **उष्ण** in **पिप्पली/भल्लातक**), **मधुर विपाक**.
 * **Modern Correlation:** Immunomodulator, adaptogen, potent antioxidant, telomere/cellular-repair enhancer.
@@ -236,6 +245,10 @@
 > **शार्ङ्गधर संहिता (पू.ख. ४/१४):**
 > **यस्माद् द्रव्यात् स्त्रीषु हर्षः प्रवर्तते ।**
 > **तद्वाजीकरं प्रोक्तं यथा नागबलादिकम् ॥**
+>
+> **चरक संहिता / सुश्रुत संहिता (चिकित्सास्थान २६):**
+> **येन नारीषु सामर्थ्यं वाजीव लभते नरः ।**
+> **व्रजेच्चाभ्यधिकं येन वाजीकरणमेव तत् ॥**
 * **Meaning & Mechanism:** Generates sexual vigor and exhilaration (**हर्ष**), increases quantity and quality of **शुक्र धातु** (**शुक्रजनन** & **शुक्रप्रवर्तन**), and improves fertility (**अपत्यसन्तानकर**).
 * **महाभूत & गुण Basis:** **पृथ्वी + जल**; **मधुर रस**, **स्निग्ध, गुरु, वृष्य गुण**, **मधुर विपाक**, **शीत वीर्य**.
 * **Modern Correlation:** Aphrodisiac, spermatogenic, androgenic/gonadotropic modulator, nitric-oxide enhancer.
@@ -244,8 +257,13 @@
 * **Contraindications:** **आमयुक्त अवस्था**, **अग्निमान्द्य**, **उन्माद**, **अतिस्थौल्य**.
 
 ### 9.20 मेध्य (Nootropic / Intellect & Memory Enhancer)
-> **चरक संहिता / शास्त्रीय लक्षण:**
-> **मेधाजननं द्रव्यं मेध्यम् ।** *(धी-धृति-स्मृति वर्धकम्)*
+> **चरक संहिता (चिकित्सास्थान १/३/३०–३१ — मेध्य रसायन):**
+> **मण्डूकपर्ण्यः स्वरसः प्रयोज्यः क्षीरेण यष्टीमधुकस्य चूर्णम् ।**
+> **रसो गुडूच्यास्तु समूलपुष्प्याः कल्कः प्रयोज्यः खलु शङ्खपुष्प्याः ॥**
+> **आयुःप्रदान्यामयनाशनानि बलाग्निवर्णस्वरवर्धनानि ।**
+> **मेध्यानि चैतानि रसायनानि मेध्या विशेषेण च शङ्खपुष्पी ॥**
+>
+> **शास्त्रीय लक्षण:** **मेधाजननं द्रव्यं मेध्यम् ।** *(धी-धृति-स्मृति वर्धकम्)*
 * **Meaning & Mechanism:** Enhances **मेधा** (intellect), **धी** (comprehension), **धृति** (retention), and **स्मृति** (memory) by nourishing **साधक पित्त**, **प्राण-उदान वायु**, and **तर्पक कफ** via **प्रभाव**.
 * **महाभूत & गुण Basis:** **सत्त्वगुण प्रधान**; **तिक्त-मधुर-कषाय रस**, **शीत वीर्य** (except **वचा/ज्योतिष्मती** which are **उष्ण**), **प्रभाव-प्रधान**.
 * **Modern Correlation:** Nootropic, neuroprotective, cholinergic (AChE-inhibiting), BBB-crossing synaptic plasticity enhancer.
@@ -303,3 +321,20 @@
 * **SAQ (RS-5, Mar 2025):** *"Rasayana and Vajeekarana Karma."* (5 Marks)
 * **SAQ (5 Marks):** *"Differentiate Anulomana, Sransana, Bhedana, and Rechana with Sharangadhara definitions and examples."*
 * **MCQ (RS-7, Feb 2026):** *"कृत्वा पाकं मलानां यद्भित्त्वा बन्धमधो नयेत् — refers to:"* → **अनुलोमन** (Anulomana).
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 260 total appearances — **LAQ (10M):** 26 | **SAQ (5M):** 117 | **Short Answer (3M):** 108 | **MCQ (1M):** 9
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | 21-Feb-2026 | LAQ (10M)]:* 3. Write Karma Lakshana, Explain Chedana and Lekhana karma with their clinical application.
+  * *[3610 | 21-Feb-2026 | SAQ (5M)]:* 9. Write Ingredients, Guna Karma of Brihmaneeva dashemani gana.
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 12. Describe Composition, Gunakarma and combined therapeutic effect of Chaturbeeja. 20 x 1 = 20 Marks
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 13. Dravya Guna Shastra deals with A. Guna B. Karma C. Prayoga D. All the above
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 15. xÉUÉå______mÉëÉå£üÈ || (saro__________proktah ||) A. pÉåSlÉ (Bhedana) B. AlÉÑsÉÉåqÉlÉ: (Anulomanah) C. xÉëÇxÉlÉ (Sramsana) D. UåcÉlÉ (Rechana) Page 1 of 3 BAMS - 3610 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP1 ( FEBRUARY-2026 )_OCT...
+  * *[3610 | Page 5 | Question]:* 20. Prajasthapana karma removes the vitiation of A. Ritu B. Kshetra C. Beeja D. All the above
+* **Key 10-Mark LAQ Patterns:**
+  * *[3610 | 21-Feb-2026]:* 3. Write Karma Lakshana, Explain Chedana and Lekhana karma with their clinical application.
+  * *[3610 | 21-Aug-2026]:* 2. Enumerate Rasas, and write laxana, guna, karma , atiyogajanyavyadhis of Amla rasa and Kashaya rasa
+  * *[3610 | 21-Aug-2026]:* 3. Define and describe rasayana and vajikarana karma along with correlation with contemporary pharmacological action, examples and clinical application
+  * *[3610 | 22-Aug-2025]:* 1. Classify Guna. Write Guna karma, Clinical application and research updates of Shita & Ushna Guna

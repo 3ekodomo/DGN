@@ -158,3 +158,13 @@ In **चरक संहिता (सूत्रस्थान ४/७)**, th
 * **MCQ:** Apparatus used for laboratory determination of volatile oil by hydrodistillation is → **Clevenger apparatus**.
 * **MCQ:** Principle behind **Ultrasound-Assisted Extraction (UAE)** is → **Acoustic cavitation**.
 * **MCQ:** According to ICH Q3C, the permissible limit for **Class 3 solvents** (e.g., Ethanol) is → **$\le 5000\text{ ppm}$ ($0.5\%$)**.
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 11 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 3 | **Short Answer (3M):** 5 | **MCQ (1M):** 3
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | Page 6 | Question]:* 28. Solvent used to extract alcohol soluble components is A. H2O (Water) B. C2H5OH (Ethyl alcohol) C. CH3OH (Methanol) D. C6H6 (Benzene)
+  * *[3610 | Page 9 | Question]:* 27. Percolation is a method for __________ A. Ghee preparation B. Extraction C. Powder D. Tablets
+  * *[3610 | Page 11 | Question]:* 23. Percolation is a type of A. Ghee preparation B. Churna preparation C. Tablet preparation D. Extract preparation
+  * *[3031 | 06-Mar-2025 | Short Answer (3M)]:* 22. Aqueous extracts ****** BAMS - 3031 - DRAVYAGUNA VIGNYANA - TP1 ( MARCH-2025 )_OCT-24

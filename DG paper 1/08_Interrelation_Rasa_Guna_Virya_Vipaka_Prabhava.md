@@ -11,6 +11,8 @@
 4. Illustrate all four levels of pharmacological overpowering with 3–4 classical drug examples each (`MK`).
 5. Apply the **रस–गुण–वीर्य–विपाक–प्रभाव** (`R–G–V–Vp–P`) hierarchy in clinical prescribing across **आमावस्था**, **निरामावस्था**, and **रोगि-बल**, and integrate it with modern pharmacodynamics (`MK`).
 
+![Sapta Padartha & Balabala Chart](https://i.ibb.co/mr1LWy0Q/chart-01-sapta-padartha.png)
+
 ---
 
 ## 2. बलाबलत्व नियम (Hierarchy of Relative Strength)
@@ -202,3 +204,8 @@ The Ayurvedic **रस–गुण–वीर्य–विपाक–प्�
 8. **MCQ:** **शुण्ठी** pacifies **वात** despite **कटु रस** because: → **मधुर विपाक** overpowers **कटु रस**.
 9. **MCQ:** In modern pharmacodynamics, **विपाक** best correlates with: → **Phase I / Phase II hepatic and gut-microbiome biotransformation (active metabolites)**.
 10. **MCQ:** In **आमावस्था**, a physician should prioritize: → **लघु–रूक्ष गुण**, **तिक्त–कटु रस**, and **उष्ण वीर्य** (avoiding **गुरु** and **मधुर विपाक**).
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 1 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 1 | **Short Answer (3M):** 0 | **MCQ (1M):** 0

@@ -13,6 +13,8 @@
 
 ---
 
+![ADME & Pharmacodynamics Chart](https://i.ibb.co/hPBhR9n/chart-07-adme-pd.png)
+
 ## 2. Core Definitions
 * **Pharmacology** (*Pharmakon* = drug, *Logos* = study): The science dealing with the interactions between chemical agents (drugs) and living biological systems, encompassing their history, source, physicochemical properties, physiological effects, mechanisms of action, absorption, fate, and therapeutic uses.
 * **Pharmacokinetics (PK):** *"What the body does to the drug"* — quantitative study of the time course of drug Absorption, Distribution, Metabolism, and Excretion (ADME).
@@ -416,6 +418,25 @@ Chemical alteration of a drug within the body, primarily to convert **lipophilic
      * **Ringer's Lactate (RL):** Balanced isotonic; burns, trauma, surgical blood loss (avoid in hyperkalemia/severe liver failure).
      * **5% Dextrose (D5W):** Isotonic in bag, becomes hypotonic *in vivo* as glucose is metabolized; provides free water & calories (avoid in cerebral edema).
    * *Colloids (large molecules retained intravascularly → ↑ oncotic pressure):* **Human Albumin (5%, 20%), Dextran, Hydroxyethyl starch (HES)** — used in severe hypoalbuminemia, burns, refractory shock.
+5. **Antivenom (Anti-Snake Venom / Polyvalent ASV):** *(PYQ 3031 Mar 2025)*
+   * *Source & Composition:* Equine-derived hyperimmune immunoglobulin ($F(ab')_2$ fragments or IgG) raised against the **"Big Four"** venomous snakes of India: *Spectacled Cobra* (*Naja naja*), *Common Krait* (*Bungarus caeruleus*), *Russell's Viper* (*Daboia russelii*), and *Saw-scaled Viper* (*Echis carinatus*).
+   * *Mechanism of Action:* Passive immunization — specific antibodies bind and neutralize circulating free snake venom toxins (neurotoxins, hemotoxins, myotoxins) before they bind target receptors/tissues.
+   * *Indications:* Systemic envenomation (neurotoxicity/ptosis, coagulopathy/20-minute whole blood clotting test [20WBCT] positive, spontaneous bleeding, shock, AKI) or rapidly progressing local swelling.
+   * *Dose & Administration:* Initial dose **8–10 vials** (10 mL each after reconstitution) diluted in 250–500 mL NS/D5W given by slow **IV infusion over 1 hour** (same dose for adults and children); repeat based on 20WBCT/clinical signs.
+   * *Anaphylaxis Management:* Test dose is **not recommended** (poor predictive value); keep **Adrenaline (1:1000, 0.5 mg IM)**, Hydrocortisone, and Antihistamines ready. If anaphylactoid reaction occurs, stop infusion temporarily, give **IM Adrenaline**, and restart slowly once stabilized.
+6. **Anti-obesity Drugs:** *(PYQ 3031 Mar 2025)*
+   * **Orlistat (Lipase Inhibitor):**
+     * *MOA:* Reversibly inhibits gastric and pancreatic **lipases** in the GI lumen → prevents hydrolysis of dietary triglycerides → ↓ fat absorption by ~30%.
+     * *Uses:* Weight loss adjunct in obesity ($BMI \ge 30$, or $\ge 27$ with comorbidities).
+     * *ADRs:* **Steatorrhea** (oily stools), fecal urgency/incontinence, flatulence, ↓ absorption of fat-soluble vitamins (**A, D, E, K**).
+   * **GLP-1 Receptor Agonists (Semaglutide, Liraglutide):**
+     * *MOA:* Mimic endogenous Glucagon-Like Peptide-1 → delay gastric emptying, act on hypothalamic satiety centers (↓ appetite/caloric intake), and enhance glucose-dependent insulin secretion.
+     * *Uses:* Chronic weight management, Type 2 Diabetes Mellitus with obesity/ASCVD.
+     * *ADRs:* Nausea, vomiting, diarrhea, pancreatitis risk, gallbladder disease; contraindicated in personal/family history of medullary thyroid carcinoma.
+   * **Phentermine + Topiramate:**
+     * *MOA:* *Phentermine* (sympathomimetic amine) ↑ norepinephrine in hypothalamus → appetite suppression; *Topiramate* (GABA enhancer / carbonic anhydrase inhibitor) enhances satiety and alters taste.
+     * *Uses:* Short-to-long-term obesity management (with lifestyle modification).
+     * *ADRs:* Insomnia, dry mouth, tachycardia/hypertension (Phentermine), paresthesias, cognitive slowing, **teratogenicity** (cleft lip/palate — Topiramate).
 
 ---
 
@@ -426,3 +447,15 @@ Chemical alteration of a drug within the body, primarily to convert **lipophilic
 * **SAQ (RS-7, Feb 2026):** *"Define and discuss the mode of action of Expectorant and Antitussives."* (5 Marks)
 * **SAQ (RS-5, Mar 2025):** *"Bronchodilators and expectorants"*; *"Hepatoprotective and Anti emetic"*. (5 Marks each)
 * **SAQ (Model):** *"Compare First-order vs Zero-order kinetics"* / *"Explain 4 receptor superfamilies with examples."* (5 Marks)
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 94 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 40 | **Short Answer (3M):** 43 | **MCQ (1M):** 11
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | 21-Feb-2026 | SAQ (5M)]:* 4. Define pharmacology. Write a note on anaesthetics and antipyretics 8 x 5 = 40 Marks
+  * *[3610 | 21-Feb-2026 | SAQ (5M)]:* 10. Explain pharmacokinetics and Pharmacodynamics
+  * *[3610 | 21-Feb-2026 | SAQ (5M)]:* 11. Define and discuss the mode of action of Expectorant and Antitussives.
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 15. xÉUÉå______mÉëÉå£üÈ || (saro__________proktah ||) A. pÉåSlÉ (Bhedana) B. AlÉÑsÉÉåqÉlÉ: (Anulomanah) C. xÉëÇxÉlÉ (Sramsana) D. UåcÉlÉ (Rechana) Page 1 of 3 BAMS - 3610 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP1 ( FEBRUARY-2026 )_OCT...
+  * *[3610 | Page 5 | Question]:* 24. Bheshaja pareeksha vidhi is explained in which sthana of Charak samhita A. Sutrasthana B. Nidanasthana C. Vimanasthana D. All the above Page 2 of 3 BAMS - 3610 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP1 ( FEBRUARY-2026 )_OCT-25
+  * *[3610 | Page 6 | Question]:* 32. Who introduced Network Pharmacology A. Hopkins B. Yildirim C. Bhushan Patwardhan D. Paolini ***** Page 3 of 3 BAMS - 3610 - DRAVYAGUNA VIGYAN (PHARMACOLOGY AND MATERIA MEDICA- HERBAL) - TP1 ( FEBRUARY-2026 )_OCT-25

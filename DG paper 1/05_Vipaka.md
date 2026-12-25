@@ -11,6 +11,8 @@
 4. Describe **त्रिविध विपाक कर्म** on **दोष, धातु,** and **मल**, along with **अपवाद** (exceptions), **विपाकोपलब्धि**, and **तारतम्य** (`MK`).
 5. Correlate **विपाक** with modern **pharmacokinetics, hepatic biotransformation,** and **gut microbiome metabolism** (`MK`).
 
+![Vipaka & Virya Chart](https://i.ibb.co/C3n3yYcn/chart-05-vipaka-virya.png)
+
 ---
 
 ## 2. Etymology & Classical Definitions (निरुक्ति एवं परिभाषा)
@@ -26,13 +28,16 @@
 >
 > *Meaning:* The distinct transformed state (**रसान्तरम्**) that arises at the very end of digestion (**परिणामान्ते**) of the **रस** through contact with **जाठराग्नि** is known as **विपाक**.
 
-#### 2. आचार्य चरक (*चरक संहिता, सूत्रस्थान २६/५७–५८*)
-> **षड् रसाश्च विपच्यन्ते तेषां विपाकः त्रिविधो भवति — मधुरः, अम्लः, कटुकश्च ॥**
+#### 2. आचार्य चरक (*चरक संहिता, सूत्रस्थान २६/५७–६०*)
+> **षड् रसाश्च विपच्यन्ते तेषां विपाकस्त्रिविधो भवति — मधुरः, अम्लः, कटुकश्च ॥ (५८)**
+> **कटुतिक्तकषायाणां विपाकः प्रायशः कटुः ।**
+> **अम्लोऽम्लं पच्यते स्वादुर्मधुरं लवणस्तथा ॥ (५९)**
 >
-> *Meaning:* Although **रस** are six in number, upon complete digestion by **जाठराग्नि**, they culminate in **three** distinct **विपाक** states: **मधुर, अम्ल,** and **कटु**.
+> *Meaning:* Although **रस** are six in number, upon complete digestion by **जाठराग्नि**, they culminate in **three** distinct **विपाक** states: **मधुर, अम्ल,** and **कटु** (**कटु, तिक्त, कषाय** generally yield **कटु विपाक**; **अम्ल** yields **अम्ल विपाक**; **मधुर** and **लवण** yield **मधुर विपाक**).
 
 #### 3. आचार्य सुश्रुत (*सुश्रुत संहिता, सूत्रस्थान ४०/१०*)
-> **आगमे हि द्विविध एव पाको मधुरः कटुकश्च ॥**
+> **तत्रागमे हि द्विविध एव पाको मधुरः कटुकश्च ।**
+> **तयोर्मधुरो गुरुः, कटुको लघुः ॥**
 >
 > *Meaning:* According to **आचार्य सुश्रुत**, based on **पाञ्चभौतिक गुण** (**गुरु** and **लघु**), **विपाक** is fundamentally **two-fold**: **मधुर (गुरु)** and **कटु (लघु)**.
 
@@ -214,3 +219,20 @@ Because **पञ्च महाभूत** combine in varying proportions, **�
 12. **सृष्टविण्मूत्र** and **शुक्रनाशन** are hallmark actions of **अम्ल विपाक**.
 13. **PYQ (RS-5, Mar 2025):** *"Trividha Vipaka."* (3 Marks) → Quote *चरक सू. २६/५८* & *६१–६२*.
 14. **PYQ (Frequent):** *"Differentiate Avasthapaka and Nishtapaka."* (5 Marks).
+
+---
+
+## PYQ Summary & Recently Asked Points (2014–2026)
+* **Exam Frequency:** 86 total appearances — **LAQ (10M):** 8 | **SAQ (5M):** 44 | **Short Answer (3M):** 28 | **MCQ (1M):** 6
+* **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**
+  * *[3610 | 21-Feb-2026 | SAQ (5M)]:* 6. Define Vipaka, Describe the actions of Trividha vipaka on dosha, dhatu and mala.
+  * *[3610 | 21-Feb-2026 | MCQ (1M)]:* 14. Ahara dravyas are predominated by A. Rasa B. Guna C. Veerya D. Vipaka
+  * *[3610 | Page 5 | Question]:* 17. Rasavipaka vada is a synonym of A. Aniyata vipaka vada B. Dvividha vipaka vada C. Trividha vipaka vada D. All the above
+  * *[3610 | 21-Aug-2026 | SAQ (5M)]:* 6. Define vipaka and write vipaka karma on Dosha, Dhatu and Mala
+  * *[3610 | Page 8 | Question]:* 19. When rasadi all factors in dravya are having similar strength then ____________ A. Veerya overpowers vipka and rasa B. Vipaka overpowers veerya C. Rasa overpowers vipaka D. None of the above
+  * *[3610 | 22-Aug-2025 | SAQ (5M)]:* 6. Enumerate the types of Vipaka and write clinical applications of Vipaka
+* **Key 10-Mark LAQ Patterns:**
+  * *[3031 | 13-Mar-2024]:* 1. Write the Nirukthi and Lakshana of Vipaka. Explain Vipaka vadas in detail.
+  * *[3031 | 30-Jun-2022]:* 1. Vipaka Nirukti, Laxana, types of Vipaka, Vipaka gunakarma and clinical application of Vipaka.
+  * *[3009 | Page 29]:* 11. Madhura avasthapaka Part – B (50 Marks) 1 x 15 = 15 Marks
+  * *[3009 | 23-Jul-2024]:* 1. Define Vipaka, explain the differences between Avastha paka and Nishta paka and write about types and karma of Vipaka
