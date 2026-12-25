@@ -1,6 +1,6 @@
 # Topic 11: Principles of General Pharmacology
 
-> **Syllabus Priority:** Must Know (`MK`) | **Weightage:** 20 Marks (1 LAQ + 2 SAQs) | **Hours:** 15 LH + 1 NLH
+> **Syllabus Priority:** Must Know (`MK`) | **Weightage:** 20 Marks (1 LAQ + 2 SAQs | No MCQ per Table 6F) | **Hours:** 15 LH + 1 NLH
 
 ---
 

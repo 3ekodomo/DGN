@@ -5,13 +5,13 @@
 
 ---
 
-## 1. NCISM Question Paper Blueprint (Corrected Table 6G)
+## 1. NCISM Question Paper Blueprint (Updated Table 6F & 6G)
 
-| Section | Questions | Marks Each | Total | Key Topics Tested |
+| Section | Questions | Marks Each | Total | Exact Topics Tested (Table 6G) |
 | :--- | :--- | :---: | :---: | :--- |
-| **MCQs** | 20 Questions (All Compulsory) | 1 | **20** | Topics 1–6, 8, 9, 12–22 |
-| **SAQs** | 8 Questions (All Compulsory) | 5 | **40** | Dravya (2), Vipaka (5), Virya (6), Prabhava (7), Dashemani (10), Gen. Pharmacology ×2 (11), Mishraka Gana (12) |
-| **LAQs** | 4 Questions (All Compulsory) | 10 | **40** | Guna (3), Rasa (4), Karma (9), Gen. Pharmacology (11) |
+| **MCQs** | 20 Questions (All Compulsory) | 1 | **20** | Topics 1–6, 8, 9 (1 each), **12 (Mishraka Gana ×2)**, 13–22 (1 each). *(Note: **Topic 11 has NO MCQs** per updated Table 6F)* |
+| **SAQs** | 8 Questions (All Compulsory) | 5 | **40** | Dravya (2), Vipaka (5), Virya (6), Prabhava (7), Dashemani (10), **Gen. Pharmacology ×2 (11)**, Mishraka Gana (12) |
+| **LAQs** | 4 Questions (All Compulsory) | 10 | **40** | Guna (3), Rasa (4), Karma (9), **Gen. Pharmacology (11)** |
 | **Total** | **32 Questions** | — | **100** | — |
 
 ---

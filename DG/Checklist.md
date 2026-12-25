@@ -19,8 +19,8 @@
 | [ ] | 08 | [Interrelation of Rasa–Guna–Virya–Vipaka–Prabhava](./DG%20paper%201/08_Interrelation_Rasa_Guna_Virya_Vipaka_Prabhava.md) | **MK** | 1M (MCQ) | 20 mins |
 | [ ] | 09 | [Karma (20 Classical Karmas & Comparisons)](./DG%20paper%201/09_Karma.md) | **MK** | 11M (LAQ + MCQ) | 60 mins |
 | [ ] | 10 | [Karmas of Dashemani Gana (50 Mahakashayas)](./DG%20paper%201/10_Karmas_of_Dashemani_Gana.md) | **MK** | 5M (SAQ) | 45 mins |
-| [ ] | 11 | [Principles of General Pharmacology (ADME + 12 Systems)](./DG%20paper%201/11_Principles_of_General_Pharmacology.md) | **MK** | 20M (LAQ + 2 SAQs) | 90 mins |
-| [ ] | 12 | [Mishraka Gana (18 Classical Formulations)](./DG%20paper%201/12_Mishraka_Gana.md) | **MK** | 6M (SAQ + MCQ) | 45 mins |
+| [ ] | 11 | [Principles of General Pharmacology (ADME + 12 Systems)](./DG%20paper%201/11_Principles_of_General_Pharmacology.md) | **MK** | 20M (1 LAQ + 2 SAQs \| No MCQ) | 90 mins |
+| [ ] | 12 | [Mishraka Gana (18 Classical Formulations)](./DG%20paper%201/12_Mishraka_Gana.md) | **MK** | 6M (1 SAQ + 2 MCQs) | 45 mins |
 | [ ] | 13 | [Nomenclature (Nighantu, Vedic Taxonomy & Botany)](./DG%20paper%201/13_Nomenclature_Taxonomy_and_Botany.md) | **MK** | 1M (MCQ) | 25 mins |
 | [ ] | 14 | [Prashasta Bheshaja, Bheshaja Pariksha & Evaluation](./DG%20paper%201/14_Prashasta_Bheshaja_Pariksha_and_Evaluation.md) | **MK** | 1M (MCQ) | 25 mins |
 | [ ] | 15 | [Dravyasangrahana & GFCP](./DG%20paper%201/15_Dravyasangrahana_and_GFCP.md) | **DK** | 1M (MCQ) | 20 mins |
@@ -40,7 +40,7 @@
 
 | Done | # | Topic Name | Priority | Weightage | Revision Time |
 |:---:|:---:|:---|:---:|:---:|:---:|
-| [ ] | 23 | [Bheshajavacharaniya (Criteria for Drug Selection)](./DG%20paper%202/01_Bheshajavacharaniya.md) | **MK** | 5M (Compulsory SAQ) | 30 mins |
+| [ ] | 23 | [Bheshajavacharaniya (Criteria for Drug Selection)](./DG%20paper%202/01_Bheshajavacharaniya.md) | **MK** | 5M (1 SAQ \| No MCQ) | 30 mins |
 
 ### Part B: Topic 24 (2.1) — 59 Drugs
 

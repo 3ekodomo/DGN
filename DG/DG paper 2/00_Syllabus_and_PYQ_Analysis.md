@@ -5,12 +5,12 @@
 
 ---
 
-## 1. NCISM Question Paper Blueprint (Corrected Table 6G)
+## 1. NCISM Question Paper Blueprint (Updated Table 6F & 6G)
 
-| Section | Questions | Marks Each | Total | Syllabus Source |
+| Section | Questions | Marks Each | Total | Syllabus Source (Table 6G) |
 | :--- | :--- | :---: | :---: | :--- |
-| **MCQs** | 20 Questions (All Compulsory) | 1 | **20** | 10 MCQs from **Topic 24** (`2.1`, 59 drugs) + 10 MCQs from **Topic 25** (`2.2`, 38 drugs) |
-| **SAQs** | 8 Questions (All Compulsory) | 5 | **40** | 1 SAQ from **Topic 23** (*Bheshajavacharaniya*) + 5 SAQs from **Topic 24** + 2 SAQs from **Topic 25** |
+| **MCQs** | 20 Questions (All Compulsory) | 1 | **20** | 10 MCQs from **Topic 24** (`2.1`, 59 drugs) + 10 MCQs from **Topic 25** (`2.2`, 38 drugs). *(Note: **Topic 23 has NO MCQs** per updated Table 6F)* |
+| **SAQs** | 8 Questions (All Compulsory) | 5 | **40** | **1 Compulsory SAQ from Topic 23** (*Bheshajavacharaniya*) + 5 SAQs from **Topic 24** + 2 SAQs from **Topic 25** |
 | **LAQs** | 4 Questions (All Compulsory) | 10 | **40** | 2 LAQs from **Topic 24** + 2 LAQs from **Topic 25** |
 | **Total** | **32 Questions** | — | **100** | — |
 

@@ -1,6 +1,6 @@
 # Topic 23 (Paper II – Topic 1): भेषजावचरणीय (Bheshajavacharaniya)
 
-> **Syllabus Priority:** Must Know (`MK`) | **Weightage:** 5 Marks (Compulsory SAQ #1 in NCISM RS-7) | **Hours:** 1 LH + 6 NLH  
+> **Syllabus Priority:** Must Know (`MK`) | **Weightage:** 5 Marks (Compulsory SAQ #1 in NCISM RS-7 | No MCQ/LAQ per Table 6F) | **Hours:** 1 LH + 6 NLH  
 > **Classical Reference:** *अष्टाङ्गसंग्रह सूत्रस्थान अध्याय २३ (भेषजावचरणीय)* & *चरक संहिता विमानस्थान अध्याय ८ (दशविध परीक्षा)*
 
 ---
