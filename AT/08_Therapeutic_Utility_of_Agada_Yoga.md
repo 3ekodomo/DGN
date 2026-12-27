@@ -82,6 +82,17 @@ flowchart LR
 ```
 
 ### Additional Classical Shlokas
+* **दूषीविषारी अगद (*सु. क. २/५१–५२*):**
+  > **पिप्पल्यो ध्यामकं मांसी शावरः परिपेलवम् ।**
+  > **सुवर्चिका ससूक्ष्मैला तोयं कनकगैरिकम् ॥**
+  > **क्षौद्रयुक्तोऽगदो ह्येष दूषीविषमपोहति ।**
+  > **नाम्ना दूषीविषारिस्तु न चान्यत्रापि वार्यते ॥**
+  * *Meaning:* Fine powders of *Pippali, Dhyamaka, Jatamansi, Lodhra (Shavara), Paripelava (Mustaka), Suvarchika, Ela, Toya (Hribera/Tagara),* and *Gairika* mixed with honey cure *Dooshivisha* and are useful in other poisons as well.
+* **मूर्वादि अगद / चूर्ण (*अ. हृ. उ. ३५/५७–५८*):**
+  > **मूर्वामृतानतकणापटोलीचव्यचित्रकान् ।**
+  > **वचामुस्तविडङ्गानि तक्रकोष्णाम्बुमस्तुभिः ॥**
+  > **पिबेद्रसेन वाऽम्लेन गरोपहतपावकः ॥**
+  * *Meaning:* *Murva, Amrita (Guduchi), Nata (Tagara), Kana (Pippali), Patola, Chavya, Chitraka, Vacha, Musta,* and *Vidanga* taken with buttermilk, lukewarm water, whey, or sour liquids restore digestive fire (*अग्निनाश*) impaired by *Garavisha*.
 * **बिल्वादि अगद फलश्रुति (*अ. हृ. उ. ३६/८५–८६*):**
   > **भुजङ्गलूतोन्दुरुवृश्चिकानां विषूचिकाजीर्णगरज्वराणाम् ।**
   > **आर्तान् नरान् भूतविषार्दितांश्च स्वस्थीकरोत्यञ्जनपाननस्यैः ॥**

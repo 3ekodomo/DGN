@@ -72,21 +72,28 @@ flowchart LR
   > **सत्यं भूतदया दानं बलिकर्मार्चनानि च ।**
   > **मन्त्रौषधिप्रयोगश्च रसायनविधिस्तथा ॥**
   * *Meaning:* Truthfulness, compassion toward living beings, charity, prayers, *Mantra*, *Aushadhi* (anti-toxic herbs), and **Rasayana** therapy are the supreme measures to survive *Janapadoddhvamsa* (epidemics/environmental disasters).
-* **विषाक्त वायु लक्षण (*सु. क. ३/१६*):**
-  > **धूम्रं दिशः प्रजायन्ते पतन्ति च विहङ्गमाः ।**
-  > **कासश्वासशिरोरुग्भिर्मोहश्चापि प्रजायते ॥**
-  * *Meaning:* Poisoned air makes the sky hazy/smoky, causes birds to fall from the sky, and induces cough, dyspnoea, headache, and confusion.
-* **विषाक्त जल लक्षण (*सु. क. ३/१८*):**
-  > **पिच्छिलं फेनिलं सान्द्रं दुर्गन्धं कलुषं तथा ।**
-  > **मत्स्यमण्डूकमरणं दुष्टं तोयं विभावयेत् ॥**
-  * *Meaning:* Slimy, frothy, viscous, foul-smelling, turbid water in which fish and frogs die is to be recognized as poisoned (*विषाक्त जल*).
+* **विषाक्त वायु लक्षण एवं शोधन (*सु. क. ३/१६–१७*):**
+  > **धूमेऽनिले वा विषसंप्रयुक्ते खगाः श्रमार्ताः प्रपतन्ति भूमौ ।**
+  > **कासप्रतिश्यायशिरोरुजश्च भवन्ति तीव्रा नयनामयाश्च ॥** *(सु. क. ३/१६)*
+  > **लाक्षाहरिद्रातिविषाभयाब्दहरेणुकेलादलवक्रकुष्ठम् ।**
+  > **प्रियङ्गुकां चाप्यनले निधाय धूमानिलौ चापि विशोधयेत् ॥** *(सु. क. ३/१७)*
+  * *Meaning:* Poisoned air causes birds to fall exhausted and humans to suffer cough, coryza, headache, and severe eye disorders. Burning *Laksha, Haridra, Ativisha, Abhaya, Musta, Harenuka, Eladala, Tagara, Kushtha,* and *Priyangu* purifies poisoned smoke and air.
+* **विषाक्त जल लक्षण एवं शोधन (*सु. क. ३/७–९*):**
+  > **दुष्टं जलं पिच्छिलमुग्रगन्धि फेनान्वितं राजिभिरावृतं च ।**
+  > **मण्डूकमत्स्यं म्रियते विहङ्गा मत्ताश्च सानूपचरा भ्रमन्ति ॥** *(सु. क. ३/७–८)*
+  > **धवाश्वकर्णासनपारिभद्रान् सपाटलान् सिद्धकमोक्षकौ च ।**
+  > **दग्ध्वा सराजद्रुमसोमवल्कांस्तद्भस्म शीतं वितरेत् सरःसु ॥** *(सु. क. ३/९)*
+  * *Meaning:* Slimy, foul-smelling, frothy, streaked water kills fish/frogs and intoxicates birds. Cooled ash of *Dhava, Ashvakarna, Asana, Paribhadra, Patala, Siddhaka, Mokshaka, Rajadruma,* and *Somavalka* is scattered in lakes/pots to purify poisoned water.
 * **जल शुद्धीकरण (*सु. सू. ४५/१२*):**
   > **कतकगोमेदकबिसग्रन्थिमुक्तामणिभिरवसादनं, वस्त्रेण स्रावणं च ॥**
   * *Meaning:* Contaminated water is purified by sedimentation with *Kataka* (*Strychnos potatorum*), *Gomedaka*, lotus root, or pearls, and filtration through clean cloth.
-* **विषाक्त भूमि लक्षण (*सु. क. ३/२०*):**
-  > **विवर्णा कर्कशा रूक्षा भूमिश्च सविषा भवेत् ।**
-  > **तस्यां शस्यं न रोहेत् तु स्पर्शात् कण्ड्वादि जायते ॥**
-  * *Meaning:* Poisoned soil turns discoloured, rough, and dry; crops fail to grow, and skin contact produces itching, blisters, and oedema.
+* **विषाक्त भूमि लक्षण एवं शोधन (*सु. क. ३/१०–१२*):**
+  > **क्षितिप्रदेशं विषदूषितं तु शिलातलं तीर्थमथेरिणं वा ।**
+  > **स्पृशन्ति गात्रेण तु येन येन गोवाजिनागोष्ट्रखरा नरा वा ॥**
+  > **तच्छूनतां यात्यथ दह्यते च विशीर्यते रोमनखं तथैव ।** *(सु. क. ३/१०–११)*
+  > **तत्राप्यनन्तां सह सर्वगन्धैः पिष्ट्वा सुराभिर्विनियोज्य मार्गम् ।**
+  > **सिञ्चेत् पयोभिः सुमृदन्वितैस्तं विडङ्गपाठाकटभीजलैर्वा ॥** *(सु. क. ३/१२)*
+  * *Meaning:* Touching poisoned ground causes swelling, burning, and shedding of hair and nails on the contacting part; it is purified by sprinkling *Ananta* (*Durva*) with *Sarvagandha* in *Sura*/water or decoction of *Vidanga, Patha,* and *Katabhi*.
 
 ---
 

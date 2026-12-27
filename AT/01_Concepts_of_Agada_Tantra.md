@@ -71,8 +71,16 @@
   8. **सूक्ष्म (Minute / Penetrates micro-channels)**
   9. **उष्ण (Hot)**
   10. **अनिर्देश्यरस (Indefinable taste)**
-* **आचार्य सुश्रुत (*सु. क. २/१९–२०*):** Replaces *अनिर्देश्यरस* with **अपाकि (Non-digestible)** — total 10 Gunas.
-* **आचार्य वाग्भट (*अ. हृ. उ. ३५/७–८*):** Lists 11 Gunas (includes both *अनिर्देश्यरस* and *अपाकि* / *अव्यक्त रस*).
+* **आचार्य सुश्रुत (*सु. क. २/१९–२०*):** Replaces *अनिर्देश्यरस* with **अपाकि (Non-digestible)** — total 10 Gunas:
+  > **रूक्षमुष्णं तथा तीक्ष्णं सूक्ष्ममाशुव्यवायि च ।**
+  > **विकाशि विशदं चैव लघ्वपाकि च तत् स्मृतम् ॥**
+* **आचार्य वाग्भट (*अ. हृ. उ. ३५/७–८*):** Lists 11 Gunas (includes both *अव्यक्तरस* and *विषमपाकि* / *अपाकि*):
+  > **तीक्ष्णोष्णरूक्षविशदं व्यवाय्याशुकरं लघु ।**
+  > **विकाषि सूक्ष्ममव्यक्तरसं विषमपाकि च ॥**
+* **आचार्य शार्ङ्गधर विष परिभाषा (*शा. सं. प्र. ख. ४/२२*):**
+  > **व्यवायि च विकाशि स्यात्सूक्ष्मं छेदि मदावहम् ।**
+  > **आग्नेयं जीवितहरं योगवाहि स्मृतं विषम् ॥**
+  * *Meaning:* A substance that is *Agneya* (fire-predominant), *Jivitahara* (destroyer of life), *Yogavahi*, *Vyavayi*, *Vikasi*, *Sukshma*, *Chedi*, and *Madavaha* is called *Visha*.
 
 ### D. Comparison: Visha vs. Madya vs. Oja Guna (10-Mark / 5-Mark Classic!)
 
@@ -156,7 +164,15 @@
 5. **Oral / Ingestion** (Most common suicidal/accidental route; slower due to GI transit & first-pass metabolism)
 6. **Intact Skin** (Fat-soluble poisons: OPC, Phenol, *Bhallataka* oil)
 
-### B. Mode of Action of Visha (विष गुणानुसार कर्म — *च. चि. २३/२५*)
+### B. Mode of Action of Visha (विष गुणानुसार कर्म — *सु. क. २/२०–२३*, *च. चि. २३/२५*)
+> **तत् रौक्ष्यात् कोपयेत् वायुं औष्ण्यात् पित्तं स शोणितम् ।**
+> **मतिं च मोहयेत् तैक्ष्ण्यात् मर्मबन्धान् छिनत्ति च ॥**
+> **शरीरावयवान् सौक्ष्म्यात् प्रविशेदविकरोति च ।**
+> **आशुत्वात् आशु तद्धन्ति व्यवायात् प्रकृतिं भजेत् ।**
+> **क्षपयेच्च विकाशित्वात् दोष धातून् मलानपि ॥**
+> **वैशद्यात् अतिरिच्येत दुश्चिकित्स्यं च लाघवात् ।**
+> **दुर्हरं चाविपाकत्वात् तस्मात् क्लेशयते चिरम् ॥** *(सु. क. २/२०–२३)*
+
 * **लघु:** Makes poison hard to treat (*दुश्चिकित्स्य*) & quick-acting.
 * **रूक्ष:** Aggravates **वात**.
 * **उष्ण:** Aggravates **पित्त** and **रक्त**.
@@ -202,9 +218,15 @@
 
 ## 8. Vishavega, Vegantara & Sthavara Visha Veganusara Lakshana & Chikitsa (10-Mark LAQ!)
 
-### A. Definitions (*सु. क. २/२४–२५*)
-* **विषवेग (Visha Vega):** As poison spreads sequentially from one **धातु/कला** to the next, each stage of manifestation of distinct clinical signs and symptoms is called a **विषवेग (Impulse/Stage of Poisoning)**.
-* **वेगान्तर (Vegantara):** The **asymptomatic or latent interval** between two successive *Visha Vegas* while the poison is traversing from one *Dhatu/Kala* to the next.
+### A. Definitions (*सु. क. ४/४०–४१*)
+* **विषवेग (Visha Vega — *सु. क. ४/४०*):**
+  > **धात्वन्तरेषु याः सप्त कलाः संपरिकीर्तिताः ।**
+  > **तास्वेकैकामतिक्रम्य वेगं प्रकुरुते विषम् ॥**
+  * As poison crosses each of the seven *Kalas* situated between the *Dhatus*, it produces a distinct stage of clinical signs called a **विषवेग (Impulse/Stage of Poisoning)**.
+* **वेगान्तर (Vegantara — *सु. क. ४/४१*):**
+  > **येनान्तरेण तु कलां कालकल्पं भिनत्ति हि ।**
+  > **समीरणेनोह्यमानं तत्तु वेगान्तरं स्मृतम् ॥**
+  * The **asymptomatic or latent interval** during which poison, driven by *Vata*, crosses from one *Kala* to the next is called **वेगान्तर**.
 
 ### B. Sthavara Visha — 7 Vegas: Lakshana & Chikitsa (*च. चि. २३/१८–२२* & *सु. क. २/२६–३३*)
 
@@ -222,8 +244,15 @@
 
 ## 9. Visha Peeta & Visha Mukta Lakshana
 
-### A. Visha Peeta Lakshana (Signs of Poison Ingestion)
-* *वमन* (vomiting), *मूर्च्छा* (fainting), *फेनोगम* (frothing), *वेपथु* (tremors), *हृदयदाह*, *श्यावौष्ठ/जिह्वा* (cyanosed lips/tongue), *स्वेद* (sweating), *अवसाद*.
+### A. Visha Peeta Lakshana (Signs of Poison Ingestion — *सु. क. ३/३५–३७*)
+> **सवातं गृहधूमाभं पुरीषं योऽतिसार्यते ।**
+> **आध्मातोऽत्यर्थमुष्णास्त्रो विवर्णः सादपीडितः ॥**
+> **उद्वमत्यथ फेनं च विषपीतं तमादिशेत् ।**
+> **न चास्य हृदयं वह्निर्विषजुष्टं दहत्यपि ।**
+> **तद्धि स्थानं चेतनायाः स्वभावाद्व्याप्य तिष्ठति ॥** *(सु. क. ३/३५–३७)*
+
+* *Meaning:* Passing soot-black watery stools with flatus, abdominal distention, warm tears, discolouration, debility, and vomiting froth indicate *Vishapeeta* (ingested poison). Even fire does not burn a poison-filled heart (*हृदय*) as it is the natural seat of *Chetana*.
+* Additional signs: *वमन* (vomiting), *मूर्च्छा* (fainting), *फेनोगम* (frothing), *वेपथु* (tremors), *हृदयदाह*, *श्यावौष्ठ/जिह्वा* (cyanosed lips/tongue), *स्वेद* (sweating), *अवसाद*.
 
 ### B. Visha Mukta Lakshana (Signs of Freedom from Poison — *च. चि. २३/२२३–२२४*)
 > **प्रसन्नदोषं प्रकृतिस्थधातुमन्नाभिकाङ्क्षं सममूत्रविट्कम् ।**

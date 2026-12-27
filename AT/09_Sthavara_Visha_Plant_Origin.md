@@ -128,7 +128,11 @@ flowchart TD
     NP --> O["Somniferous (Miosis, Coma)<br/>अहिफेन — Antidote: Naloxone"]
 ```
 
-### Classical Shlokas (*रसतङ्गिणी २४*, *भावप्रकाश*)
+### Classical Shlokas (*रसतङ्गिणी २४*, *सुश्रुत संहिता*, *भावप्रकाश*)
+* **वत्सनाभ लक्षण एवं अशोधित विष दुष्प्रभाव (*सु. क. २/१२*, *रसतङ्गिणी २४/१८*):**
+  > **ग्रीवास्तम्भो वत्सनाभे पीतविण्मूत्रनेत्रता ॥** *(सु. क. २/१२)*
+  > **अविशुद्धं विषं दाहं मोहं हृद्गतिरोधनम् । मृत्युं च... ॥** *(रसतङ्गिणी २४/१८)*
+  * *Meaning:* *Vatsanabha* produces stiffness of the neck (*ग्रीवास्तम्भ*) and yellowish discolouration of faeces, urine, and eyes. Unpurified (*अशोधित*) *Vatsanabha* causes burning sensation, delusion, cardiac arrest (*हृद्गतिरोधनम्*), and death.
 * **वत्सनाभ प्रतिविष (*रसतङ्गिणी २४/५६*):**
   > **वत्सनाभविषे जाते टङ्कणं मधुना लिहेत् ।**
   > **अथवा घृतपानेन तद्विषं शाम्यति ध्रुवम् ॥**

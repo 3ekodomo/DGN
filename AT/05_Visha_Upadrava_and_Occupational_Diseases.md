@@ -93,6 +93,18 @@ flowchart TD
 ```
 
 ### Classical Shlokas
+* **विषार्तानां षोडश उपद्रवाः (16 Complications of Visha — *अष्टाङ्ग संग्रह, उत्तरस्थान ४७/२*):**
+  > **ज्वरकासवमिश्वासहिध्मातृष्णातिमूर्च्छनम् ।**
+  > **विशो भेदोऽतिकाठिन्यमानाहो बस्तिमुर्ध्दरूक् ॥**
+  > **श्वयथुः पूतिदंशत्वं रक्तस्रावो विषानिलः ।**
+  > **इति षोडश निर्दिष्टाः विषार्तानामुपद्रवाः ॥**
+  * *Meaning:* The 16 complications of poisoning are fever (*ज्वर*), cough (*कास*), vomiting (*वमि*), dyspnoea (*श्वास*), hiccup (*हिध्मा*), thirst (*तृष्णा*), fainting (*मूर्च्छा*), diarrhoea (*विड्भेद*), constipation (*अतिकाठिन्य*), abdominal distention (*आनाह*), bladder pain (*बस्तिरुक्*), headache (*मूर्धरुक्*), oedema (*श्वयथु*), gangrenous bite (*पूतिदंश*), bleeding (*रक्तस्राव*), and *Vishanila* (*Vata* vitiation by poison).
+* **दूषीविष उपद्रव (*सुश्रुत संहिता, कल्पस्थान २/५३–५४*):**
+  > **ज्वरे दाहे च हिक्कायामानाहे शुक्रसंक्षये ।**
+  > **शोफेऽतिसारे मूर्च्छायां हृद्रोगे जठरेऽपि च ॥**
+  > **उन्मादे वेपथौ चैव ये चान्ये स्युरुपद्रवाः ।**
+  > **यथास्वं तेषु कुर्वन्ति विषघ्नैरौषधैः क्रियाम् ॥**
+  * *Meaning:* Complications of *Dooshivisha* include fever, burning, hiccup, abdominal distention, semen depletion, swelling, diarrhoea, fainting, heart disease, ascites, insanity, and tremors — treated accordingly with *Vishaghna* drugs.
 * **विषोपद्रव चिकित्सा (*सुश्रुत कल्पस्थान ५*):**
   > **विषोपद्रवयुक्तानां दोषाणां शमनं हितम् ।**
   > **हृदयावरणं नित्यं विषघ्नांश्च प्रयोजयेत् ॥**

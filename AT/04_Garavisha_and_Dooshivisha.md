@@ -134,10 +134,33 @@ flowchart TD
   > **साध्यमात्मवतः सद्यो याप्यं संवत्सरोत्थितम् ।**
   > **दूषीविषमसाध्यं तु क्षीणस्याहितसेविनः ॥**
   * *Meaning:* *Dooshivisha* of recent origin in a self-controlled patient is *Sadhya* (curable); one-year-old is *Yapya* (palliable); and in an emaciated patient indulging in unwholesome diet, it is *Asadhya* (incurable).
-* **हेम प्राशन in गरविष (*अ. हृ. उ. ३५/५४*):**
+* **हेम प्राशन in गरविष (*अ. हृ. उ. ३५/५४*, *अ. सं. सू. ७*):**
+  > **गरार्तो नाशमाप्नोति कश्चित्सद्योऽचिकित्सितः ।** *(अ. हृ. उ. ३५/५४ — साध्यासाध्यता)*
   > **शुद्धे हृदि ततः शाणं हेमचूर्णस्य दापयेत् ।**
   > **हेम सर्वविषघ्नं हि गरं हन्ति विशेषतः ॥**
-  * *Meaning:* After purifying the *Hridaya/Amashaya* via *Vamana*, administer *Swarna Churna/Bhasma* (1 *Shana* = ~3 g), as Gold destroys all poisons and specifically eradicates *Garavisha*.
+  > **न सज्जति हेमाङ्गे पद्मपत्रेऽम्बुवत् विषम् ॥** *(अ. सं. सू. ७)*
+  * *Meaning:* An untreated *Garavisha* patient perishes quickly. After purifying the *Hridaya/Amashaya* via *Vamana*, administer *Swarna Churna/Bhasma* (1 *Shana* = ~3 g); poison does not adhere to a gold-fortified body just as water does not stick to a lotus leaf.
+* **ताप्यादि लेह (*अ. हृ. उ. ३५/५६*):**
+  > **शर्कराक्षौद्रसंयुक्तं चूर्णं ताप्यसुवर्णयोः ।**
+  > **लेहः प्रशमयत्युग्रं सर्वयोगकृतं विषम् ॥**
+  * *Meaning:* *Swarna Makshika* (*Tapya*) and *Swarna* powder taken with sugar and honey pacifies all severe concocted (*योगकृत / गर*) poisons.
+* **नागदन्त्यादि घृत (*च. चि. २३/२४१*):**
+  > **नागदन्तीत्रिवृद्दन्तीद्रवन्तीस्नुक्पयः फलैः ।**
+  > **साधितं माहिषं सर्पिः सगोमूत्राढकं हितम् ॥**
+  > **सर्पकीटविषार्तानां गरार्तानां च शान्तये ।**
+  * *Meaning:* Buffalo ghee processed with *Nagadanti, Trivrit, Danti, Dravanti, Snuhi Ksheera,* and cow's urine relieves snake/insect poisoning and *Garavisha*.
+* **दूषीविष लक्षण (*अ. हृ. उ. ३५/३३–३६*):**
+  > **तेनार्दितो भिन्नपुरीषवर्णो दुष्टास्ररोगी तृडरोचकार्तः ।**
+  > **मूर्च्छन् वमन् गदगदवाक् विमुह्यन् भवेच्च दूष्योदरलिङ्गजुष्टः ॥**
+  > **आमाशयस्थे कफवातरोगी पक्वाशयस्थेऽनिलपित्तरोगी ।**
+  > **भवेन्नरो ध्वस्तशिरोरुहाङ्गो विलूनपक्षः स यथा विहङ्गः ॥**
+  * *Meaning:* Causes discoloured diarrhoea, blood disorders, thirst, anorexia, fainting, vomiting, slurred speech, *Dushyodara*, *Kapha-Vata* disorders in *Amashaya*, *Vata-Pitta* disorders in *Pakvashaya*, and hair loss resembling a featherless bird.
+* **दूषीविष उपद्रव (*सु. क. २/५३–५४*):**
+  > **ज्वरे दाहे च हिक्कायामानाहे शुक्रसंक्षये ।**
+  > **शोफेऽतिसारे मूर्च्छायां हृद्रोगे जठरेऽपि च ॥**
+  > **उन्मादे वेपथौ चैव ये चान्ये स्युरुपद्रवाः ।**
+  > **यथास्वं तेषु कुर्वन्ति विषघ्नैरौषधैः क्रियाम् ॥**
+  * *Meaning:* Complications of *Dooshivisha* include fever, burning, hiccup, distention, semen depletion, oedema, diarrhoea, fainting, heart disease, ascites, insanity, and tremors — treated with appropriate *Vishaghna* drugs.
 * **दूषीविषारी अगद (*सु. क. २/५१–५३*):**
   > **पिप्पलीं ध्यामकं मांसीं लोध्रमेलां सुवर्चिकाम् ।**
   > **कुटन्नटं नतं कुष्ठं यष्टीचन्दनगैरिकम् ॥**

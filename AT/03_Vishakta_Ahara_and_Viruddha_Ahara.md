@@ -142,6 +142,20 @@ flowchart LR
   > **चकोरस्य विरागं तु दृष्ट्वा चक्षुषी सविषेऽन्ने ।**
   > **हंसः स्खलति गच्छन् वै भृङ्गराजश्च कूजति ॥**
   * *Meaning:* Upon merely seeing poisoned food, the eyes of a *Chakora* bird turn red; a swan (*Hamsa*) staggers in its gait; and a *Bhringaraja* bird cries out.
+* **सविष अन्न बाष्प एवं स्पर्श लक्षण (*सु. क. १/३४, १/३७*):**
+  > **उपक्षिप्तस्य चान्नस्य बाष्पेणोर्ध्वं प्रसर्पता ।**
+  > **हृत्पीडा भ्रान्तनेत्रत्वं शिरोदुःखं च जायते ॥** *(सु. क. १/३४)*
+  > **पाणिप्राप्तं पाणिदाहं नखशातं करोति च ।** *(सु. क. १/३७)*
+  * *Meaning:* Rising vapours of poisoned food cause cardiac pain, rolling eyes, and headache; holding poisoned food in the hand causes burning of the palm and shedding of nails.
+* **सम्पत् एवं विधि विरुद्ध (*च. सू. २६/१००–१०१*):**
+  > **संपद्विरुद्धं तद्विद्यादसंजातरसं तु यत् ।**
+  > **अतिक्रान्तरसं वापि विपन्नरसमेव वा ॥**
+  > **ज्ञेयं विधिविरुद्धं तु भुज्यते निभृते न यत् ।**
+  * *Meaning:* Consuming immature, over-matured, or putrefied food is *Sampat Viruddha*; eating in public (not in quiet solitude) while talking or laughing is *Vidhi Viruddha*.
+* **विरुद्ध आहार चिकित्सा सूत्र (*अ. सं. सू. ७/३०*):**
+  > **तेष्वाशु कुर्यात् संशुद्धिं शमं वा तद्विरोधिभिः ।**
+  > **द्रव्यैस्तैरैव वा पूर्वं शरीरस्याभिसंस्कृतिः ॥**
+  * *Meaning:* Treat *Viruddha Ahara* disorders immediately with *Samshodhana* (*Vamana/Virechana*), *Shamana* with antagonistic drugs, or prior gradual conditioning of the body.
 * **विरुद्ध आहार जन्य व्याधयः (*च. सू. २६/१०२–१०३*):**
   > **षण्ड्यान्ध्यविसर्पकोदरविस्फोटकोन्मादभगन्दराणाम् ।**
   > **मूर्च्छामदाध्मानगलग्रहाणां पाण्ड्वामयस्यामविषस्य चैव ॥**

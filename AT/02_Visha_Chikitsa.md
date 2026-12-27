@@ -166,6 +166,32 @@ flowchart LR
   > **रक्तमोक्षणमाशु स्यात् प्रदुष्टे शोणिते सति ।**
   > **संज्ञाप्रस्थापनं कार्यं नस्याञ्जनविरेचनैः ॥**
   * *Meaning:* When blood is vitiated by poison, immediate *Raktamokshana* (*Siravedha / Jalauka*) should be performed; in unconsciousness, *Sanjna Prasthapana* via *Nasya, Anjana,* and *Virechana* is indicated.
+* **उत्कर्तन (*अ. हृ. उ. ३६/३८–३९*):**
+  > **मात्राशतं विषं स्थित्वा दंशे दष्टस्य देहिनः ।**
+  > **देहं प्रक्रमते धातून् रुधिरादीन् प्रदूषयत् ॥**
+  > **एतस्मिन्नन्तरे कर्म दंशस्योत्कर्तनादिकम् ।**
+  > **कुर्याच्छीघ्रं यथा देहे विषवल्ली न रोहति ॥**
+  * *Meaning:* Poison stays at the bite site for 100 *Matras*; excision (*उत्कर्तन*) should be done within this window so poison does not spread like a creeper.
+* **निष्पीडन एवं अग्नि कर्म (*अ. हृ. उ. ३६/४४–४६*):**
+  > **निष्पीड्यानुद्धरेद् दंशं मर्मसन्ध्यगतं तथा ।**
+  > **न जायते विषाद्वेगो बीजनाशादिवाङ्कुरः ॥**
+  > **दंशं मण्डलीनां मुक्त्वा पित्तत्वादथापरम् ।**
+  > **प्रतप्तैर्हेमलोहाद्यैर्दहेद्वाशूल्मुकेन वा ॥**
+  * *Meaning:* Squeeze out blood (*निष्पीडन*, avoiding *Marma* and joints) to destroy the seed of poison. Cauterize the bite (*दहन*) with heated gold/iron rods or embers — **except in *Mandali* snakebite** due to *Pitta* predominance.
+* **वेगानुसार चिकित्सा (*सु. क. २/४०–४३*):**
+  > **प्रथमे विषवेगे तु वान्तं शीताम्बुसेचितम् ।**
+  > **अगदं मधुसर्पिर्भ्यां पाययेत समायुतम् ॥**
+  > **द्वितीये पूर्ववद्दान्तं पाययेत्तु विरेचनम् ।**
+  > **तृतीये अगदपानं तु हितं नस्यं तथाञ्जनम् ॥**
+  > **चतुर्थे स्नेहसंमिश्रं पाययेतागदं भिषक् ।**
+  > **पञ्चमे क्षौद्रमधुकक्वाथयुक्तं प्रदापयेत् ॥**
+  > **षष्ठे अतिसारवत् सिद्धिरवपीडश्च सप्तमे ।**
+  > **मूर्ध्नि काकपदं कृत्वा सासृग्वा पिशितं क्षिपेत् ॥**
+  * *Meaning:* Stage-wise management of the 7 *Vegas*: 1st (*Vamana*, cold water, *Agada*); 2nd (*Vamana, Virechana*); 3rd (*Agadapana, Nasya, Anjana*); 4th (*Agada* with *Sneha*); 5th (*Agada* with honey & *Madhuka* decoction); 6th (anti-diarrhoeal & *Avapeeda Nasya*); 7th (*Kakapada* incision on scalp with blood-soaked meat).
+* **मृतसञ्जीवन अगद (*च. चि. २३/५२–५३*):**
+  > **शिखिपित्ताधर्युतं स्यात् पलाशबीजमगदो मृतेषु वरः ।**
+  > **वार्ताकुफाणितागारधूमगोपित्तनिम्बं वा ॥**
+  * *Meaning:* Administered in the 8th *Vega* when a poisoned patient appears dead — *Palasha* seeds with peacock bile (*शिखिपित्त*), or *Vartaku, Phanita, Agaradhuma, Gopitta,* and *Nimba*.
 
 ### Specific Poison–Antidote Master Table (High-Yield for 10-Mark & MCQ)
 | Poison | Specific Antidote (Modern) | Ayurvedic *Prativisha / Yoga* |
