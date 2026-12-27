@@ -12,83 +12,73 @@
 
 ## २. सिद्धान्तविवरणम् (Siddhanta Vivarana)
 
-**चक्रपाणि भूमिका (Introductory Note):**
-In **रोगचतुष्क** (Roga Catushka), diseases were enumerated, and in **भेषजचतुष्क**
-(Bheshaja Catushka), useful drugs were described. Now **योजनाचतुष्क** (Yojana
-Catushka) begins to explain the practical application of drugs in relation to
-diseases, which depends primarily on the constitution of the **शरीर** (body);
-hence **अष्टौनिन्दितीयोऽध्यायः** is propounded.
+## A. अष्टौ निन्दिताः पुरुषाः (Eight Undesirable Physical Constitutions) [5-Mark]
+
+* **Classification Overview:** Eight physical constitutions are considered
+undesirable, of which the first six—beginning with **अतिदीर्घ**—are mentioned only
+because they are socially censured (**लोकविगानादेव**) and are not significant from
+the standpoint of medical management. Among all eight, **अतिस्थूल** and
+**अतिकृश** are specifically the most undesirable (**निन्दितविशेषाः**).
+* **चक्रपाणि Notes:**
+  * The particle **च** in the enumeration of undesirable persons includes other
+structural deformities such as **कुब्ज** (hunchback).
+  * The word **निन्दितविशेषाः** indicates that **अतिस्थूल** and **अतिकृश** are far more
+undesirable than **अतिदीर्घ**, **अतिह्रस्व**, etc., which are merely socially censured.
 
 ---
 
-#### १. अष्टौ निन्दिताः पुरुषाः (Eight Undesirable Physical Constitutions) [10-Mark /
-5-Mark]
+## B. अतिस्थूल (Excessive Corpulence) [10-Mark]
 
-**मूल श्लोक (च. सू. २१/३):**
-> इह खलु शरीरमधिकृत्याष्टौ पुरुषा निन्दिता भवन्ति; तद्यथा—
-> अतिदीर्घश्च, अतिह्रस्वश्च, अतिलोमा च, अलोमा च,
-> अतिकृष्णश्च, अतिगौरश्च, अतिस्थूलश्च, अतिकृशश्चेति ॥३॥
+### १. अष्टौ दोषाः (Eight Defects) & निदान (Etiology) — [चरक सूत्रस्थान २१/४]
 
-**अर्थ (Meaning):** With reference to the physical body (**शरीरमधिकृत्य**), eight
-types of persons are considered undesirable (**निन्दित**): **अतिदीर्घ** (very tall),
-**अतिह्रस्व** (very short), **अतिलोमा** (excessive body hair), **अलोमा** (hairless),
-**अतिकृष्ण** (too dark complexion), **अतिगौर** (too fair complexion), **अतिस्थूल**
-(excessively obese), and **अतिकृश** (excessively emaciated).
+> तत्रातिस्थूलकृशयोर्भूय एवापरे निन्दितविशेषा भवन्ति ।
+> अतिस्थूलस्य तावदायुषो ह्रासो जवोपरोधः कृच्छ्रव्यवायता दौर्बल्यं दौर्गन्ध्यं स्वेदाबाधः क्षुदतिमात्रं पिपासातियोगश्चेति भवन्त्यष्टौ
+दोषाः ।
+> तदतिस्थौल्यमतिसंपूरणाद्गुरुमधुरशीतस्निग्धोपयोगादव्यायामादव्यवायाद्दिवास्वप्नाद्धर्षनित्यत्वादचिन्तनाद्वीजस्वभावाच्चोपजायते ।
+> तस्य ह्यतिमात्रमेदस्विनो मेद एवोपचीयते न तथेतरे धातवः, तस्मादस्यायुषो ह्रासः; शैथिल्यात् सौकुमार्याद्गुरुत्वाच्च मेदसो
+जवोपरोधः, शुक्राबहुत्वान्मेदसाऽऽवृतमार्गत्वाच्च कृच्छ्रव्यवायता, दौर्बल्यमसमत्वाद्धातूनां, दौर्गन्ध्यं मेदोदोषान्मेदसः स्वभावात्
+स्वेदनत्वाच्च, मेदसः श्लेष्मसंसर्गाद्विष्यन्दित्वाद्वहुत्वाद्गुरुत्वाच्च व्यायामासहत्वाच्च स्वेदाबाधः, तीक्ष्णाग्नित्वात्
+प्रभूतकोष्ठवायुत्वाच्च क्षुदतिमात्रं पिपासातियोगश्चेति ॥४॥
 
-**चक्रपाणि टीका (Chakrapani Notes):**
-* **शरीरमधिकृत्य:** This specifies that only physical defects are included;
-psychological or moral defects (**मनोऽधिकृत्य ये निन्दिता अधार्मिककदर्यादयः**) are excluded.
-* **अतिदीर्घादयः षट्:** The first six are mentioned because they are commonly regarded
-as undesirable in society (**लोकविगानादेव**), though they are not important from the
-standpoint of medical management.
-* **चकारः:** The particle **च** includes other structural deformities such as
-**कुब्ज** (hunchback) etc..
-* Among all eight, **अतिस्थूल** and **अतिकृश** are the most undesirable (**भूय एवापरे
-निन्दितविशेषा भवन्ति**).
+* **निदान (Etiological Factors):**
+  * **अतिसंपूरण** (excessive intake of food), and excessive intake of **गुरु**,
+**मधुर**, **शीत**, and **स्निग्ध** substances.
+  * **अव्यायाम** (lack of physical exercise), **अव्यवाय** (abstinence from sexual
+intercourse), and **दिवास्वप्न** (daytime sleep).
+  * **हर्षनित्यत्व** (constant cheerfulness), **अचिन्तन** (absence of worries), and
+**बीजस्वभाव** (genetic/hereditary factor).
 
----
+* **अष्टौ दोषाः (Eight Defects & Their Specific Causes):**
 
-#### २. अतिस्थूल (Excessive Obesity / Atisthaulya) [10-Mark]
-
-**अ) निदान (Etiology — च. सू. २१/४):**
-* **अतिसंपूरणात्** (excessive food intake)
-* **गुरु-मधुर-शीत-स्निग्धोपयोगात्** (excessive intake of heavy, sweet, cold, and unctuous
-substances)
-* **अव्यायामात्** (lack of physical exercise) and **अव्यवायात्** (abstinence from sexual
-intercourse)
-* **दिवास्वप्नात्** (daytime sleep)
-* **हर्षनित्यत्वात्** (constant cheerfulness) and **अचिन्तनात्** (absence of mental worry)
-* **बीजस्वभावात्** (hereditary/genetic factor)
-
-**चक्रपाणि:** **अतिसंपूरणम्** means **अतिभोजनम्** (overeating), and **बीजस्वभावात्** means
-being born of obese parents (**स्थूलमातापितृजन्यत्वात्**).
-
-**आ) अतिस्थूलस्य अष्टौ दोषाः (Eight Defects of Atisthaulya — च. सू. २१/४):**
-
-| क्र. | दोष (Defect) | कारण / सम्प्राप्ति (Physiological Mechanism in Text) |
+| क्रमाङ्क | दोष (Defect) | कारण / सम्प्राप्ति (Mechanism) |
 | :--- | :--- | :--- |
-| १ | **आयुषो ह्रासः** (Reduced lifespan) | Only **मेदः** (adipose tissue) accumulates,
-not other **धातु**s (**न तथेतरे धातवः**). |
+| १ | **आयुषो ह्रासः** (Reduced lifespan) | Only **मेदस्** accumulates excessively, not
+the other **धातु**s (**न तथेतरे धातवः**). |
 | २ | **जवोपरोधः** (Restricted movement) | Due to **शैथिल्य** (flaccidity), **सौकुमार्य**
-(delicacy), and **गुरुत्व** (heaviness) of **मेदः**. |
+(delicacy), and **गुरुत्व** (heaviness) of **मेदस्**. |
 | ३ | **कृच्छ्रव्यवायता** (Difficulty in copulation) | Due to scarcity of **शुक्र**
-(**शुक्राबहुत्वात्**) and obstruction of channels by **मेदः** (**मेदसाऽऽवृतमार्गत्वात्**). |
-| ४ | **दौर्बल्यम्** (Weakness) | Due to **असमत्वाद् धातूनाम्** (imbalance/inequality of
-body tissues). |
-| ५ | **दौर्गन्ध्यम्** (Foul body odor) | Due to **मेदोदोष** (vitiation of fat), **मेदसः
-स्वभावात्** (natural **आमगन्धि** odor of fat), and **स्वेदनत्वात्** (sweating). |
-| ६ | **स्वेदाबाधः** (Excessive sweating) | Due to **श्लेष्मसंसर्ग** (association with
-**कफ**), **विष्यन्दित्व** (liquefaction), **बहुत्व** (abundance), **गुरुत्व**, and
-**व्यायामासहत्व**. |
-| ७ | **क्षुदतिमात्रम्** (Excessive hunger) | Due to **तीक्ष्णाग्नित्वात्** (intense digestive
-fire) and **प्रभूतकोष्ठवायुत्वात्** (abundant **वायु** in **कोष्ठ**). |
-| ८ | **पिपासातियोगः** (Excessive thirst) | Due to **तीक्ष्णाग्नित्वात्** and **प्रभूतकोष्ठवायुत्वात्**. |
+(**शुक्राबहुत्व**) and obstruction of channels by **मेदस्** (**मेदसाऽऽवृतमार्गत्व**).
+|
+| ४ | **दौर्बल्यम्** (Weakness) | Due to inequality/imbalance of bodily **धातु**s
+(**असमत्वाद्धातूनाम्**). |
+| ५ | **दौर्गन्ध्यम्** (Foul body odor) | Due to vitiation of **मेदस्** (**मेदोदोष**), the
+natural characteristic of **मेदस्** (**मेदसः स्वभाव**), and sweating (**स्वेदनत्व**). |
+| ६ | **स्वेदाबाधः** (Excessive sweating) | Due to association of **मेदस्** with
+**श्लेष्मन्** (**कफ**), **विष्यन्दित्व** (liquefaction), **बहुत्व** (abundance), **गुरुत्व**,
+and **व्यायामासहत्व** (inability to tolerate exercise). |
+| ७ | **क्षुदतिमात्रम्** (Excessive hunger) | Due to **तीक्ष्णाग्नि** (sharp digestive fire)
+and abundant **वायु** in **कोष्ठ** (**प्रभूतकोष्ठवायुत्व**). |
+| ८ | **पिपासातियोगः** (Excessive thirst) | Due to **तीक्ष्णाग्नि** and **प्रभूतकोष्ठवायुत्व**. |
 
-**चक्रपाणि:** In an **अतिस्थूल** person, **मेदः** pervades the body and absorbs
-nutrients, starving **रस-रक्त** etc., causing **धातुवैषम्य**. **मेदः** naturally
-has an **आमगन्धि** (raw flesh) odor, which intensifies with **स्वेद**.
+* **चक्रपाणि Notes:**
+  * **अतिसंपूरण** means **अतिभोजन** (overeating), and **बीजस्वभाव** means being born
+from obese parents (genetic obesity).
+  * In an **अतिस्थूल** person, **मेदस्** spreads throughout the body and absorbs
+nutrients, so only **मेदस्** increases while **रस**, **रक्त**, etc., are deprived,
+leading to **धातुवैषम्य**.
 
-**इ) सम्प्राप्ति एवं लक्षण (Pathogenesis & Clinical Features — च. सू. २१/५–९):**
+### २. सम्प्राप्ति एवं लक्षण (Pathogenesis & Clinical Features) — [चरक सूत्रस्थान २१/५–९]
+
 > मेदसाऽऽवृतमार्गत्वाद्वायुः कोष्ठे विशेषतः ।
 > चरन् सन्धुक्षयत्यग्निमाहारं शोषयत्यपि ॥५॥
 > तस्मात् स शीघ्रं जरयत्याहारं चातिकाङ्क्षति ।
@@ -100,108 +90,106 @@ has an **आमगन्धि** (raw flesh) odor, which intensifies with **स�
 > मेदोमांसातिवृद्धत्वाच्चलस्फिगुदरस्तनः ।
 > अयथोपचयोत्साहो नरोऽतिस्थूल उच्यते ॥९॥
 
-* **अर्थ:** Due to obstruction of channels by **मेदः**, **वायु** moves predominantly
-in the **कोष्ठ**, fans the **अग्नि** (digestive fire), and dries up the food.
-Thus the obese person digests food rapidly and craves more; if mealtime is
-delayed (**कालव्यतिक्रम**), severe disorders arise. **अग्नि** and **मारुत**
-burn the obese person like a forest fire (**वनदाव**) burns a forest. When
-**मेदः** increases excessively, **वातादि दोष** suddenly produce dreadful diseases and
-destroy life quickly. Excess of **मेदः** and **मांस** causes pendulous/moving
-buttocks, abdomen, and breasts (**चलस्फिगुदरस्तनः**) and disproportionate nourishment
-and enthusiasm (**अयथोपचयोत्साहः**).
-* **चक्रपाणि:** Normally excessive **वायु** causes **अग्निवैषम्य**, not stimulation; in
-obesity, however, **वायु** confined to **कोष्ठ** specifically kindles **अग्नि**
-(**अग्निसन्धुक्षकत्व**).
+* **Meaning:** Because the channels are obstructed by **मेदस्**, **वायु** moves
+predominantly in the **कोष्ठ**, kindling **अग्नि** and drying up food.
+Consequently, the obese person digests food quickly and craves more; if mealtime
+is delayed (**कालव्यतिक्रम**), severe disorders arise. **अग्नि** and **मारुत**
+burn the obese person just as a forest fire (**वनदाव**) burns a forest. When
+**मेदस्** increases excessively, **अनिल** (**वायु**) and other **दोष**s suddenly
+produce dreadful diseases and destroy life rapidly. Due to excessive
+increase of **मेदस्** and **मांस**, a person with pendulous buttocks, abdomen, and
+breasts (**चलस्फिगुदरस्तनः**) and disproportionate nourishment and enthusiasm
+(**अयथोपचयोत्साहः**) is called **अतिस्थूल**.
+* **चक्रपाणि Note:** When **वायु** is not excessively increased, it causes
+irregularity of **अग्नि**, whereas in **अतिस्थूल** persons, **वायु** confined to
+**कोष्ठ** excites **अग्नि** (**अग्निसन्धुक्षकत्व**).
 
-**ई) चिकित्सा सूत्र एवं पथ्य (Line of Treatment & Diet — च. सू. २१/२०–२७):**
-> गुरु चातर्पणं चेष्टं स्थूलानां कर्शनं प्रति ।
-> कृशानां बृंहणार्थं च लघु संतर्पणं च यत् ॥२०॥
+### ३. चिकित्सा सूत्र (Line of Treatment) — [चरक सूत्रस्थान २१/२०]
 
-* **चक्रपाणि:** **गुरु चातर्पणम्** is exemplified by **मधु** (honey), which because of
-**गुरुत्व** pacifies the heightened **अग्नि**, and because of **अतर्पणत्व** destroys
-**मेदः**. Similarly, non-nourishing grains like **प्रशातिका** (a variety of
-rice, *Udikā*) should be processed (**संस्कारादिना**) to make them **गुरु**.
-* **चिकित्सा योगाः (च. सू. २१/२१–२४):** **वातघ्न** and **श्लेष्ममेदोहर** food/drinks; **रूक्षोष्ण
-तीक्ष्ण बस्ति**; **रूक्ष उद्वर्तन**; use of **गुडूची**, **भद्रमुस्ता**, **त्रिफला**, **तक्रारिष्ट**,
-**माक्षिक** (honey); **विडङ्ग, नागर, क्षार, काललोहरजः, मधु, यवामलकचूर्ण**; **बिल्वादि पञ्चमूल** with
-honey; and **शिलाजतु** with **अग्निमन्थ रस**.
-* **चक्रपाणि:** **विडङ्गादि** formulations reduce corpulence by **प्रभाव** (specific
-action), independent of **गौरव**.
-* **पथ्याहार (च. सू. २१/२५–२७):** **प्रशातिका, प्रियङ्गु, श्यामाक, यवक, यव, जूर्णाह्व, कोद्रव, मुद्ग,
-कुलत्थ, चक्रमुद्गक (ऋषिमुद्गक), आढकी (तुवरी)** seeds with **पटोल** and **आमलक**, followed by
-**मधूदक** and **मेदोमांसकफापह अरिष्ट**.
+* **Principle:** For reducing **अतिस्थूल** persons, **गुरु** (heavy) and **अतर्पण**
+(non-nourishing/reducing) diet is indicated.
+* **चक्रपाणि Notes:**
+  * **गुरु चातर्पणम्** is exemplified by **मधु** (honey): due to **गुरुत्व**, it pacifies
+the heightened **अग्नि**, and due to **अतर्पणत्व**, it reduces **मेदस्**.
+  * Grains like **प्रशातिका** (a variety of rice, *उडिका*) and **प्रियङ्गु** should be
+processed (**संस्कार**) to make them **गुरु** and administered for obesity.
+  * **विडङ्गादि** formulations reduce corpulence by **प्रभाव** (specific action),
+independent of **गौरव**.
+  * Synonyms noted by **चक्रपाणि**: **प्रशातिका** = *उडिका*; **यवक** = small variety of
+**यव**; **चक्रमुद्गक** = *ऋषिमुद्गक*; **आढकी** = **तुवरी**.
 
 ---
 
-#### ३. अतिकृश (Excessive Emaciation / Atikarshya) [10-Mark / 5-Mark]
+## C. अतिकृश (Excessive Emaciation) [10-Mark / 5-Mark]
 
-**अ) निदान (Etiology — च. सू. २१/११–१२):**
+### १. निदान, असह्यत्व एवं लक्षण — [चरक सूत्रस्थान २१/१०–१७]
+
+> वक्ष्यते वाच्यमतिकार्श्ये त्वतः परम् ॥१०॥
 > सेवा रूक्षान्नपानानां लङ्घनं प्रमिताशनम् ।
 > क्रियातियोगः शोकश्च वेगनिद्राविनिग्रहः ॥११॥
 > रूक्षस्योद्वर्तनं स्नानस्याभ्यासः प्रकृतिर्जरा ।
 > विकारानुशयः क्रोधः कुर्वन्त्यतिकृशं नरम् ॥१२॥
-
-* **चक्रपाणि:** **प्रमिताशनम्** = **स्तोकस्याशनम्** (insufficient food); **क्रियातियोगः** =
-excessive **वमनादि**; **प्रकृतिः** = **देहजनकं बीजम्** (genetic constitution); **विकारानुशयः**
-= chronicity/prolonged association of disease (**अनुबन्ध**).
-
-**आ) असह्यत्व एवं उपद्रव (Intolerances & Susceptible Diseases — च. सू. २१/१३–१४):**
 > व्यायाममतिसौहित्यं क्षुत्पिपासामयौषधम् ।
 > कृशो न सहते तद्वदतिशीतोष्णमैथुनम् ॥१३॥
 > प्लीहा कासः क्षयः श्वासो गुल्मोऽर्शास्युदराणि च ।
 > कृशं प्रायोऽभिधावन्ति रोगाश्च ग्रहणीगताः ॥१४॥
-
-* **अर्थ:** The **अतिकृश** person cannot tolerate **व्यायाम** (exercise), **अतिसौहित्य**
-(overeating), **क्षुत्-पिपासा** (hunger/thirst), **आमय** (disease), **औषध** (strong
-drugs), **अतिशीतोष्ण** (extreme cold/heat), and **मैथुन** (sexual intercourse). They are frequently afflicted by **प्लीहा, कास, क्षय, श्वास, गुल्म, अर्श, उदर**, and
-**ग्रहणी**.
-
-**इ) लक्षण (Clinical Features — च. सू. २१/१५):**
 > शुष्कस्फिगुदरग्रीवो धमनीजालसन्ततः ।
 > त्वगस्थिशेषोऽतिकृशः स्थूलपर्वा नरो मतः ॥१५॥
 
-* **अर्थ:** Dried-up buttocks, abdomen, and neck (**शुष्कस्फिगुदरग्रीवः**), covered with
-a prominent network of vessels (**धमनीजालसन्ततः**), appearing as mere skin and bones
-(**त्वगस्थिशेषः**), with prominent joints (**स्थूलपर्वा**).
+* **निदान:** Intake of **रूक्ष** food and drinks, **लङ्घन**, **प्रमिताशन** (insufficient
+food), **क्रियातियोग** (excessive **वमन** etc.), **शोक**, **वेगविनिग्रह**, **निद्राविनिग्रह**
+(night vigilance), **रूक्ष उद्वर्तन**, excessive **स्नान**, **प्रकृति** (genes/heredity),
+**जरा** (old age), **विकारानुशय** (chronicity of disease), and **क्रोध**.
+* **Intolerances:** An **अतिकृश** person cannot tolerate **व्यायाम**, **अतिसौहित्य**
+(overeating), **क्षुत्**, **पिपासा**, **आमय** (disease), **औषध** (strong drugs),
+**अतिशीत**, **अत्युष्ण**, and **मैथुन**.
+* **Susceptible Diseases:** **प्लीह**, **कास**, **क्षय**, **श्वास**, **गुल्म**,
+**अर्शस्**, **उदर**, and **ग्रहणी** disorders.
+* **लक्षण:** Emaciated buttocks, abdomen, and neck (**शुष्कस्फिगुदरग्रीवः**), prominent
+network of vessels (**धमनीजालसन्ततः**), appearing as mere skin and bones
+(**त्वगस्थिशेषः**), and prominent joints (**स्थूलपर्वा**).
+* **Relative Prognosis (च. सू. २१/१६–१७):** Both **अतिस्थूल** and **अतिकृश** are
+constantly afflicted by diseases; however, **कार्श्य** (emaciation) is better than
+**स्थौल्य**, because if a disease attacks both, it afflicts the **स्थूल** person more
+severely.
+* **चक्रपाणि Notes:** **प्रमिताशन** = **स्तोकस्याशनम्**; **क्रियातियोग** = excessive **पञ्चकर्म**
+like **वमन**; **प्रकृति** = **बीज** (genes) originating the body; **विकारानुशय** =
+**अनुबन्ध** (chronicity of disease); **स्थूलपर्वा** = **स्थूलग्रन्थिः** (prominent joints).
 
-**ई) चिकित्सा सूत्र एवं उपाय (Line of Treatment & Management — च. सू. २१/२०, २९–३४):**
-* **सूत्र (च. सू. २१/२०):** **लघु संतर्पणम्** (light and nourishing diet).
-* **चक्रपाणि:** **लघु** stimulates **अग्नि** (**लाघवादग्निवृद्धिकरम्**) and **संतर्पण** provides
-nourishment (**पुष्टिकृत्**); **नवान्न** etc. should be made light by **संस्कार**.
-* **चिकित्सा उपाय (च. सू. २१/२९–३४):**
-  > स्वप्नो हर्षः सुखा शय्या मनसो निर्वृतिः शमः ।
-  > चिन्ताव्यवायव्यायामविरामः प्रियदर्शनम् ॥२९॥
-  > नवान्नानि नवं मद्यं ग्राम्यानूपौदका रसाः ।
-  > संस्कृतानि च मांसानि दधि सर्पिः पयांसि च ॥३०॥
-  > इक्षवः शालयो माषा गोधूमा गुडवैकृतम् ।
-  > बस्तयः स्निग्धमधुरास्तैलाभ्यङ्गश्च सर्वदा ॥३१॥
-  > स्निग्धमुद्वर्तनं स्नानं गन्धमाल्यनिषेवणम् ।
-  > शुक्लं वासो यथाकालं दोषाणामवसेचनम् ॥३२॥
-  > रसायनानां वृष्याणां योगानामुपसेवनम् ।
-  > हत्वाऽतिकार्श्यमाधत्ते नृणामुपचयं परम् ॥३३॥
-  > अचिन्तनाच्च कार्याणां ध्रुवं सन्तर्पणेन च ।
-  > स्वप्नप्रसङ्गाच्च नरो वराह इव पुष्यति ॥३४॥
+### २. चिकित्सा सूत्र एवं उपाय — [चरक सूत्रस्थान २१/२०, २९–३४]
 
-  **चक्रपाणि:** **स्वप्नप्रसङ्ग** means habitual, abundant sleep (**नित्यं स्वप्नमतिमत्रम्**),
-which along with freedom from worry (**अचिन्तनात्**) and **संतर्पण** nourishes the
-emaciated person like a boar (**वराह इव पुष्यति**).
+> स्वप्नो हर्षः सुखा शय्या मनसो निर्वृतिः शमः ।
+> चिन्ताव्यवायव्यायामविरामः प्रियदर्शनम् ॥२९॥
+> नवान्नानि नवं मद्यं ग्राम्यानूपौदका रसाः ।
+> संस्कृतानि च मांसानि दधि सर्पिः पयांसि च ॥३०॥
+> इक्षवः शालयो माषा गोधूमा गुडवैकृतम् ।
+> बस्तयः स्निग्धमधुरास्तैलाभ्यङ्गश्च सर्वदा ॥३१॥
+> स्निग्धमुद्वर्तनं स्नानं गन्धमाल्यनिषेवणम् ।
+> शुक्लं वासो यथाकालं दोषाणामवसेचनम् ॥३२॥
+> रसायनानां वृष्याणां योगानामुपसेवनम् ।
+> हत्वाऽतिकार्श्यमाधत्ते नृणामुपचयं परम् ॥३३॥
+> अचिन्तनाच्च कार्याणां ध्रुवं सन्तर्पणेन च ।
+> स्वप्नप्रसङ्गाच्च नरो वराह इव पुष्यति ॥३४॥
+
+* **Line of Treatment (२१/२०):** **लघु** (light) and **सन्तर्पण** (nourishing)
+diet—**लघु** stimulates **अग्नि**, and **सन्तर्पण** provides nourishment.
+Heavy nourishing foods like **नवान्न** can be made light through **संस्कार**.
+* **Therapeutic Measures:** **स्वप्न**, **हर्ष**, comfortable bed, mental calmness,
+abstaining from **चिन्ता**, **व्यवाय**, and **व्यायाम**, **नवान्न**, **नव मद्य**,
+**ग्राम्य-आनूप-औदक मांसरस**, **दधि**, **सर्पिस्**, **पयस्**, **इक्षु**, **शालि**, **माष**,
+**गोधूम**, **गुड** preparations, **स्निग्ध-मधुर बस्ति**, **तैलाभ्यङ्ग**, **स्निग्ध उद्वर्तन**,
+**रसायन**, and **वृष्य** formulations. Freedom from worry (**अचिन्तन**),
+**सन्तर्पण**, and **स्वप्नप्रसङ्ग** nourish the person like a boar (**वराह इव पुष्यति**).
+* **चक्रपाणि Note:** **स्वप्नप्रसङ्ग** means habitual, excessive sleep.
 
 ---
 
-#### ४. निद्रा (Sleep — च. सू. २१/३५–५८) [10-Mark / 5-Mark]
+## D. निद्रा (Sleep) [10-Mark / 5-Mark]
 
-**अ) निद्रा निरुक्ति / परिभाषा (Definition — च. सू. २१/३५):**
+### १. परिभाषा एवं प्रभाव — [चरक सूत्रस्थान २१/३५–३८, ५०–५१]
+
 > यदा तु मनसि क्लान्ते कर्मात्मानः क्लमान्विताः ।
 > विषयेभ्यो निवर्तन्ते तदा स्वपिति मानवः ॥३५॥
-
-* **अर्थ:** When the **मनस्** (mind) is exhausted and the **कर्मात्मानः** (sensory and
-motor organs) become inactive and withdraw from their respective objects
-(**विषयेभ्यः**), the person sleeps.
-* **चक्रपाणि:** **मनसि क्लान्ते** means inactivity of the **अन्तःकरण** / mind; **कर्मात्मानः**
-means **ज्ञानेन्द्रिय** and **कर्मेन्द्रिय** (or worldly **आत्मा**); during sleep the **मनस्**
-resides in a site devoid of **इन्द्रिय**s (**निरिन्द्रियप्रदेशे मनोवस्थानम्**).
-
-**आ) निद्रा के प्रभाव (Effects of Sleep — च. सू. २१/३६–३८):**
 > निद्रायत्तं सुखं दुःखं पुष्टिः कार्श्यं बलाबलम् ।
 > वृषता क्लीबता ज्ञानमज्ञानं जीवितं न च ॥३६॥
 > अकालेऽतिप्रसङ्गाच्च न च निद्रा निषेविता ।
@@ -209,54 +197,62 @@ resides in a site devoid of **इन्द्रिय**s (**निरिन्�
 > सैव युक्ता पुनर्युङ्क्ते निद्रा देहं सुखायुषा ।
 > पुरुषं योगिनं सिद्ध्या सत्या बुद्धिरिवागता ॥३८॥
 
-**इ) निद्रा के ६ प्रकार (Six Types of Nidra — च. सू. २१/५८):**
+* **चक्रपाणि Notes on Definition:**
+  * **मनसि क्लान्ते** refers to inactivity of the **अन्तःकरण** (or **मनस्** associated
+with **आत्मन्**).
+  * **कर्मात्मानः** refers to **ज्ञानेन्द्रिय** and **कर्मेन्द्रिय** (or worldly **आत्मन्**s),
+which become inactive (**क्लमान्विताः**) and withdraw from their objects (**विषयेभ्यः**
+like **रूप** etc.). During sleep, **मनस्** resides in a site devoid of
+**इन्द्रिय**s (**निरिन्द्रियप्रदेशे मनोवस्थानम्**).
+* **रात्रिजागरण, दिवास्वप्न & आसीनप्रचलायित (च. सू. २१/५०):**
+  > रात्रौ जागरणं रूक्षं स्निग्धं प्रस्वपनं दिवा ।
+  > अरूक्षमनभिष्यन्दि त्वासीनप्रचलायितम् ॥५०॥
+  * **चक्रपाणि:** Night vigilance causes **रौक्ष्य**, daytime sleep causes **स्निग्धत्व**,
+and napping in a sitting posture (**आसीनप्रचलायितम्**) is neither **रूक्ष** nor
+**अभिष्यन्दि** (**अस्निग्ध**).
+* **दिवास्वप्न Notes (चक्रपाणि):** In those emaciated by singing (**गीतकर्शित**), daytime
+sleep nourishes **धातु**s depending on strength; in **अतीसार**, it acts as
+anti-diarrheal by **प्रभाव**. However, in obese persons (**मेदस्विन्**),
+daytime sleep is strictly prohibited even in **ग्रीष्म**. In **दूषीविषार्त**,
+daytime sleep increases **विषवेग**.
+
+### २. निद्रा के ६ प्रकार (Six Types of Sleep) — [चरक सूत्रस्थान २१/५८–५९]
+
 > तमोभवा श्लेष्मसमुद्भवा च मनःशरीरश्रमसंभवा च ।
 > आगन्तुकी व्याध्यनुवर्तिनी च रात्रिस्वभावप्रभवा च निद्रा ॥५८॥
+> रात्रिस्वभावप्रभवा मता या तां भूतधात्रीं प्रवदन्ति तज्ज्ञाः ।
+> तमोभवामाहुरघस्य मूलं शेषाः पुनर्व्याधिषु निर्दिशन्ति ॥५९॥
 
-1. **तमोभवा** (caused by predominance of **तमोगुण** — Chakrapani: associated with
-unrighteousness/**अघ**).
-2. **श्लेष्मसमुद्भवा** (caused by vitiated **कफ**).
-3. **मनःशरीरश्रमसंभवा** (caused by mental and physical exhaustion).
-4. **आगन्तुकी** (caused by exogenous factors).
-5. **व्याध्यनुवर्तिनी** (secondary to diseases like **सन्निपातज्वर**).
-6. **रात्रिस्वभावप्रभवा** (physiological sleep due to nature of night — called
-**भूतधात्री**, nursing all living beings).
+| क्रमाङ्क | निद्रा भेद | कारण एवं चक्रपाणि टिप्पणी |
+| :--- | :--- | :--- |
+| १ | **तमोभवा** | Caused by predominance of **तमोगुण**; called **अघस्य मूलम्** (root
+of unrighteousness/**पाप**) because the person remains asleep and fails to
+perform **सद्वृत्त**. |
+| २ | **श्लेष्मसमुद्भवा** | Caused by vitiated **श्लेष्मन्** (**कफ**); treated as a
+disease. |
+| ३ | **मनःशरीरश्रमसंभवा** | Caused by mental and physical exhaustion; **चक्रपाणि**
+clarifies this is mild **श्रम** (not excessive **वात**-aggravating exertion),
+which disassociates **मनस्** from **इन्द्रिय**s and induces sleep. |
+| ४ | **आगन्तुकी** | Caused by exogenous factors; **चक्रपाणि** notes it is **अरिष्टभूता**
+(a fatal sign). |
+| ५ | **व्याध्यनुवर्तिनी** | Sequel to diseases such as **सन्निपातज्वर** etc.. |
+| ६ | **रात्रिस्वभावप्रभवा** | Physiological sleep caused by the nature of night;
+called **भूतधात्री** because it nurses and nourishes all living beings like a
+wet-nurse (**धात्री**). |
 
-**ई) सम्यक् निद्रा, दिवास्वप्न, अतिनिद्रा एवं अनिद्रा (Samyak, Divaswapna, Atinidra & Anidra):**
-* **दिवास्वप्न (Daytime Sleep — च. सू. २१/४१–५०):** Indicated in all seasons for
-those exhausted by **गीत, अध्ययन, मद्य, स्त्री, कर्म, भार, अध्व**, and in **अजीर्ण, क्षत,
-क्षीण, वृद्ध, बाल, अबल, तृष्णा, अतीसार, शूल, श्वास, हिक्का, कृश, पतित, अभिहत, उन्मत्त**, and in
-**ग्रीष्म ऋतु** for all due to short nights and **आदानकाल** roughness.
-  * **चक्रपाणि:** In **अतीसार**, daytime sleep acts as anti-diarrheal by **प्रभाव**; in **अजीर्ण**, it strengthens **अग्नि** by **स्रोतोऽवरोध**. **क्षारपाणि** states
-that after **रात्रिजागरण**, one may sleep during the day for half the duration of
-night wakefulness on an empty stomach (**अभुक्तवतामेव**). **हारीत** prohibits
-daytime sleep immediately after meals.
-  * **निषिद्ध दिवास्वप्न:** Prohibited in non-summer seasons (**ग्रीष्मवर्ज्येषु कालेषु**) and in
-**मेदस्वी, स्नेहनित्य, श्लेष्मल, श्लेष्मरोगी, दूषीविषार्त**, as it aggravates **कफ-पित्त** and causes
-**हलीमक, शिरःशूल, स्तैमित्य, गुरुगात्रता, अङ्गमर्द, अग्निनाश, प्रलेप, कोठ, पिडका, कण्डू, तन्द्रा, कास, गलामय,
-स्मृतिबुद्धिप्रमोह, स्रोतोरोध, ज्वर**, etc..
-  * **रात्रिजागरण vs दिवास्वप्न (च. सू. २१/५०):**
-    > रात्रौ जागरणं रूक्षं स्निग्धं प्रस्वपनं दिवा ।
-    > अरूक्षमनभिष्यन्दि त्वासीनप्रचलायितम् ॥५०॥
-* **अनिद्रा के कारण एवं अतिनिद्रा चिकित्सा (Causes of Insomnia & Checking Excessive Sleep — च.
-सू. २१/५५–५७):**
-  > कायस्य शिरसश्चैव विरेकश्छर्दनं भयम् ।
-  > चिन्ता क्रोधस्तथा धूमो व्यायामो रक्तमोक्षणम् ॥५५॥
-  > उपवासोऽसुखा शय्या सत्त्वौदार्यं तमोजयः ।
-  > निद्राप्रसङ्गमहितं वारयन्ति समुत्थितम् ॥५६॥
-  > एत एव च विज्ञेया निद्रानाशस्य हेतवः ।
-  > कार्यं कालो विकारश्च प्रकृतिर्वायुरेव च ॥५७॥
+### ३. अतिनिद्रा चिकित्सा एवं अनिद्रा के कारण (चक्रपाणि Notes)
 
-  **चक्रपाणि:** The factors in verses 55–56 (**कायविरेक, शिरोविरेक, छर्दन, भय, चिन्ता, क्रोध,
-धूम, व्यायाम, रक्तमोक्षण, उपवास, असुखा शय्या, सत्त्वौदार्य, तमोजय**) check **निद्रातिप्रसङ्ग**
-(excessive sleep) when it arises, and these very factors—along with **कार्य**
-(engrossment in work), **काल** (old age/**वार्धक्य**), **विकार** (painful diseases),
-**प्रकृति** (natural sleeplessness), and **वायु**—are the causes of **निद्रानाश**
-(insomnia). *(Note: Specific therapeutic recipes for Anidra in
-verses 52–54 are not present in the retrieved passages, though Chakrapani notes
-that the chapter's summary includes **अनिद्राय भेषजम्** and clarifies that **अरिष्टजनित
-निद्रानाश** is excluded.)*
+* Measures that check **निद्रातिप्रसङ्ग** (excessive sleep) in a healthy person—and
+also act as causes of **निद्रानाश** (insomnia)—include **सत्त्वौदार्य** (predominance of
+**सत्त्वगुण**), **तमोजय** (conquering **तमोगुण** through **योग**), **कायविरेक**,
+**शिरोविरेक**, **छर्दन**, **भय**, **चिन्ता**, **क्रोध**, **धूम**, **व्यायाम**, **रक्तमोक्षण**,
+**उपवास**, and **असुखा शय्या**.
+* Additional causes of **निद्रानाश** explained by **चक्रपाणि**: **कार्य** (engrossment in
+work), **काल** (**वार्धक्य** / old age), **विकार** (painful diseases like **शूल**),
+**प्रकृति** (natural sleeplessness), and **वायु** (specifically highlighted for its
+sleep-destroying nature).
 
+---
 ---
 
 ---

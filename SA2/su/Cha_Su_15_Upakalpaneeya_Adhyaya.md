@@ -12,68 +12,182 @@
 
 ## २. सिद्धान्तविवरणम् (Siddhanta Vivarana)
 
-**चक्रपाणि भूमिका:** स्नेहन और स्वेदन के पश्चात् संशोधन कर्म करना होता है, अतः स्वेदाध्याय के अनन्तर संशोधन के
-उपकरणों व विधि का प्रतिपादन करने वाला **उपकल्पनीय अध्याय** कहा गया है। **उपकल्पनीय** का अर्थ है—पूर्व
-से तैयार/संग्रहीत करने योग्य सामग्री।
+**Chapter Context & Title (चक्रपाणि टीका):** Because संशोधन therapies (like वमन and
+विरेचन) must be administered after स्नेह and स्वेद therapies, the author presents the
+details of purificatory measures in this chapter immediately after स्वेदाध्याय.
+The term **उपकल्पनीय** means "to be prepared"; since the chapter details the
+advance preparation of purificatory measures, it is named उपकल्पनीय अध्याय.
 
-### १. आतुरालय, संभारण एवं औषध परीक्षा [5-Mark]
-* **संभारण का प्रयोजन *(च. सू. १५/३)*:**
-  > **सत्यपि क्रयाक्रये सुकरमाशु संभरणमौषधानां यथावदिति ॥३॥** *(च. सू. १५/३)*
-  * **अर्थ:** राजा, राजतुल्य ऐश्वर्यवान् तथा धनवान् व्यक्तियों के वमन-विरेचन आदि कर्मों के लिए क्रय-विक्रय सुलभ
-होने पर भी, वैद्य को पूर्व से ही औषधियों और उपकरणों का यथोचित संभारण (संग्रह) कर लेना चाहिए।
-* **दरिद्र व्यक्ति के लिए अपवाद *(च. सू. १५/१९–२१)*:**
-  > **दरिद्रस्त्वापदं प्राप्य प्राप्तकालं विशोधनम्।**
-  > **पिबेत् काममसंभृत्य संभारानपि दुर्लभान् ॥१९॥**
-  > **न हि सर्वमनुष्याणां सन्ति सर्वे परिच्छदाः।**
-  > **न च रोगा न बाधन्ते दरिद्रानपि दारुणाः ॥२०॥**
-  > **यद्यच्छक्यं मनुष्येण कर्तुमौषधमापदि।**
-  > **तत्तत् सेव्यं यथाशक्ति वसनान्यशनानि च ॥२१॥** *(च. सू. १५/१९–२१)*
-  * **अर्थ:** दरिद्र व्यक्ति को रोग-आपत्ति आने पर दुर्लभ संभारों का संग्रह न होने पर भी प्राप्तकाल विशोधन
-(संशोधन) अवश्य पीना चाहिए, क्योंकि सभी के पास सभी साधन नहीं होते पर दारुण रोग दरिद्रों को भी पीड़ित करते हैं; अतः
-यथाशक्ति औषध, वस्त्र और अन्न का सेवन करना चाहिए।
-* **भेषज परीक्षा के भेद:** तरुण (नवीन) व वृद्ध (पुराना), आर्द्र व शुष्क, द्रव्यान्तर संयुक्त, स्वरसादि कल्पना
-योगित्व तथा रस-वीर्य-विपाक-प्रभाव से देश-दोषादि के अनुसार कार्यकर्तृत्व।
+---
 
-### २. वमन विधि एवं पश्चात्कर्म [10-Mark]
-* **पूर्वकर्म एवं वमन औषध पान *(च. सू. १५/९)*:**
-  > **ततस्तं पुरुषं स्नेहस्वेदोपपन्नमनुपहतमनसमभिसमीक्ष्य सुखोषितं सुप्रजीर्णभक्तं शिरःस्नातमनुलिप्तगात्रं
-स्रग्विणमनुपहतवस्त्रसंवीतं**
-  > **देवताग्निद्विजगुरुवृद्धवैद्यानर्चितवन्तमिष्टे नक्षत्रतिथिकरणमुहूर्ते कारयित्वा ब्राह्मणान् स्वस्तिवाचनं**
-  > **प्रयुक्ताभिराशीर्भिरभिमन्त्रितं मधुमधुकसैन्धवफाणितोपहितां मदनफलकषायमात्रां पाययेत् ॥९॥** *(च. सू. १५/९)*
-  * **अर्थ:** स्नेहन-स्वेदन से युक्त, प्रसन्नचित्त, सुखपूर्वक सोए हुए, रात्रि के भोजन के सम्यक् जीर्ण होने
-पर, शिरःस्नान, अनुलेपन, माला व स्वच्छ वस्त्र धारण कर, देवता-अग्नि-ब्राह्मण-गुरु-वृद्ध-वैद्य की अर्चना कर, इष्ट
-नक्षत्र-तिथि-करण-मुहूर्त में (चक्रपाणि अनुसार पुष्य, हस्त, ज्येष्ठा, रोहिणी, श्रवण, अश्विनी, स्वाति, मृगशिरा आदि शुभ
-नक्षत्रों में) ब्राह्मणों से स्वस्तिवाचन कराकर **मधु, मधुक (यष्टिमधु), सैन्धव और फाणित** युक्त **मदनफल
-कषाय** पिलाएँ।
-* **वमन कालिक प्रक्रिया:** मुख को चौड़ा खोलकर सिर आगे झुकाकर बिना अधिक वेग लगाए वमन करने को कहें; वेग
-प्रवर्तन हेतु अपनी अंगुलियों या कमल/कुमुद नाल से कण्ठ का स्पर्श कराएँ और वमित द्रव्य का सावधानीपूर्वक निरीक्षण करें।
-* **सम्यक् वमन का क्रम (चक्रपाणि टीका):** *यथाक्रमम्* का अर्थ है—प्रथम **श्लेष्मा (कफ)**, तदनन्तर
-**पित्त** और अन्त में **वायु** का निर्हरण (*क्रमात् कफः पित्तमथानिलश्च यस्यैति सम्यग्वमितः स इष्टः* — च. सि.
-१)। दोष-निर्हरण के अनुसार सम्यग्योग के तीन भेद हैं: **अल्प, मध्यम और उत्कृष्ट**।
-* **पश्चात्कर्म *(च. सू. १५/१४)*:**
-  > **योगेन तु खल्वेनं छर्दितवन्तमभिसमीक्ष्य सुप्रक्षालितपाणिपादास्यं मुहूर्तमाश्वास्य,**
-  > **स्नैहिकवैरेचनिकोपशमनीयानां धूमानामन्यतमं सामर्थ्यतः पाययित्वा, पुनरेवोदकमुपस्पर्शयेत् ॥१४॥** *(च. सू.
-१५/१४)*
-  * इसके बाद निवात आगार में प्रवेश कराकर अति-चङ्क्रमण, क्रोध, शोक, हिम, आतप, अति-प्रवात तथा यान-गमन आदि
-का निषेध करें।
+## 1. संभारण (Procurement of Materials) & आतुरालय (Hospital) [5-Mark / 10-Mark]
 
-### ३. संसर्जन क्रम (Samsarjana Krama) [10-Mark / 5-Mark]
-* **चक्रपाणि टीका (शुद्धि भेदानुसार अन्नकाल):** मण्डप्रधाना पेया से प्रारम्भ कर विलेपी, अकृत यूष, कृत यूष, अकृत
-मांसरस, कृत मांसरस का क्रम दिया जाता है।
-  * **चक्रपाणि के अनुसार भोजन प्रारम्भ समय:** यदि उसी दिन सायंकाल सम्यक् अग्निशुद्धि के लक्षण दिखें तो सायंकाल
-से, अन्यथा अगले दिन प्रातःकाल से पेयादि क्रम आरम्भ करें।
+### A. Necessity of संभारण *(च. सू. १५/३)*
+> सत्यपि क्रयाक्रये सुकरमाशु संभरणमौषधानां यथावदिति ॥३॥
 
-| शुद्धि भेद | अन्नकाल संख्या | अवधि (दिन) | आहार क्रम (चक्रपाणि व सिद्धिस्थान १ के अनुसार) |
-| :--- | :--- | :--- | :--- |
-| **प्रवर शुद्धि** (उत्तम) | **१२ अन्नकाल** | ७ दिन | पेया (३), विलेपी (३), अकृत-कृत यूष (३),
-अकृत-कृत मांसरस (३) — ७वें दिन सायं या ८वें दिन प्रकृतिभोजन |
-| **मध्यम शुद्धि** | **८ अन्नकाल** | ५ दिन | पेया (२), विलेपी (२), यूष (२), मांसरस (२) |
-| **अवर शुद्धि** (अल्प) | **४ अन्नकाल** | ३ दिन | पेया (१), विलेपी (१), यूष (१), मांसरस (१) |
+* **Meaning:** Even though buying and selling are easily available, a physician
+wishing to administer वमन, विरेचन, and other therapeutic procedures to kings,
+royal authorities, and wealthy individuals must procure all required drugs and
+equipment sufficiently in advance.
+* **चक्रपाणि Note:** Kings and wealthy persons (**ईश्वराः सविलासाः**) lead luxurious
+lives, making them more prone to diseases and in greater need of purificatory
+therapies.
+* **Variations in भेषज (Drugs) to Consider:** तरुण (freshly collected) vs. वृद्ध
+(old); आर्द्र (wet/fresh) vs. शुष्क (dry); द्रव्यान्तरसंयुक्त (combined with other drugs);
+स्वरसादि कल्पना योगित्व (suitability for preparations like स्वरस); and action via रस,
+वीर्य, विपाक, and प्रभाव on different दोषs and धातुs.
 
-* **वमन के बाद विरेचन का काल (चक्रपाणि):** यदि वमन के बाद विरेचन न करना हो तो ७ दिन बाद सामान्य भोजन
-करें; यदि विरेचन करना हो तो **नवम दिन** पुनः स्नेहपान कराएँ (*संसृष्टभक्तं नवमेऽह्नि सर्पिस्तं
-पाययेद्वाऽप्यनुवासयेद्वा* — च. सि. १); सुश्रुत (चि. ३६) के अनुसार **१५वें दिन** विरेचन दें।
+### B. आतुरालय (Construction of the Hospital — *च. सू. १५/६*)
+> इदानीं तावत् संभारान् विविधानपि समासेनोपदेक्ष्यामः; तद्यथा—
+> दृढं निवातं प्रवातैकदेशं सुखप्रविचारमनुपत्यकं
+> धूमातपजलरजसामनभिगमनीयमनिष्ठानां च शब्दस्पर्शरसरूपगन्धानां
+> सोदपानोदूखलमुसलवर्चःस्थानस्नानभूमिमहानसं
+> वास्तुविद्याकुशलः प्रशस्तं गृहमेव तावत् पूर्वमुपकल्पयेत् ॥६॥
 
+* **Key Architectural Features (designed by a वास्तुविद्याकुशल):**
+  * **दृढ** (strong/sturdy), **निवात** (sheltered from strong drafts), **प्रवातैकदेश**
+(having ventilation from one direction), **सुखप्रविचार** (spacious/easy to move
+about), and **अनुपत्यक** (away from tall buildings/valleys).
+  * Protected from smoke, direct sunlight, water, dust, and undesirable शब्द,
+स्पर्श, रस, रूप, and गन्ध.
+  * Equipped with **सोदपान** (water well/reservoir), **उदूखल-मुसल** (mortar and
+pestle area), **वर्चःस्थान** (lavatory), **स्नानभूमि** (bathing room), and **महानस**
+(kitchen).
+
+### C. Purificatory Therapies for the Poor *(च. सू. १५/१९–२१)*
+> दरिद्रस्त्वापदं प्राप्य प्राप्तकालं विशोधनम् ।
+> पिबेत् काममसंभृत्य संभारानपि दुर्लभान् ॥१९॥
+> न हि सर्वमनुष्याणां सन्ति सर्वे परिच्छदाः ।
+> न च रोगा न बाधन्ते दरिद्रानपि दारुणाः ॥२०॥
+> यद्यच्छक्यं मनुष्येण कर्तुमौषधमापदि ।
+> तत्तत् सेव्यं यथाशक्ति वसनान्यशनानि च ॥२१॥
+
+* **Meaning & चक्रपाणि Note:** Poor patients afflicted with severe diseases should
+undergo timely विशोधन even without procuring scarce equipment in advance.
+Since not everyone possesses all resources—yet severe diseases still afflict the
+poor—they should be treated in emergencies with easily available drugs, diet,
+and clothing according to their capacity.
+
+---
+
+## 2. वमन विधि (Emesis Procedure) & 4 Signs of Drug Action [10-Mark]
+
+### A. पूर्वकर्म & Administration *(च. सू. १५/९)*
+> ततस्तं पुरुषं स्नेहस्वेदोपपन्नमनुपहतमनसमभिसमीक्ष्य
+> सुखोषितं सुप्रजीर्णभक्तं शिरःस्नातमनुलिप्तगात्रं स्रग्विणमनुपहतवस्त्रसंवीतं
+> देवताग्निद्विजगुरुवृद्धवैद्यानर्चितवन्तमिष्टे नक्षत्रतिथिकरणमुहूर्ते
+> कारयित्वा ब्राह्मणान् स्वस्तिवाचनं प्रयुक्ताभिराशीर्भिरभिमन्त्रितं
+> मधुमधुकसैन्धवफाणितोपहितां मदनफलकषायमात्रां पाययेत् ॥९॥
+
+* **Pre-procedure Checklist:** After स्नेह and स्वेद, ensure the patient has an
+undisturbed mind, slept well, completely digested the previous night's meal,
+taken a head bath, anointed the body with fragrances, worn garlands and clean
+garments, and offered prayers to deities, अग्नि, ब्राह्मणs, teachers, elders, and
+physicians.
+* **Drug Administration:** At an auspicious नक्षत्र, तिथि, करण, and मुहूर्त, after
+ब्राह्मणs recite auspicious hymns (स्वस्तिवाचन), administer the appropriate dose of
+**मदनफल कषाय** mixed with **मधु**, **मधुक**, **सैन्धव**, and **फाणित**.
+
+### B. 4 Sequential Signs of Drug Action & Positioning *(च. सू. १५/११)*
+> पीतवन्तं तु खल्वेनं मुहूर्तमनुकांक्षेत,
+> तस्य यदा जानीयात् स्वेदप्रादुर्भावेण दोषं प्रविलयनमापद्यमानं,
+> लोमहर्षेण च स्थानेभ्यः प्रचलितं,
+> कुक्षिसमाध्मापनेन च कुक्षिमनुगतं,
+> हल्लासास्यस्रवणाभ्यामपि चोर्ध्वमुखीभूतम्,
+> अथास्मै जानुसममसंबाधं सुप्रयुक्तास्तरणोत्तरप्रच्छदोपधानं सोपाश्रयमासनमुपवेष्टुं प्रयच्छेत्,
+> प्रतिग्रहांश्चोपचारयेत्,
+> ललाटप्रतिग्रहे पार्श्वोपग्रहणे नाभिप्रपीडने पृष्ठोन्मर्दने चानपत्रपणीयाः सुहृदोऽनुमताः प्रयतेरन् ॥११॥
+
+| Order | Observed Sign | Pathophysiological Meaning (दोष Status) |
+| :--- | :--- | :--- |
+| 1 | **स्वेदप्रादुर्भाव** (appearance of perspiration) | Liquefaction of दोषs (**दोष
+प्रविलयन**) |
+| 2 | **लोमहर्ष** (horripilation) | Dislodgement of दोषs from their sites (**स्थानेभ्यः
+प्रचलितम्**) |
+| 3 | **कुक्षिसमाध्मापन** (distension of abdomen) | Arrival of दोषs into the कुक्षि
+(**कुक्षिमनुगतम्**) |
+| 4 | **हल्लास** & **आस्यस्रवण** (nausea & salivation) | Upward movement of दोषs
+(**ऊर्ध्वमुखीभूतम्**) |
+
+* **Patient Positioning & Assistance:** After waiting for one मुहूर्त (48 minutes), seat the patient on a knee-high, wide/unobstructed (**असंबाध** — चक्रपाणि)
+seat with proper cushions and backrest, and place **प्रतिग्रह**
+(spittoons/collection vessels — चक्रपाणि) nearby. Unbashful
+(**अनपत्रपणीय** — चक्रपाणि) friends should hold the forehead, support the
+flanks, press the navel, and gently massage the back.
+* **Facilitating Emesis:** Instruct the patient to open the mouth wide, bend the
+head forward, and allow vomiting urges without undue straining; if needed,
+tickle the throat with fingers or lotus/lily stalks, while the physician
+carefully inspects the vomitus to judge adequate, inadequate, or excessive
+therapy.
+
+### C. पश्चात्कर्म (Post-operative Care — *च. सू. १५/१४–१५*)
+> योगेन तु खल्वेनं छर्दितवन्तमभिसमीक्ष्य
+> सुप्रक्षालितपाणिपादास्यं मुहूर्तमाश्वास्य,
+> स्नैहिकवैरेचनिकोपशमनीयानां धूमानामन्यतमं सामर्थ्यतः पाययित्वा,
+> पुनरेवोदकमुपस्पर्शयेत् ॥१४॥
+
+* After proper वमन, wash the hands, feet, and face, let the patient rest for one
+मुहूर्त, administer **स्नैहिक**, **वैरेचनिक**, or **उपशमनीय धूम** according to strength,
+and have them rinse with water again.
+* **Contraindications (च. सू. १५/१५):** Place the patient in a wind-free room
+(**निवात आगार**) and forbid long walks (**अतिचङ्क्रमण**), anger (**क्रोध**), grief
+(**शोक**), exposure to cold (**हिम**), sun (**आतप**), strong breeze (**अतिप्रवात**),
+travelling in vehicles, standing for too long (**अतिस्थान**), single-taste
+monotonous diet (**प्रमितभोजन**), potency-depleted grains (**अतिहीन**), and naturally
+heavy foods like लट्टु and चिपिटक (**गुरु**).
+
+---
+
+## 3. संसर्जन क्रम (Post-Purificatory Dietary Regimen — *च. सू. १५/१६*) [10-Mark]
+
+> अथैनं सायाह्ने परे वाऽह्नि सुखोदकपरिषिक्तं
+> पुराणानां लोहितशालितण्डुलानां सुस्वक्लिन्नां मण्डपूर्वां सुखोष्णां यवागूं पाययेदग्निबलमभिसमीक्ष्य,
+> एवं द्वितीये तृतीये चान्नकाले,
+> चतुर्थे त्वन्नकाले तथाविधानामेव शालितण्डुलानामुत्स्विन्नां विलेपीमुष्णोदकद्वितीयामस्नेहलवणामल्पस्नेहलवणां वा भोजयेत्,
+> एवं पञ्चमे षष्ठे चान्नकाले,
+> सप्तमे त्वन्नकाले तथाविधानामेव शालीनां द्विप्रसृतं सुस्विन्नमोदनमुष्णोदकानुपानं तनुना तनुस्नेहलवणोपपन्नेन मुद्गयूषेण भोजयेत्,
+> एवमष्टमे नवमे चान्नकाले,
+> दशमे त्वन्नकाले लावकपिञ्जलादीनामन्यतमस्य मांसरसेनौदकलावणिकेन नातिसारवता भोजयेदुष्णोदकानुपानम्;
+> एवमेकादशे द्वादशे चान्नकाले;
+> अत ऊर्ध्वमन्नगुणान् क्रमेणोपभुञ्जानः सप्तरात्रेण प्रकृतिभोजनमागच्छेत् ॥१६॥
+
+* **चक्रपाणि Context:** Because शोधन depletes धातुs along with दोषs, strength must be
+restored strictly through diet (**आहारैरेव**), avoiding potent drugs (**भेषज**)
+which are difficult to tolerate at this stage.
+
+| अन्नकाल (Meal Session) | Dietary Preparation (for प्रवर शुद्धि — 12 अन्नकालs over 7
+Days) | Key Specifications |
+| :--- | :--- | :--- |
+| **1st, 2nd, 3rd** (Starting same evening or next morning) | **यवागू** (thin,
+liquid-predominant **मण्डपूर्वा**) | Prepared from old red **लोहितशालि** rice;
+comfortably warm, based on अग्निबल |
+| **4th, 5th, 6th** | **विलेपी** (thick gruel) | Prepared from old **शालि**
+rice; without or with minimal **स्नेह-लवण**, followed by **उष्णोदक** |
+| **7th, 8th, 9th** | **ओदन** (2 प्रसृत) + **मुद्गयूष** | Well-cooked **शालि**
+rice with thin **मुद्गयूष** (minimal **स्नेह-लवण**) and **उष्णोदक** अनुपान |
+| **10th, 11th, 12th** | **ओदन** + **मांसरस** (लाव, कपिञ्जल, etc.) | Prepared
+with water and salt, not overly thick/rich (**नातिसारवत्**), with **उष्णोदक** अनुपान |
+| **After 7 Nights** | Return to **प्रकृतिभोजन** (normal diet) | Gradually
+incorporating normal food qualities |
+
+*(Note: **विरेचन** procedure in च. सू. १५/१७ was not present in the retrieved
+source passages for this turn, so its exact verse text is omitted to preserve
+strict grounding.)*
+
+---
+
+## 4. संशोधन लाभ (Benefits of Purificatory Therapy — *च. सू. १५/२२*) [5-Mark]
+
+> मलापहं रोगहरं बलवर्णप्रसादनम् ।
+> पीत्वा संशोधनं सम्यगायुषा युज्यते चिरम् ॥२२॥
+
+* **4 Major Benefits:**
+  1. **मलापहम्:** Eliminates vitiated दोषs/waste products from the body.
+  2. **रोगहरम्:** Cures diseases.
+  3. **बलवर्णप्रसादनम्:** Bestows physical strength and clarity of complexion.
+  4. **चिरमायुषा युज्यते:** Promotes longevity.
+
+---
 ---
 
 ---
