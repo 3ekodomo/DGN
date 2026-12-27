@@ -36,11 +36,26 @@
 
 ## 3. Biological, Chemical & Nuclear (NBC) Warfare
 
-| Category | Agents / Examples | Mechanism & Clinical Effects | Management / Countermeasures |
-| :--- | :--- | :--- | :--- |
-| **Biological (Bioweapons)** | *Bacillus anthracis* (Anthrax), *Yersinia pestis* (Plague), *Variola* (Smallpox), Botulinum toxin | Rapid epidemic spread; inhalation anthrax → haemorrhagic mediastinitis; Botulinum → flaccid paralysis | Quarantine, Ciprofloxacin/Doxycycline, Antitoxins, Vaccination |
-| **Chemical (CWAs)** | **Nerve agents:** Sarin, Tabun, VX<br>**Vesicants:** Mustard gas, Lewisite<br>**Blood agents:** Hydrogen cyanide<br>**Choking:** Phosgene, Chlorine | Nerve agents inhibit AChE (cholinergic crisis); Mustard gas causes severe skin/ocular blisters & marrow suppression | Decontamination; **Atropine + Pralidoxime** (nerve agents); **BAL** (Lewisite); **Amyl nitrite** (Cyanide) |
-| **Nuclear / Radiological** | Uranium-235, Plutonium-239, Caesium-137, Iodine-131 | Acute Radiation Syndrome (ARS): haematopoietic (bone marrow failure), GI mucosal sloughing, CNS syndrome; long-term leukaemia/thyroid cancer | Evacuation, **Potassium Iodide (KI)** blocks $^{131}I$ thyroid uptake, **Prussian blue** ($^{137}Cs$), G-CSF, bone marrow transplant |
+### A. Chemical Warfare (CW) Agents — 7 Classes
+1. **Nerve agents:** Sarin, Cyclosarin, Tabun, VX — inactivate **AChE** → pinpoint pupils, bronchorrhoea, twitching, seizures, paralysis. *Antidote:* **Atropine + Pralidoxime (PAM)**.
+2. **Vesicants (Blistering):** Sulphur mustard, Nitrogen mustard, Lewisite, Phosgene — erythema, painful blisters, conjunctivitis, corneal damage. *Antidote:* **BAL** (for Lewisite).
+3. **Blood agents (Asphyxiants):** Arsine, Hydrogen cyanide ($HCN$) — block cellular respiration → metabolic acidosis, dry red skin, cyanosis, seizures. *Antidote:* **Amyl nitrite + Na nitrite + Na thiosulphate**.
+4. **Choking (Pulmonary) agents:** Chlorine, $HCl$, Phosgene — airway burns, dyspnoea, wheezing, bronchospasm, pulmonary oedema.
+5. **Riot-control (Lacrimation) agents:** Tear gas, Pepper spray — lacrimation, temporary blindness, mucosal irritation.
+6. **Psycho-mimetic agents:** Incapacitating hallucinogens.
+7. **Biological Toxins:** Ricin, Botulinum toxin.
+
+### B. Biological Weapons — 3 CDC Priority Categories
+| Category | Priority & Impact | Key Agents |
+| :--- | :--- | :--- |
+| **Category A** | High priority; high mortality & major public health impact | **Anthrax** (*Bacillus anthracis*), **Botulism**, **Bubonic plague** (*Yersinia pestis*) |
+| **Category B** | Moderately easy to disseminate; lower mortality | **Brucellosis**, ***Vibrio cholerae***, **Ricin**, **Abrin** |
+| **Category C** | Emerging pathogens engineered for mass spread | **Nipah**, **SARS** |
+
+### C. Nuclear / Radiological Warfare
+* **Agents:** Uranium-235, Plutonium-239, Caesium-137, Iodine-131.
+* **Effects:** Acute Radiation Syndrome (haematopoietic bone marrow failure, GI mucosal sloughing, CNS syndrome); long-term leukaemia & thyroid cancer.
+* **Countermeasures:** Evacuation, **Potassium Iodide (KI)** blocks $^{131}I$ thyroid uptake, **Prussian blue** ($^{137}Cs$), G-CSF, bone marrow transplant.
 
 ---
 

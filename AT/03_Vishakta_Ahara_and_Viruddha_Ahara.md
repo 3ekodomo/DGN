@@ -26,10 +26,16 @@
 
 Ancient physicians (*राजवैद्य*) protected kings from poisoning using systematic sensory, animal, and fire tests (**सविष अन्न परीक्षा**):
 
-### A. Physical & Sensory Signs of Poisoned Food
-* **अन्न (Cooked Rice):** Becomes thick, takes long to cook, cools down rapidly, turns *श्याव* (bluish-black) or *विवर्ण* (discoloured), emits foul odour, loses normal lustre, and shows **मयूरकण्ठवत्** (peacock-neck-like) iridescence.
-* **शाक / मांस (Vegetables/Meat):** Dries up quickly, loses taste, forms bubbles/froth.
-* **दुग्ध / दधि / घृत:** Milk shows bluish streaks; curd shows coppery lines; ghee shows *काचसंकाश* (glassy) appearance.
+### A. Physical & Sensory Signs of Poisoned Food (*सु. क. १/२८–४५*)
+* **अन्न (Cooked Rice):** Becomes thick, takes long to cook, cools rapidly, turns *श्याव* (bluish-black) or *विवर्ण* (discoloured), foul odour, and **मयूरकण्ठवत्** (peacock-neck) iridescence.
+* **शाक / सूप / मांस (Vegetables/Soups/Meat):** *क्लिन्न* (moist/soggy), *विरस* (tasteless), *सद्यः पर्युषित* (rots rapidly), *विगन्ध* (loss of normal freshness).
+* **भक्ष्यफल (Fruits/Edibles):** Loss of natural taste/smell/colour; ripe fruits rot quickly; unripe fruits ripen or rot prematurely.
+* **द्रवद्रव्य (Milk, Curd, Water, Madya — *सु. क. १/४४–४५*):** Multi-coloured streaks on surface (**विविध राजि**), froth/bubbles (**फेनबुद्बुद जन्म**), and **अदृश्य/विकृत छाया** (reflection/shadow disappears, doubles, looks holed, or distorted).
+* **Anatomical Site Signs of *Savisha Anna* (*सु. क. १/३४–४२*):**
+  * *Vapours:* Cardiac pain (*हृत्पीडा*), rolling eyes (*भ्रान्तनेत्रत्व*), headache.
+  * *Oral Cavity:* Stony hard tongue (**अष्ठीलावत् जिह्वा**), loss of taste, pricking, burning, salivation.
+  * *Amashaya:* Fainting, vomiting, diarrhoea, flatulence, burning, tremors, sensory impairment.
+  * *Pakvashaya:* Burning, fainting, diarrhoea, thirst, abdominal gurgling (*आटोप*), pallor, emaciation.
 
 ### B. Vahni Pariksha (Fire Test — *अ. हृ. सू. ७/१०–११*)
 > **वह्नौ क्षिप्तं सविस्फोटं भवेच्चटचटायितम् ।**
@@ -56,17 +62,25 @@ Ancient physicians (*राजवैद्य*) protected kings from poisoning u
 | **Mustard Oil** | **Argemone oil** (*Satyanaashi*) | **Nitric acid test:** Orange-red/crimson layer in acid layer | **Epidemic Dropsy**, glaucoma, cardiac failure |
 | **Turmeric / Dal** | **Metanil Yellow** (coal-tar dye) | Add **Conc. HCl** → immediate **magenta/violet** colour | Neurotoxicity, carcinogenicity |
 | **Chilli Powder** | Brick powder, Sudan red | Stir in water → brick powder settles fast; Sudan red gives red oil layer | GI irritation, carcinogenesis |
-| **Honey** | Sugar syrup / Jaggery | Cotton wick dipped in honey burns without crackling if pure; water drop settles without dispersing | Hyperglycaemia |
+| **Honey** | Sugar syrup / Jaggery | Cotton wick dipped in honey burns without crackling if pure; water drop settles without dispersing; vinegar test: foam = impure | Hyperglycaemia |
+| **Ghee / Butter** | Vanaspati / Starch | Equal **HCl + pinch of sugar** → **crimson/red** (vanaspati); **Iodine** → **blue** (starch) | Dyslipidaemia |
+| **Green Vegetables** | Malachite green | Rub with water/oil-soaked cotton → cotton turns **green** | Carcinogenicity |
+| **Black Pepper** | Papaya seeds | Visual inspection: shrunken, oval, greenish/brownish-black | GI irritation |
+| **Pulses** | Lead chromate | Shake with water + HCl → **pink colour** | Lead toxicity |
+| **Sugar / Jaggery** | Chalk / Washing soda | Dissolve in water → chalk settles; HCl → effervescence (washing soda) | GI upset |
 | **Tea Leaves** | Exhausted tea + coal-tar dye / iron filings | Magnet separates iron filings; wet filter paper shows colour bleed | Heavy metal toxicity |
 
 ---
 
 ## 5. Modern Techniques in Detection of Poisons
-1. **Colorimetric / Spot Tests:** Reinsch test (Arsenic, Mercury, Antimony), Marsh test (Arsenic), Prussian blue test (Cyanide), Marquis test (Opioids).
+1. **Colorimetric / Spot Tests:**
+   * **Reinsch Test (Copper foil):** **Arsenic** (dull black), **Mercury** (silver), **Antimony** (copper-black), **Bismuth** (shiny black).
+   * **Marsh Test:** Forensic gold-standard screening for **Arsenic**.
+   * **Prussian Blue Test:** Cyanide | **Marquis Test:** Opioids | **Macewen's Test:** Alcohol.
 2. **Chromatography:**
-   * **TLC / HPTLC** (Thin Layer Chromatography — rapid screening of plant alkaloids, pesticides).
+   * **TLC / HPTLC** (Thin Layer Chromatography — identifies compounds by comparing **$R_f$ value** against reference standards).
    * **HPLC** (High-Performance Liquid Chromatography — drug/toxin quantification).
-   * **GC-MS** (Gas Chromatography–Mass Spectrometry — gold standard for volatile poisons, pesticides, drugs of abuse).
+   * **GC-MS** (Gas Chromatography–Mass Spectrometry — **100% specific**; GC separates components and MS fragments molecules by mass for micro-gram quantification of volatile poisons, pesticides, and drugs of abuse).
 3. **Spectroscopy:** **AAS** (Atomic Absorption Spectroscopy) & **ICP-MS** for heavy metals (Pb, As, Hg).
 4. **Immunoassays:** ELISA, RIA for rapid drug/venom screening.
 

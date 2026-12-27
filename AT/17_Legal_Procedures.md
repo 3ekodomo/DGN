@@ -43,9 +43,10 @@
 ## 4. Evidence & Witnesses (5-Mark SAQ!)
 
 ### A. Types of Evidence
-1. **Oral Evidence:** Verbal statements made in court on oath.
-2. **Documentary Evidence:**
-   * **Medical Certificates** (illness, birth, death)
+1. **Oral / Parole Evidence:** Verbal statements made in court on oath (*Direct* [first-hand] vs. *Indirect / Hearsay*).
+2. **Circumstantial Evidence & *Res Gestae*:** Evidence collected from case surroundings; ***Res gestae*** = remarks made by the victim at the time of or immediately after a crime (admissible!).
+3. **Documentary Evidence:**
+   * **Medical Certificates** (illness, birth, death — issued within **24 hrs** of death; false certificate punishable under **Sec. 197 IPC**)
    * **Medico-Legal Reports (MLR)** (injury, poisoning, post-mortem, sexual assault)
    * **Dying Declaration (Sec. 32 IEA / Sec. 26 BSA):** Verbal or written statement of a dying person regarding the **cause/circumstances of their death**.
      * *Rules:* Recorded by **Magistrate** (or Doctor + 2 witnesses if Magistrate unavailable); doctor must certify **compos mentis** (sound mind); **no oath** needed; **admissible even without cross-examination**; becomes invalid if the person survives!
@@ -61,15 +62,16 @@
 ## 5. Court Procedures & Conduct of Doctor in Court
 
 ### A. Summons (Subpoena)
-* A written court order compelling a witness to appear at a specified date, time, and place.
+* A written court order (in **duplicate**, signed by presiding officer) compelling a witness to appear at a specified date, time, and place (**Sec. 84 CrPC / Sec. 174 IPC** for disobeying).
 * **Priority:** **Criminal court > Civil court**; higher court > lower court. Non-compliance without valid reason is punishable (warrant/fine).
 
 ### B. Conduct Money
 * Fee paid to a witness in **Civil cases** at the time of serving summons to cover travel/daily expenses. *(In Criminal cases, paid by State after appearance).*
 
 ### C. Oath & Recording of Evidence (4 Stages)
+* **Oath:** Witnesses with religious scruples/atheists make a **solemn affirmation**; lying under oath is **perjury (Sec. 193 IPC)**; hostile witness (**Sec. 191 IPC**).
 1. **Examination-in-Chief:** Questioning by the lawyer who called the witness (**no leading questions**).
-2. **Cross-Examination:** Questioning by the opposing lawyer to test veracity (**leading questions ARE allowed**).
+2. **Cross-Examination:** Questioning by the opposing lawyer (**"double-edged sword"** — **leading questions ARE allowed**).
 3. **Re-Examination:** By calling lawyer to clarify ambiguities from cross-examination (**no new matter**).
 4. **Court Questions:** By the Judge at any time.
 

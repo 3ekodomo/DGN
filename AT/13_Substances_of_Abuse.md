@@ -16,6 +16,10 @@
 ### A. मदात्यय परिभाषा & निदान (*च. चि. २४/८८–९०*)
 > **मद्यं मद्यस्य पानं तु मदात्यय उदाहृतः ।**
 * **मद्य गुण (10 Gunas):** Identical to *Visha Guna* except **अम्ल रस** (instead of *अनिर्देश्यरस*); opposite to **ओजस्**.
+* **Merits of Judicious *Madya* (*च. चि. २४/२६–२७, ६१*):**
+  > **विधिना मात्रया काले हितैरन्नैर्यथाबलम् ।**
+  > **प्रहृष्टो यः पिबेन्मद्यं तस्य स्यादमृतं यथा ॥** *(च. चि. २४/२७)*
+  * *Meaning:* Taken properly, in the right dose and time, with wholesome food, suited to one's strength, and with a cheerful mind, *Madya* acts like **Amrita** (producing *हर्ष, ऊर्जा, मुद्, पुष्टि, आरोग्य, पौरुष*).
 * **मदात्यय (Alcohol Toxicity / Alcoholism):** Disease caused by excessive, improper (*अविधि*), or unwholesome intake of *Madya*, leading to *Tridosha* vitiation and *Ojas* depletion.
 
 ### B. 3 Stages of Madatyaya (मद के ३ वेग — *च. चि. २४/४१–४९*)

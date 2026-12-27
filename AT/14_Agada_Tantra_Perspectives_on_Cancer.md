@@ -13,11 +13,18 @@
 
 ## 2. Carcinogens & Agada Tantra Etiopathogenesis
 
-### A. Modern Carcinogenesis
-Cancer arises from uncontrolled cellular proliferation driven by **DNA damage, oncogene activation, and tumour suppressor gene inactivation** triggered by:
-* **Chemical Carcinogens:** Tobacco smoke (nitrosamines, benzopyrene), Aflatoxin $B_1$ (liver cancer), Asbestos (mesothelioma), Benzene (leukaemia), Arsenic (skin/lung), Vinyl chloride.
-* **Physical Carcinogens:** UV radiation, Ionizing radiation (X-rays, nuclear).
-* **Biological Carcinogens:** HPV (cervical), HBV/HCV (hepatic), EBV, *H. pylori*.
+### A. Modern Carcinogenesis & Mutagenesis
+Cancer arises from uncontrolled cellular proliferation driven by **DNA damage (mutagenesis), oncogene activation, and tumour suppressor gene inactivation**. Most tumours form solid masses (e.g., lung cancer), while some are non-solid (e.g., leukaemia).
+* **Common Target Organs (Human):** **1. Respiratory tract** (most common) → **2. Liver** → **3. Blood**.
+* **Mutagenesis Outcomes by Cell Type:**
+  * **Somatic cells:** No effect, cell death, or uncontrolled division (**tumour**).
+  * **Germ cells (egg/sperm):** Heritable genetic changes, **birth defects**, or **stillbirth**.
+* **Species Dependency:** Sensitivity to chemical carcinogens varies between species (and between carcinogens within a species).
+* **External & Internal Factors:**
+  * *Chemical Carcinogens:* Tobacco smoke (nitrosamines, benzopyrene → lung cancer), low-fibre/high-fat diet (colorectal cancer), Aflatoxin $B_1$ (liver), Asbestos (mesothelioma), aromatic amino/nitro (benzene-ring) compounds, heavy metals, certain anticancer drugs.
+  * *Physical Carcinogens:* UV radiation, Ionizing radiation (X-rays, radionuclides).
+  * *Biological Carcinogens:* HPV (cervical), HBV/HCV (hepatic), EBV, *H. pylori*.
+  * *Internal Factors:* Hormonal imbalances, immunosuppression.
 
 ### B. Ayurvedic Correlation: Garavisha, Dooshivisha & Arbuda
 * **Classical Reference (*सुश्रुत संहिता, निदानस्थान ११/१३–२१*):**

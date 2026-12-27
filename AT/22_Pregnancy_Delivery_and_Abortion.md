@@ -27,10 +27,12 @@
   * Lungs of a **live-born (respired)** infant are spongy, pink, crepitant, fill thoracic cavity, and **FLOAT in water** (specific gravity **0.94–0.95**).
   * Lungs of a **stillborn** infant are dark red, liver-like, airless, and **SINK in water** (sp. gr. **1.04–1.05**).
   * *Fallacies (false floating):* Putrefaction gases, artificial inflation.
+* **Breslau's Second Life Test:** Stomach and intestine float in water if the infant swallowed air (supports live birth).
+* **Related IPC Sections:** **Sec. 317 IPC** (abandoning child <12 yrs → 7 yrs/fine) · **Sec. 318 IPC** (concealment of birth → 2 yrs/fine). **SIDS** = Cot/Crib death.
 
-### C. Battered Baby Syndrome (Caffey's Syndrome)
-* Non-accidental physical abuse of an infant/child (<3 years) by parents/caregivers.
-* **Features:** Multiple bruises/burns of **different ages**, **multiple fractures at different stages of healing** (ribs, skull, spiral long bone fractures), subdural haematoma, **delay in seeking medical care**, **history inconsistent with injuries**.
+### C. Battered Baby Syndrome (Caffey's Syndrome / Maltreatment Syndrome)
+* Non-accidental physical abuse of an infant/child (**usually 2–5 years**) by parents/caregivers.
+* **Features:** **Infantile whiplash syndrome** (Caffey, 1974: violent shaking → **subdural haematoma + retinal haemorrhage / lens displacement**), circular **cigarette burns**, **multiple fractures at different healing stages** (subperiosteal haematomas, ribs, spiral/transverse/metaphyseal chip fractures), visceral trauma, **delay in seeking medical care**, **history inconsistent with injuries**.
 
 ---
 

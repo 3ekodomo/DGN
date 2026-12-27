@@ -204,15 +204,28 @@
 ## 7. Visha Vardhaka Bhava & Visha Sankata
 
 ### A. Visha Vardhaka Bhava (Factors Aggravating Poison)
-* **अन्नपान (Food/Drinks):** *अम्ल, कटु, लवण, उष्ण, विदाही* foods, *तिल, कुलत्थ, मद्य*.
-* **विहार (Activities):** *व्यवाय* (coitus), *व्यायाम* (exercise), *क्रोध* (anger), *भय* (fear), *शोक* (grief), *आतप सेवन* (sun exposure).
-* **काल (Season):** *वर्षा ऋतु* (rainy season — cloudy/humid days).
+* **अन्नपान (Food/Drinks):** *अम्ल, कटु, लवण, उष्ण, विदाही* foods, *तिल, कुलत्थ, मद्य*, *सर्षपादि* (*तीक्ष्ण आहार*).
+* **विहार एवं मानसिक भाव:** Hunger (*क्षुधा*), thirst (*तृष्णा*), heat, weakness, anger (*क्रोध*), grief (*शोक*), fear (*भय*), exertion (*व्यायाम*), indigestion (*अजीर्ण*), watery faeces, *व्यवाय* (coitus), *आतप सेवन* (sun exposure).
+* **वातावरण एवं उद्दीपक:** Smelling flowers/fruits of *Madanaphala*, fumes of earth, thunder, loud sounds (elephant, musical instruments, mice squeaking), east breeze (*प्राग्वात*), fragrance of *Utpala*, rainy season (*वर्षा ऋतु*).
 
 ### B. Visha Sankata (विषसङ्कट — 5-Mark Classic!)
 > **विषं यदा प्रकुपितं दोषैः सह प्रवर्तते ।**
 > **तद् विषसङ्कटं ज्ञेयं प्राणहरं सुदारुणम् ॥**
-* **Definition:** When a poison enters the body in a person whose *Doshas* are already severely vitiated or in unfavourable *Desha, Kala, Prakriti*, the poison **synergizes with the aggravated Doshas**, creating a critical, life-threatening crisis called **विषसङ्कट (Visha Sankata)**.
+* **Definition:** Combination of **all contributing lethal factors** (*विष प्रकृति, विष अन्न, दोष, दूष्य,* and *काल*) during a specified critical period, in which **only 1 out of 100 patients survives**.
+  * **विष काल:** *वर्षा ऋतु* (Rainy season)
+  * **विष अन्न:** *सर्षपादि* (*तीक्ष्ण आहार*)
+  * **विष दोष:** *पित्त दोष*
+  * **विष दूष्य:** *रक्त धातु*
+  * **सात्म्यादि:** Unfavourable *देश, काल, प्रकृति*
 * **Clinical Significance:** Prognosis becomes *Asadhya* (incurable) or *Krichchhrasadhya* (difficult to cure); requires immediate *Hridayavarana* and aggressive *Dosha-Prashamana* alongside *Vishaghna* therapy.
+
+### C. Sthavara vs. Jangama Visha — High-Yield Comparison Table
+| Feature | Sthavara Visha (Inanimate) | Jangama Visha (Animate) |
+| :--- | :--- | :--- |
+| **Origin / Source** | Immobile sources (plants, minerals, metals) | Mobile creatures (snakes, insects, spiders, scorpions, rats, dogs, etc.) |
+| **Adhishthana** | **10 sites** (*मूल, पत्र, फल, पुष्प, त्वक्, क्षीर, सार, निर्यास, धातु, कन्द* — tuber is **most potent**) | **16 sites** (*दृष्टि, निश्वास, दंष्ट्रा, नख, मूत्र, पुरीष, शुक्र, लाला, आर्तव, मुखसन्दंश, विशर्धित, तुण्ड, अस्थि, पित्त, शूक, शव*) |
+| **Visha Gati** | **ऊर्ध्वगति** (moves upward) | **अधोगति** (moves downward) |
+| **Dosha / Guna** | *श्लेष्म* (*Kapha*) *तुल्य गुण*, *स्थिर* | *पित्त* *तुल्य युक्त* |
 
 ---
 

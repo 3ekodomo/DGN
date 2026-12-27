@@ -53,6 +53,11 @@
 * **Chikitsa:** *तीक्ष्ण वमन, विरेचन, प्रधमन नस्य, अञ्जन*, *उष्ण* & *कटु* *अगद*.
 
 ### D. Modern Classification & Management of Snakebite
+* **Venomous vs. Non-Venomous Snake Identification (Head & Scale Pearls):**
+  * **Common Cobra (*Naja naja*):** Hood present with **single or double spectacle mark**; large head shields; **3rd supralabial touches both eye & nasal shield**.
+  * **King Cobra (*Ophiophagus hannah*):** Hooded, **devoid of spectacle mark**.
+  * **Common / Banded Krait (*Bungarus caeruleus*):** Large head shields; **central hexagonal scales** on mid-back; **4th infralabial is the largest**.
+  * **Russell's Viper (*Daboia russelii*):** Triangular flat head with **small scales** and a clear **"V" mark**.
 * **Venomous Snakes of India ("Big Four"):**
   1. **Common Cobra** (*Naja naja*) — **Elapid (Neurotoxic):** Ptosis, ophthalmoplegia, bulbar palsy, respiratory paralysis.
   2. **Common Krait** (*Bungarus caeruleus*) — **Elapid (Neurotoxic):** Painless nocturnal bite, abdominal colic, ascending paralysis.
@@ -98,6 +103,7 @@
 * **Chikitsa:**
   * *Ayurvedic:* Immediate *प्रक्षालन*, *दहन* with **उष्ण घृत**, **पुराण घृत** internally, **शरपुङ्खा मूल + धत्तूर मूल** (with *तण्डुलोदक* — *अ. हृ. उ. ३८/२७*), *बिल्वादि अगद*.
   * *Modern (PEP):* Thorough wound washing with soap & water (15 min), **Rabies Immunoglobulin (RIG)** around wound + **Anti-Rabies Vaccine (ARV)** on days **0, 3, 7, 14, 28** (IM) or **0, 3, 7, 28** (ID).
+  * *Differential Diagnosis of Hydrophobia:* **Tetanus**, **Mastishka Jwara** (encephalitis/meningitis), and **Bulbar paralysis**.
 
 ---
 

@@ -32,9 +32,17 @@ When *Visha* is improperly treated, delayed, or interacts with *Doshas* (*Visha 
 ---
 
 ## 3. Drug-Induced Toxicity (Iatrogenic / Adverse Drug Reactions)
-* **Definition:** Unintended, harmful physiological or pathological effects caused by therapeutic drugs at normal or elevated doses (**Type A: Dose-dependent/predictable**; **Type B: Idiosyncratic/unpredictable**).
+* **WHO Definition:** A **noxious and unintended response** to a medicinal product occurring at therapeutic or non-therapeutic doses even when properly prescribed and administered.
+* **5 Key Mechanisms:**
+  1. **On-target Adverse Effect:** Intended receptor at wrong concentration/tissue (e.g., **Statins** → myositis / rhabdomyolysis).
+  2. **Off-target Adverse Effect:** Binding to an unintended receptor.
+  3. **Toxic Metabolite Formation:** Hepatic biotransformation (e.g., **Paracetamol** → **NAPQI** causing centrilobular necrosis; antidote: **N-acetylcysteine**).
+  4. **Harmful Immune Hypersensitivity:** Drug acts as a xenobiotic/hapten triggering immune attack.
+  5. **Bioactivation & Covalent Modification:** Reactive intermediates binding cellular DNA/proteins.
+* **Regulatory Note (*Drugs & Cosmetics Act, 1940*):** Ayurvedic drugs containing *Ahiphena, Arka, Bhallataka, Bhanga, Danti, Gunja*, and metals/minerals (**As, Hg, Pb**) **cannot be sold as OTC products**.
+* **Agada Tantra Correlation:** Correlated with **Garavisha** and treated via *Garavisha Chikitsa*, along with decontamination, forced diuresis, or haemodialysis.
 * **Major Organ Toxicities:**
-  1. **Hepatotoxicity:** Paracetamol (Acetaminophen — centrilobular necrosis via NAPQI; antidote: **N-acetylcysteine**), Anti-TB drugs (Isoniazid, Rifampicin, Pyrazinamide), Methotrexate, improper *Rasa* preparations.
+  1. **Hepatotoxicity:** Paracetamol (NAPQI), Anti-TB drugs (INH, Rifampicin, Pyrazinamide), Methotrexate, Erythromycin, **Aspirin** (viral illness → **Reye's syndrome**), OCPs.
   2. **Nephrotoxicity:** Aminoglycosides (Gentamicin), NSAIDs (analgesic nephropathy), Cisplatin, Heavy metals (Mercury, Lead).
   3. **Cardiotoxicity:** Doxorubicin, Digitalis, *Vatsanabha* (unpurified).
   4. **Ototoxicity:** Aminoglycosides, Loop diuretics (Furosemide).

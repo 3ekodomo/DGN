@@ -14,6 +14,13 @@
 
 ### A. Forensic Medicine (व्यवहार आयुर्वेद)
 * **Definition:** The application of medical and Ayurvedic knowledge to aid in the **administration of justice** and solve legal problems (e.g., autopsy, injury certification, age estimation, DNA, poisoning, sexual offences).
+* **Classical Definitions of *Vyavahara*:**
+  * *Katyayana:*
+    > **विनानाऽर्थेऽवसन्देहे हरणं हार उच्यते । नाना सन्देहहरणाद् व्यवहार इति स्मृतः ॥**
+    * *Meaning:* Reaching a definite conclusion by removing mental confusion and doubt is *Vyavahara*.
+  * *Shukraniti:*
+    > **स्वप्रजाधर्मसंस्थानं सदसत्प्रविचारतः । जायते चार्थसंसिद्धिर्व्यवहारस्त उच्येत सः ॥**
+    * *Meaning:* That by which truth and untruth are analyzed, faith in *Dharma* grows, and work succeeds is *Vyavahara*.
 * **Historical Context:** Described in *Arthashastra* (Kautilya), *Manusmriti*, *Yajnavalkya Smriti*, *Charaka*, and *Sushruta Samhita* (examination of dead bodies, *Vishadata Lakshana*, *Rajavaidya* duties).
 
 ### B. Medical Jurisprudence (विधि वैद्यक)
@@ -32,7 +39,7 @@ India's three foundational criminal laws were enacted in British India and recen
 
 1. **Indian Penal Code (IPC, 1860) → Bharatiya Nyaya Sanhita (BNS, 2023):**
    * Substantive criminal law defining offences and prescribing punishments (e.g., Murder, Rape, Hurt, Medical Negligence).
-   * *Key Sections:* **Sec. 304A IPC (Sec. 106 BNS)** — Criminal negligence; **Sec. 302 IPC (Sec. 103 BNS)** — Murder; **Sec. 319–320 IPC (Sec. 114–116 BNS)** — Hurt & Grievous Hurt; **Sec. 375 IPC (Sec. 63 BNS)** — Rape.
+   * *Key Sections:* **Sec. 53 IPC** — Authorized punishments (Death, Life imprisonment ~20 yrs); **Sec. 174 IPC** — Disobeying summons; **Sec. 191/193 IPC** — False evidence / **Perjury**; **Sec. 197 IPC** — False medical certificate; **Sec. 304A IPC (Sec. 106 BNS)** — Criminal negligence; **Sec. 302 IPC (Sec. 103 BNS)** — Murder; **Sec. 319–320 IPC (Sec. 114–116 BNS)** — Hurt & Grievous Hurt; **Sec. 375 IPC (Sec. 63 BNS)** — Rape.
 2. **Code of Criminal Procedure (CrPC, 1973) → Bharatiya Nagarik Suraksha Sanhita (BNSS, 2023):**
    * Procedural law laying down the machinery for investigation, arrest, inquest, trial, and courts.
    * *Key Sections:* **Sec. 174 CrPC (Sec. 194 BNSS)** — Police inquest; **Sec. 176 CrPC (Sec. 196 BNSS)** — Magistrate inquest; **Sec. 53 CrPC (Sec. 51 BNSS)** — Examination of accused.

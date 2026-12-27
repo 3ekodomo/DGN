@@ -38,7 +38,7 @@
 | Injury Type | Weapon / Mechanism | Key Morphological Features | Age / Healing & MLI |
 | :--- | :--- | :--- | :--- |
 | **1. Abrasion (घृष्ट)** | Tangential/blunt friction destroying **epidermis** | **Types:** Scratch, Graze, Pressure, Imprint (tyre/teeth).<br>Minimal bleeding; heals **without scar** | Fresh (bright red) → 12–24h (reddish-brown scab) → 4–7 days (scab falls). **MLI:** Exact **site of impact**, direction of force, **fabric/tyre imprint** |
-| **2. Contusion / Bruise (नीलिका)** | Blunt force rupturing **subcutaneous capillaries** without breaking skin | **Ectopic bruising** (e.g., *Black eye* from skull fracture). No sharp margins | **Colour changes:** Red (fresh) → Blue (few hrs–3d) → Bluish-black (4d) → **Green** (5–7d) → **Yellow** (7–12d) → Normal (14d). **MLI:** Estimates **age of injury**, weapon shape |
+| **2. Contusion / Bruise (नीलिका)** | Blunt force rupturing **subcutaneous capillaries** without breaking skin | **Ectopic bruising** (shifts with gravity, e.g., *Black eye*). ***Spilsbury phenomenon*** = deep contusion surfaces later. Absent on palms/soles | **Colour changes:** Red (<1d) → Blue (1–2d) → Bluish-black/brown (2–4d) → **Green** (4–7d) → **Yellow** (7–10d) → Normal (10–14d). **MLI:** Estimates **age of injury**, weapon shape |
 | **3. Laceration (क्षत)** | Blunt force **tearing/crushing** full skin thickness | **Irregular, ragged margins**, **tissue bridging** (intact nerves/vessels in depth), bruised edges, **less bleeding** | Heals **with scar**. **MLI:** Indicates blunt weapon; **split laceration** over bone (scalp) mimics incised wound! |
 | **4. Incised Wound (छिन्न)** | Sharp-edged weapon (knife, razor, glass) | **Clean-cut, everted margins**, **no tissue bridging**, **length > depth**, **tailing** (shallow end shows direction of stroke), profuse bleeding | Heals by primary intention (linear scar). **MLI:** **Hesitation cuts** (parallel, superficial on wrist/neck) = **Suicide**; **Defence wounds** (palms/forearms) = **Homicide** |
 | **5. Stab / Punctured (विद्ध / भिन्न)** | Pointed weapon (dagger, spear, ice-pick) | **Depth > length/width**; margins clean (sharp) or bruised (blunt); **concealed internal haemorrhage** | **MLI:** Shape of blade (single vs. double-edged); **most dangerous** due to internal organ injury |
@@ -70,8 +70,20 @@
 * **Burns:** Dry heat (flame, hot metal, electricity, radiation). Singeing of hair present; charring.
 * **Scalds:** Moist heat (boiling water, steam, hot oil >60°C). **NO singeing/charring**; sodden skin, trickling pattern.
 * **Rule of Nines (Wallace):** Head/Neck 9%, Each Upper Limb 9%, Anterior Trunk 18%, Posterior Trunk 18%, Each Lower Limb 18%, Perineum 1% = 100%.
-* **Causes of Death in Burns:** Primary/Neurogenic shock, Hypovolaemic shock (24–48 hrs), Toxaemia/Sepsis (3–5 days), Inhalation of $CO$/smoke, Curling's ulcer.
-* **Ante-Mortem vs. Post-Mortem Burns:** Ante-mortem shows **vital reaction** (line of redness, vesication with **albumin/chloride-rich fluid**, **soot in trachea**, **$COHb$ >10%** in blood).
+* **Causes of Death in Burns:** Primary/Neurogenic shock, Hypovolaemic shock (24–48 hrs), Toxaemia/Sepsis (3–5 days), Inhalation of $CO$/smoke, **Curling's ulcer** (duodenum 1st part, ~1 week).
+* **Dupuytren's 6 Degrees of Burns:** 1° epidermis · 2° epithelium · 3° superficial dermis · 4° deep dermis · 5° up to muscles · 6° up to bones.
+* **Electric & Lightning Burns:**
+  * **Electric (Joule burn):** AC is **4–5× more dangerous than DC**; entry crater (cauliflower-like, leathery), **crocodile skin lesion**, metallic deposits (black = Fe, green = brass, blue = Cu).
+  * **Lightning:** High-voltage DC (10,000–20,000 A); **filigree / arborescent burns (*Lichtenberg flowers*)**.
+* **Ante-Mortem vs. Post-Mortem Burns:** Ante-mortem shows **vital reaction** (line of redness, vesication with **albumin/chloride-rich fluid**, **soot in trachea**, **$COHb$ >10%** in blood). *Note:* **Pugilistic (boxer's) posture** occurs in **both** ante-mortem and post-mortem burns (>65°C).
+
+### Suicidal vs. Homicidal Cut-Throat Wounds (5-Mark Classic!)
+| Feature | Suicidal Cut-Throat | Homicidal Cut-Throat |
+| :--- | :--- | :--- |
+| **Level & Side** | Left side → front; **high, above thyroid cartilage** | Sides; **low, on/below thyroid cartilage** |
+| **Direction** | Obliquely downward, left→right (right-handed) | Transverse or upward |
+| **Edges / Cuts** | Ragged; **hesitation cuts & tailing present** | Clean/bevelled; **hesitation cuts & tailing absent** |
+| **Severity / Other** | Less severe; cuts on wrists/groin/thighs | Very severe (vertebrae may be cut) |
 
 ### B. Cold Injuries
 * **Trench Foot (Immersion Foot):** Prolonged exposure to **cold, wet conditions** (above freezing, 0–10°C) in soldiers → vasospasm, oedema, blister, gangrene *(Mar 2025 3038)*.

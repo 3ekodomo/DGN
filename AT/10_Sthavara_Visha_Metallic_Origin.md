@@ -16,8 +16,8 @@ Describe the sources, Ayurvedic correlations (*Dhatu/Upadhatu Visha* & *Shodhana
 ## 2. Arsenic Poisoning (सोमल / फेनाश्म — *10-Mark LAQ!*)
 
 * **Sources & Compounds:** Arsenic trioxide ($As_2O_3$ — White arsenic / *Sankhiya* — **most toxic**), Copper arsenite (Scheele's green), **हरिताल** ($As_2S_3$), **मनःशिला** ($As_2S_2$), contaminated groundwater.
-* **Mechanism:** Binds to **sulfhydryl (-SH) groups** of mitochondrial enzymes (pyruvate dehydrogenase) → inhibits cellular respiration & ATP synthesis; causes **capillary endothelial damage**.
-* **Fatal Dose & Fatal Period:** **100–200 mg** ($As_2O_3$) | **12–48 hours** (acute).
+* **Mechanism:** Blocks the **Krebs cycle & oxidative phosphorylation** (ATP depletion), inhibits transformation of **thiamine → acetyl-CoA & succinyl-CoA**, binds **sulfhydryl (-SH) groups**, causes **capillary endothelial damage** (haemorrhagic gastroenteritis), and **replaces phosphorus in bones** while accumulating in hair, nails, and skin.
+* **Fatal Dose & Fatal Period:** **0.15–0.5 g** (**100–200 mg** $As_2O_3$) | **Few hours to 4 days** (acute).
 
 ### Clinical Features
 * **Acute Poisoning:**
@@ -134,10 +134,10 @@ flowchart LR
 ### Confirmatory Toxicological & Lab Tests (10-Mark Booster)
 | Metal | Key Screening & Confirmatory Tests |
 | :--- | :--- |
-| **Arsenic** | **Reinsch Test** (steel-grey/black deposit on copper foil); **Marsh Test** (arsine gas mirror); **Gutzeit Test**; **AAS / NAA** (hair & nails) |
-| **Lead** | Blood Lead Level (**BLL >10–25 µg/dL**); **Punctate basophilia** on peripheral smear; **Elevated Urinary $\delta$-ALA & Coproporphyrin III**; X-ray **Lead lines** at metaphyses |
-| **Mercury** | **Reinsch Test** (silvery deposit on copper foil); Urinary Hg; Slit-lamp **Mercuria lentis** |
-| **Copper** | Vomitus + $NH_4OH$ → **deep azure blue**; Serum Ceruloplasmin; Slit-lamp **KF ring** |
+| **Arsenic** | **Reinsch Test** (**dull black** deposit on copper foil); **Marsh Test** (arsine gas mirror); **Gutzeit Test**; **AAS / NAA** (hair & nails) |
+| **Lead** | Blood Lead Level (**BLL >10–25 µg/dL**); **Punctate basophilia** on peripheral smear; **Elevated Urinary $\delta$-ALA & Coproporphyrin III**; X-ray **Lead lines** at metaphyses *(Note: **EDTA** is contraindicated in renal damage!)* |
+| **Mercury** | **Reinsch Test** (**silvery** deposit on copper foil); Urinary Hg; Slit-lamp **Mercuria lentis**; **Bluish-white** corroded mucosa ($HgCl_2$) |
+| **Copper** | Vomitus + $NH_4OH$ → **deep azure blue**; Serum Ceruloplasmin; Slit-lamp **KF ring**; **Dark brown/yellow** PM staining |
 
 ---
 

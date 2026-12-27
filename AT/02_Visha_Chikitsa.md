@@ -76,11 +76,23 @@
 | **24** | **मृतसञ्जीवन (Mritasanjeevana)** | Life-reviving measures (*मृतसञ्जीवनी अगद*, *दुन्दुभिस्वन*) in terminal/7th Vega. |
 
 ### High-Yield Deep Dives (Frequently Asked in LAQ/SAQ)
-* **Arishta Bandhana:** Applied **4 Angula above** the bite; must not be too tight (causes gangrene) nor too loose (ineffective); release intermittently.
+* **Arishta Bandhana:** Tied **4 Angula above** the bite (*सु. क. ५/८, अ. हृ. उ. ३६/४२–४३*) using flax (*क्षौम*) or hair (*वेणिका*) — either *मन्त्रयुक्त* or *अमन्त्रयुक्त*. Acts like a dam (*सेतुबन्ध*) compressing vessels. When *Arishta* cannot be tied, perform *उत्कर्तन* & *दहन*.
+* **Utkartana & Agni Karma Contraindications:**
+  * *Utkartana* must be done within **100 *Matras*** before venom spreads; **contraindicated over *Marma*** (*दंशमुहरेत् मर्म वर्जम्*).
+  * *Agni Karma* (heated gold/iron rod or embers) burns poison in *Twak/Mamsa*; **contraindicated in *Mandali* (Viper) bite** due to *Pitta* predominance.
+* **Raktamokshana Pearls (*सु. क. ५/३६, अ. हृ. उ. ३६/४८–४९*):**
+  * **Sites of *Siravyadha*:** *शाखाग्र* (extremities) or *ललाट* (forehead). **1st Vega:** *Darveekara* → *Siravyadha*; *Rajila* → *Prachana + Alabu* (*अ. हृ. उ. ३६/८०*).
+  * **If blood does not flow:** *प्रघर्षण* (rubbing) with *शुण्ठी, पिप्पली, मरिच, गृहधूम, रजनी, पञ्चलवण, रोचना,* and *वार्ताक* seeds.
+  * **If excessive bleeding occurs:** Apply cooling pastes of *वट / क्षीरीवृक्ष* (*च. चि. २३/४१*).
 * **Hridayavarana (*च. चि. २३/४६*):**
   > **विषे प्रवृत्ते तु हितं पुरस्तात् हृदयावरणं घृतमाशु पेयम् ।**
   * Administering *Ghrita, Madhu, Swarna, Gorochana, Ikshurasa* coats the heart/vessels and prevents *Visha* from destroying *Ojas*.
-* **Prativisha (Antidote Principle):** *Sthavara Visha* (upward-moving) neutralizes *Jangama Visha* (downward-moving) and vice versa, administered only in **5th–7th Vega** when *Agada* fails.
+* **Prativisha (Antidote Principle — *अ. सं. उ. ४८/२*):**
+  * *Sthavara Visha* (upward-moving) neutralizes *Jangama Visha* (downward-moving) and vice versa.
+  * **Timing:** Given **after the 5th Vega and before the 7th Vega** when *Mantra/Agada* fail.
+  * **Dose (for *Sthavara Visha*):** *अवर मात्रा* = **2 *Yava*** | *मध्यम मात्रा* = **6 *Yava*** | *तीक्ष्ण मात्रा* = **8 *Yava***.
+  * **Contraindications:** Poison localized in *Rakta* (*असृक्स्थे*) and **oral use in *Loota Visha*** (spider bite).
+  * **Paschat Karma:** Ghee processed with *भार्गी, दधि, धूमोत्थ, सारिवा* (or *अगारधूम, मञ्जिष्ठा, यष्टि, अर्जुन त्वक्, मधु, सर्पि*).
 
 ---
 

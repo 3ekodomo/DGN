@@ -33,9 +33,10 @@
   * *By Suspension:* **Complete** (feet off ground) vs. **Partial** (feet/knees touching ground).
   * *By Knot Position:* **Typical** (knot at **occiput/nape of neck** — **Sep 2026 RS-7 MCQ!**) vs. **Atypical** (knot anywhere else — side/chin).
 * **Causes of Death:** Asphyxia, **Venous congestion** (most common), **Cerebral ischaemia** (carotid occlusion), **Vagal inhibition** (instantaneous), Fracture-dislocation of **C2–C3** (**Judicial hanging** — Hangman's fracture).
+* **Polson's Minimum Weights for Neck Compression:** Jugular veins (**2 kg**) · Carotid arteries (**3–5 kg**) · Trachea (**15 kg**) · Vertebral arteries (**16–18 kg**).
 * **Post-Mortem Findings:**
-  * **Ligature Mark:** **Oblique, incomplete** (absent at knot), **high up** above thyroid cartilage, parchment-like.
-  * **Face:** Pale (if carotid compressed) or congested with **salivary dribbling** from angle of mouth (**sure sign of ante-mortem hanging**).
+  * **Ligature Mark:** **Oblique, incomplete** (absent at knot — inverted V), **high up** above thyroid cartilage (80%), parchment-like.
+  * **Face:** Pale (if carotid compressed) or congested with **salivary dribbling** from angle of mouth opposite knot (**sure sign of ante-mortem hanging**) and ***La Facie Sympathique*** (open eye on side of cervical sympathetic compression).
   * **Internal:** Subcutaneous tissue under mark is **dry, white, glistening**; **platysma/SCM tear**; **hyoid bone fracture** (in older adults).
 * **MLI:** Almost always **suicidal**; accidental (autoerotic); homicidal (rare — lynching).
 
@@ -77,7 +78,7 @@
   1. **Fine, white, leathery, persistent froth** at mouth & nostrils (**most reliable external sign**).
   2. **Washerwoman's hands & feet** (bleached, wrinkled skin).
   3. **Cutis anserina (Goose skin)**; **weeds/mud clutched tightly** in hands (**cadaveric spasm**).
-  4. **Emphysema aquosum:** Bulky, oedematous lungs overlapping heart, pitting on pressure, rib impressions.
+  4. **Emphysema aquosum:** Bulky, oedematous lungs overlapping heart, pitting on pressure, rib impressions; **Paltauf's haemorrhages** (up to 5 cm on lung surface).
   5. **Diatom Test (Confirmatory!):** Siliceous algae (**Diatoms**) found in **bone marrow (femur)** / liver / brain prove **ante-mortem drowning** (must match water sample).
 
 ---

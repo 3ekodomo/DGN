@@ -32,7 +32,10 @@
   * **Central Incisors:** 7 years
   * **2nd Molar:** **12 years**
   * **3rd Molar (Wisdom):** **17–25 years**
-* **Gustafson's Method (Adults >25 yrs):** Uses 6 regressive changes in teeth (Attrition, Periodontosis, Secondary dentine, Cementum apposition, Root resorption, Transparency of root).
+* **Gustafson's Method (Adults >25 yrs):** Uses 6 regressive changes in teeth (Attrition, Periodontosis, Secondary dentine, Cementum apposition, Root resorption, Transparency of root). *(Other adult dental methods: Mile's, Boyde's, Stoc.)*
+* **Haase's (Hess's) Rule (Gestational Age of Foetus):**
+  * Up to **5th lunar month** (length ≤ 25 cm): $\text{Age (months)} = \sqrt{\text{Length (cm)}}$ (i.e., Length = $\text{month}^2$).
+  * Beyond **5th lunar month** (length > 25 cm): $\text{Length (cm)} = 5 \times \text{gestational month}$.
 
 ### B. Ossification of Bones (X-ray)
 | Age | Key Ossification / Fusion Milestone |
@@ -75,15 +78,16 @@
 * **MLI:** Indicates past surgery, injury, weapon type (linear = incised, irregular = lacerated/burn), vaccination.
 
 ### C. Occupational Marks & Hairs
-* **Occupational Marks:** Callosities on palms (labourers), blue staining (dyers), corneal opacities (welders).
+* **Occupational Marks:** Rough horny hands (**labourers**), callosity on lateral margin of right fingertip (**clerks**), multiple needle marks (**tailors**), sternal depression (**cobblers**), corneal opacities (**welders**).
+* **Bertillon's System (Anthropometry):** Based on body measurements that **do not change after 21 years** (complexion, facial features, photos, scars/moles, measurements).
 * **Hairs:** Differentiates human vs. animal (human: narrow medulla, fine cortex), site (scalp vs. pubic), dye/bleach, **DNA from hair root**.
 
 ---
 
 ## 6. Dactylography, Handwriting, DNA Typing & Superimposition
 
-1. **Dactylography (Fingerprints — Galton System):**
-   * **Absolute/Most reliable method of identification** (unique even in **identical/monozygotic twins**; permanent from 16 weeks IUL till putrefaction).
+1. **Dactylography (Fingerprints — Galton / Henry-Galton System):**
+   * **Absolute/Most reliable method of identification** (discovered by **William Herschel, 1858**; systemized by **Francis Galton, 1892**; unique even in **identical/monozygotic twins**; **teeth** are 2nd best).
    * **Patterns:** **Loops (65%)**, **Whorls (25%)**, **Arches (7%)**, **Composites (3%)**.
    * *MLI:* Crime scene prints (latent/visible), bank/passport, decomposed bodies (epidermis peeled off → take from dermis!).
 2. **DNA Profiling (Fingerprinting — Alec Jeffreys):**

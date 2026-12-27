@@ -14,14 +14,14 @@ Describe the botanical name, *Upavisha* status, *Shodhana*, active toxic princip
 
 ## 2. Cardiac Poisons (हृद्विष)
 
-### A. वत्सनाभ (Vatsanabha — *Aconitum ferox* / *A. napellus*)
-* **Ayurvedic Status:** *महाविष* (Charaka/Sushruta); *मधुरात्मक* or *उपविष* (Rasashastra). *Shodhana:* *गोमूत्र* (3 days) or *गोदुग्ध* (*दोलायन्त्र*).
-* **Active Principles:** **Aconitine** (most toxic), Pseudoaconitine, Picraconitine.
-* **Mechanism:** Activates voltage-gated $Na^+$ channels → persistent depolarization of myocardium & nerves → vagal stimulation → **ventricular arrhythmias**.
-* **Signs & Symptoms:** **Tingling & numbness** of tongue/mouth (**pathognomonic**), salivation, nausea, vomiting, **hippus** (alternate constriction & dilatation of pupils), bradycardia → ventricular fibrillation, **death from cardiac arrest** (consciousness preserved till end).
-* **FD / FP:** **1–2 g root** (2–5 mg Aconitine) | **2–6 hours**.
-* **Treatment:** Gastric lavage with warm water/tannic acid, **Atropine** (for bradycardia), **Amiodarone/Lignocaine** (arrhythmias); *Ayurvedic:* **टङ्कण भस्म (Borax)** is specific *Prativisha* (*टङ्कणं विषनाशनम्*), *गोघृत + मधु*, *अर्जुन त्वक्*.
-* **PM & MLI:** Congestion of viscera; ideal homicidal/suicidal poison, cattle poison, arrow poison.
+### A. वत्सनाभ (Vatsanabha — *Aconitum ferox* / *A. napellus*, Fam: *Ranunculaceae*)
+* **Ayurvedic Status:** *महाविष* (Rasatarangini — *best for Rasa Kriyas*); *कन्द विष* (classical texts). *Guna-Karma:* *मधुर* Rasa/Vipaka; *रूक्ष, तीक्ष्ण, लघु, व्यवायि, विकाशि*; *उष्ण* Veerya. *Shodhana:* *गोमूत्र* (3 days) or *गोदुग्ध* (*दोलायन्त्र*).
+* **Active Principles:** **Aconitine** (most toxic), Pseudoaconitine, Picroaconitine, Aconine.
+* **Mechanism:** Activates voltage-gated $Na^+$ channels → stimulates then paralyzes sensory/secretory nerves, CNS, myocardium & muscles → **ventricular arrhythmias**.
+* **Signs & Symptoms:** *Ayurveda:* **ग्रीवास्तम्भ** (neck stiffness), **पीतविण्मूत्रनेत्रता** (*S.K. 2/12*). *Modern:* **Tingling & numbness** of tongue/mouth (**pathognomonic**), salivation, nausea, vomiting, **hippus** (alternate constriction & dilatation of pupils), bradycardia → ventricular fibrillation, **death from cardiac arrest** (**consciousness preserved till end**).
+* **FD / FP:** Crude powder **1 g** | Juice **250 mg** | Tincture **25 drops** | Alkaloids **4 mg** | **2–6 hours**.
+* **Treatment:** Gastric lavage with warm water/tannic acid, **Atropine** (for bradycardia), **Amiodarone/Lignocaine** (arrhythmias); *Ayurvedic:* **टङ्कण भस्म (Borax)** & **शृङ्गी** (*Prativisha*), *गोघृत + मधु*, *अर्जुन त्वक्*.
+* **PM & MLI:** Congestion of viscera; ideal homicidal/suicidal poison, cattle poison, **arrow poison**.
 
 ### B. करवीर (Karaveera — *Nerium oleander* / *Thevetia peruviana* [Yellow Oleander])
 * **Active Principles:** **Oleandrin, Neriin** (*Nerium*); **Thevetin, Thevetoxin, Cerberin** (*Thevetia*).
@@ -155,6 +155,11 @@ flowchart TD
 | **Ahiphena** | **Pinpoint pupils**, dark fluid blood, severe pulmonary & cerebral oedema, opium odour in stomach |
 | **Vatsanabha** | Congestion of GI tract & heart; fragments of root in stomach |
 | **Gunja / Jayapala / Arka** | Intense haemorrhagic gastroenteritis; necrotic ulceration at **Sui** injection site (*Gunja*) |
+
+### Quick Forensic Pearls (From Textbook Notes)
+* **Poisons That Resist Putrefaction:** **Dhattura, Kupeelu (Strychnine), Karaveera (Oleander), Nicotine, Phosphorus, Heavy Metals (As/Pb/Hg), Endrin, Alcohol**.
+* **Common Arrow Poisons:** *Abrus (Gunja), Strychnine (Kupeelu), Aconite (Vatsanabha), Curare, Calotropis (Arka), Snake venom, Croton (Jayapala)*.
+* **Notable *Prativishas*:** *Arka* → **पलाश (*Palasha*)**; *Vatsanabha* → **टङ्कण / शृङ्गी**; *Dhattura* → **अनायघृत / अमृतघृत**.
 
 ### Quick Shodhana Reference Table (High-Yield for 5-Mark / Viva)
 | Upavisha | Primary Shodhana Media | Duration / Method |

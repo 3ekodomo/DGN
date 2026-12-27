@@ -36,7 +36,8 @@ Penetration (by penis, object, or any body part, or manipulation/oral sex) into 
 2. **Female Doctor:** Must be examined by/under supervision of a **female registered medical practitioner**.
 3. **General & Injury Exam:** Clothing (tears, blood, semen stains), struggle marks (scratches/bruises on face, breasts, inner thighs, wrists).
 4. **Genital Exam:** Pubic hair matting, labia bruising, **fresh hymenal tears** (typically posterolateral at 5 & 7 o'clock), vaginal bleeding/swelling.
-5. **Sample Collection (SAFE Kit):** Vaginal swabs (high & low) for **motile/non-motile spermatozoa** & **acid phosphatase**, pubic hair combings, nail scrapings, blood/saliva for **DNA profiling**.
+5. **Sample Collection (SAFE Kit — *Locard's Principle of Exchange*):** Vaginal swabs (high & low) for **motile/non-motile spermatozoa**, **Acid phosphatase (>10 KA units/mL)**, **CPK (>400 units/mL)**, and semen-specific glycoprotein (**P30 / MHS-5**, detectable up to **27 hrs**); pubic hair combings, nail scrapings, blood/saliva for **DNA profiling**.
+* **Rape Key IPC Sections:** **Sec. 376(1)** (7 yrs–life) · **Sec. 376(2)** (custodial/gang/child: 10 yrs–life) · **Sec. 327(2) CrPC** (*in camera* trial) · **Sec. 228A IPC** (revealing victim identity: up to 2 yrs + fine) · **Sec. 354 IPC** (outraging modesty).
 
 ### C. Examination of Accused (Sec. 53A CrPC / Sec. 52 BNSS)
 * Written consent (not mandatory if arrested & police request under Sec. 53A).
@@ -47,10 +48,10 @@ Penetration (by penis, object, or any body part, or manipulation/oral sex) into 
 ## 4. Unnatural Sexual Offences & Sexual Perversions (5-Mark SAQ!)
 
 ### A. Unnatural Offences
-* **Sodomy (Buggery):** Anal intercourse between man and man/woman (**Catamite** = passive boy). Signs: Funnel-shaped anus, loss of radial folds, anal fissures/tears, spermatozoa in rectal swab.
-* **Tribadism (Lesbianism):** Sexual gratification between two women by mutual friction of genitalia (**Sep 2026 RS-7 MCQ!**).
+* **Sodomy (Buggery — Sec. 377 IPC):** Anal intercourse between man and man/woman (**Paederasty** = passive agent is a child; **Catamite** = passive boy; **Gerontophilia** = elderly). Signs: Funnel-shaped anus, loss of radial folds, anal fissures/tears, spermatozoa in rectal swab.
+* **Tribadism (Lesbianism — *Sin of Lesbos*):** Sexual gratification between two women by mutual friction of genitalia (**Sep 2026 RS-7 MCQ!**).
 * **Bestiality:** Sexual intercourse with a lower animal (cow, goat, dog) — animal hairs/DNA found on accused.
-* **Buccal Coitus:** Sin of Gomorrah (oral penetration).
+* **Buccal Coitus:** *Sin of Gomorrah* (oral penetration).
 
 ### B. Sexual Perversions (Paraphilias)
 * **Sadism:** Sexual pleasure from inflicting physical/mental pain on partner (*Lust murder* in extreme cases).

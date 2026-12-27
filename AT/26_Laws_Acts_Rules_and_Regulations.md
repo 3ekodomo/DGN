@@ -19,7 +19,7 @@ Describe the objectives, key provisions, and relevance to AYUSH practice of:
 ## 2. Key Acts & Regulations (5-Mark SAQ & MCQ Ready!)
 
 ### 1. Clinical Establishments (Registration and Regulation) Act, 2010
-* **Objective:** Mandates registration and minimum standards of facilities/services for all clinical establishments (including **AYUSH** clinics, hospitals, polyclinics, and diagnostic centres) across India (except Armed Forces).
+* **Objective:** Enacted under **Article 47** of the Constitution; mandates registration and minimum standards of facilities/services for all clinical establishments (including **AYUSH** clinics, hospitals, polyclinics, single-doctor clinics, and diagnostic centres) across public and private sectors (except Armed Forces).
 * **Key Provisions:** Maintain medical records, display fee rates, provide **emergency medical stabilization** to any person brought in critical condition.
 
 ### 2. State AYUSH Registration Board Rules & Regulations

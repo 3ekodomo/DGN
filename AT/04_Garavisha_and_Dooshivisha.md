@@ -97,11 +97,11 @@
 
 | Feature | Garavisha | Dooshivisha |
 | :--- | :--- | :--- |
-| **Origin** | Always **कृत्रिम** (Artificial combination of *Savisha/Nirvisha* substances) | Any **स्थावर, जङ्गम, or कृत्रिम** poison that becomes attenuated/retained |
-| **Mechanism** | Slow-acting concocted poison | Low-potency poison **enveloped by *Kapha*** (*कफावृत*) |
-| **Triggers** | Continuous intake of adulterated/concocted food | *Pragvata, Ajirna, Sheeta, Abhra, Divaswapna* |
-| **Key Symptoms** | *Pandu, Krisha, Alpagni, Udara, Yakrit-Pleeha Vriddhi* | *Mandala, Kotha, Kushtha, Avipaka, Anamadam, Shukrakshaya* |
-| **First-Line Chikitsa** | *Sadyo Vamana* + **Swarna Bhasma** + *Ghee* | *Swedana* → **Vamana & Virechana** → **Dooshivishari Agada** |
+| **Origin** | Always **कृत्रिम** (Artificial combination of *Savisha/Nirvisha* substances, body parts, incompatible drugs) | Residual/attenuated **स्थावर, जङ्गम, or कृत्रिम** poison |
+| **Pathogenesis (Chakrapani)** | **कालान्तर विपाकी** (metabolizes slowly before producing effects) | **कालान्तर प्रकोपी** (dormant, **कफावृत**, flares up on triggers) |
+| **Triggers** | Continuous intake of adulterated/concocted food | *Pragvata, Ajirna, Sheeta, Abhra, Divaswapna, Ahitasana* |
+| **Hallmark Symptoms** | *Pandu, Krisha, Alpagni, Mahodara, Yakrit-Pleeha Vriddhi*, **distinctive dreams** (dried trees/rivers, wild animals, dark↔fair, missing nose/ears) | *Rakta dushti* (*Arus, Kitibha, Kotha*), *Bhinnapurisha varna*, *Gadgadavak*, *Dushyodara*, *Dhwasta shiroruhanga* (plucked bird) |
+| **First-Line Chikitsa** | *Sadyo Vamana* → *Hridaya Shuddhi* (*Tamra/Swarna*) → *Murvadi Churna, Tapyadi Leha, Nagadanti Ghrita* | *Swedana* → **Vamana & Virechana** → **Dooshivishari Agada** (with *Madhu*; or *Dadhi* if *Pakvashayagata*) |
 
 ---
 
@@ -109,7 +109,12 @@
 * **Contemporary Garavisha:** Junk food additives (MSG, artificial colours, trans-fats), pesticide residues, synthetic drug combinations, heavy metal contaminants, microplastics.
 * **Contemporary Dooshivisha:** Cumulative bioaccumulation of heavy metals, persistent organic pollutants (POPs), repeated antibiotic/steroid courses, latent viral/bacterial toxins, chronic exposure to air pollutants.
 * **Role in Chronic Diseases:** Explains the etiopathogenesis of **Autoimmune diseases** (SLE, Rheumatoid Arthritis), **Chronic Urticaria & Eczema** (*Kotha/Mandala*), **PCOS / Infertility** (*Shukra/Artava Kshaya*), **NAFLD / Cirrhosis** (*Yakrit Vriddhi*), and **Bronchial Asthma / Allergic Rhinitis**.
-* **Research Updates:** Experimental studies on *Dooshivishari Agada* and *Bilwadi Agada* demonstrate significant **hepatoprotective, antioxidant, mast-cell stabilizing, anti-allergic, and immunomodulatory** effects against chemical-induced chronic toxicities.
+* **Key Research Updates (From Textbook / Published Studies):**
+  1. **Hapten–Carrier Adduct Hypothesis** *(Saumi Datta, Abichal Chattopadhyay):* Correlates *Garavisha* (two non-poisonous substances combining to become toxic) with a **hapten–carrier adduct** triggering allergen-mediated hypersensitivity.
+  2. **Hair-Dye Scalp Dermatitis Case Study** *(Dr. Hema A. G. et al.):* 46-year-old male with chronic scalp itching, scaling & redness after hair dye diagnosed as *Shiro-abhyanga Garavisha* and successfully managed with Ayurvedic *Garavisha Chikitsa*.
+  3. **Cosmetic Toxicity Review** *(Rukma C. K., Shanthi R. Nair):* Links modern cosmetic toxicity with classical *Garavisha Adhishthanas* (*Mukhalepa, Abhyanga Visha*) and targeted *Agadas*.
+  4. **Contemporary Significance of Garavisha** *(Dr. Jyothi Sajayan, Dr. Anusree Mohan):* Connects daily dietary/environmental toxin load with stroke, cardiac disease, cancer, and dermatoses.
+  5. **Preclinical *Agada* Studies:** *Dooshivishari Agada* and *Bilwadi Agada* show **hepatoprotective, antioxidant, mast-cell stabilizing, anti-allergic, and immunomodulatory** effects.
 
 ---
 

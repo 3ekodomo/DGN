@@ -14,12 +14,17 @@
 ---
 
 ## 2. Vaidya Sadvritta, Charaka Oath & Hippocratic Oath
+* **वैद्ये गुणचतुष्टयम् (*च. सू. ९/६*):**
+  > **श्रुते पर्यवदातत्वं बहुशो दृष्टकर्मता ।**
+  > **दाक्ष्यं शौचमिति ज्ञेयं वैद्ये गुणचतुष्टयम् ॥**
+  * *Meaning:* Mastery of scriptures (*श्रुत*), extensive practical experience (*दृष्टकर्मता*), dexterity/skill (*दाक्ष्य*), and purity/cleanliness (*शौच*) are the four cardinal qualities of a good physician.
 * **प्राणाभिसर वैद्य (*च. सू. ९/२६*):**
   > **विद्या वितर्को विज्ञानं स्मृतिस्तत्परता क्रिया ।**
   > **यस्यैते षड्गुणास्तस्य न साध्यमतिवर्तते ॥**
   * *Qualities of an ideal physician:* Vidya (knowledge), Vitarka (reasoning), Vijnana (science), Smriti (memory), Tatparata (promptness), Kriya (clinical skill), plus *मैत्री, कारुण्य, प्रीति, उपेक्षा* (*चतुर्विध वैद्यवृत्ति* — *च. सू. ९/२६*).
 * **Charaka Oath (*च. वि. ८/१३*):** Physician must observe celibacy, wear clean clothes, speak truth, never harm any living being, treat patients with full devotion without greed, never reveal household secrets (*नातिप्रकाश्यम्*), and never treat enemies of the king or unrighteous persons.
-* **Hippocratic Oath:** Ancient Greek ethical code — *"Primum non nocere"* (First, do no harm), patient confidentiality, no euthanasia, no illegal abortion.
+* **Hippocratic Oath:** Ancient Greek ethical code — *"Primum non nocere"* (First, do no harm), patient confidentiality, no euthanasia, no illegal abortion. Modified by the **World Medical Association (WMA)** in **Sept 1948** as the **Declaration of Geneva** (amended at **Sydney, 1968**).
+* **Historical Context:** Medical Council of India (MCI) was established in **1934** (MCI Act 1956, amended 1964/1993/1999/2002).
 
 ---
 
@@ -48,15 +53,17 @@
 
 ## 5. Consent, Professional Secrecy & Privileged Communication
 
-### A. Consent (Sec. 87–92 IPC)
+### A. Consent (Sec. 87–92 IPC / Sec. 13 Indian Contract Act)
 > **"Voluntary agreement, compliance, or permission"** *(Mar 2026 RS-7 MCQ!)*.
 * **Types:**
   1. **Implied Consent:** Patient enters clinic and extends arm for pulse/BP check.
   2. **Expressed Consent:** Oral or **Written Informed Consent** (mandatory for surgery, invasive procedures, anaesthesia, MLC examination).
+  3. **Blanket Consent:** Pre-printed general form signed blindly — **legally NOT valid consent**.
+  * *Related concepts:* **Therapeutic privilege** (withholding distressing info temporarily if disclosure would harm patient); **Euthanasia** (*Active/Passive, Voluntary/Involuntary*).
 * **Rules of Valid Consent:** Free, voluntary, informed (risks, benefits, alternatives explained in patient's language). Age: **≥12 years** for general physical exam (Sec. 90 IPC); **≥18 years** for surgery/invasive procedures/research.
 
 ### B. Professional Secrecy & Privileged Communication
-* **Professional Secrecy:** An implied ethical & legal contract that a doctor will **not disclose** anything learned about a patient during consultation, even after the patient's death.
+* **Professional Secrecy:** An implied ethical & legal contract that a doctor will **not disclose** anything learned about a patient during consultation, even after the patient's death. **In a Court of Law, nothing is secret** (full disclosure required if ordered). For a **convict**, health details are revealed to the **jailor/superintendent**.
 * **Privileged Communication (Exceptions to Secrecy):** Disclosure made **bona fide** by a doctor to a **proper authority** who has a legal/moral duty to receive it:
   1. Notifiable infectious diseases (Cholera, Plague, HIV to partner if patient refuses).
   2. Suspected homicidal/suicidal poisoning or crime (to Police).

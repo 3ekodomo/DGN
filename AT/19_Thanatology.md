@@ -16,14 +16,16 @@
 
 ### A. Definition of Death
 * **Somatic (Clinical) Death:** Complete and irreversible cessation of **circulation, respiration, and brain function**.
-* **Molecular (Cellular) Death:** Death of individual cells/tissues due to anoxia (brain dies in 3–5 min; cornea 6 hrs; muscles 2–3 hrs).
+* **Molecular (Cellular) Death:** Death of individual cells/tissues due to anoxia: **Nervous tissue (5 min)** → **Liver (15 min)** → **Heart (45 min)** → **Kidney (1 hr)** → **Muscles (3 hrs)** → **Cornea & Blood (6 hrs)**.
 * **Brainstem Death:** Irreversible loss of all brainstem functions (apnoea test positive, absent brainstem reflexes) — legal basis for **organ transplantation (THOTA)**.
 * **Suspended Animation (Apparent Death):** Temporary cessation/minimal reduction of vital signs (e.g., drowning, electrocution, hypothermia, barbiturate/opioid coma — **RS-7 MCQ!**).
+* **Sudden Death:** Death not preceded by any manifestation or occurring within **24 hours**; natural causes: **CVS (45–50%)**, **RS (15–30%)**, **CNS (10–20%)**, **Abdominal (10–15%)**.
 
-### B. Modes of Death (Bichat's Tripod of Life)
-1. **Coma:** Failure of **Brain / CNS** (head injury, stroke, opium/alcohol, uraemia).
-2. **Syncope:** Failure of **Heart / Circulation** (haemorrhage, MI, shock, cardiac poisons).
-3. **Asphyxia:** Failure of **Lungs / Respiration** (hanging, drowning, CO, snakebite).
+### B. Modes of Death (Bichat's Tripod of Life & Gordon's 4 Modes)
+1. **Coma:** Failure of **Brain / CNS** — **left heart chamber full**.
+2. **Syncope:** Failure of **Heart / Circulation** — **both heart chambers empty** (haemorrhage, vagal inhibition, anaemia, asthenia).
+3. **Asphyxia:** Failure of **Lungs / Respiration** — **right heart chambers full**.
+* **Gordon's 4 Modes (Anoxias):** (1) **Anoxic**, (2) **Anaemic**, (3) **Stagnant**, (4) **Histotoxic** anoxia.
 
 ---
 
@@ -35,7 +37,7 @@
 3. Cessation of circulation (**Magnus test** [ligature on finger], **Icard's test** [fluorescein], **Diaphanous test**, flat ECG).
 
 ### B. Early Changes (3–24 Hours)
-1. **Ocular Changes:** Loss of corneal reflex, **Kevorkian sign** (segmentation of retinal vessels — "trucking"), **Tache noire** (reddish-brown triangle on sclera if eyes remain open).
+1. **Ocular Changes:** Intraocular pressure drops (normal 14–25 mmHg → **3 mmHg at 1 hr** → **0 mmHg at 2 hrs**); loss of corneal reflex; **Kevorkian sign** (segmented "rail-road" retinal vessels, 1–2 hrs); pale optic disc (2–3 hrs); **Tache noire** (reddish-brown triangle on sclera); vitreous humour **$\uparrow K^+$ & ascorbic acid, $\downarrow$ glucose & $Na^+$**.
 2. **Algor Mortis (Cooling of Body):** Body cools at ~**0.5–1°C/hour** until ambient temperature; used to estimate **Time Since Death (TSD)** (*Formula: $\frac{37 - \text{Rectal Temp}}{0.8}$*). *Post-mortem caloricity:* Heat stroke, tetanus, strychnine, septicaemia.
 3. **Livor Mortis (Post-Mortem Staining / Hypostasis):**
    * Gravitational settling of blood in dependent capillaries.
@@ -43,9 +45,10 @@
    * *Colour variations:* Normal (**bluish-purple**), **$CO$ / Cyanide** (**cherry-red**), **Phosphorus/Nitrites** (**chocolate-brown**).
    * *MLI:* Estimates **TSD**, indicates **position of body** (whether body was moved after death), and **cause of death** (poisoning).
 4. **Rigor Mortis (Cadaveric Rigidity — 5-Mark SAQ!):**
-   * **Mechanism:** Post-mortem depletion of **ATP** causes irreversible cross-linking of **actin and myosin** filaments.
+   * **Mechanism:** Post-mortem depletion of **ATP** causes irreversible cross-linking of **actin and myosin** filaments (contraction starts when **ATP <85%**, complete fusion **<15%**; absent in foetus **<7 months**).
+   * **Modifiers:** *Immediate* in tetanus, strychnine, insulin, gas gangrene; *delayed* in paralysis & haemorrhage; **heat favours, cold delays**.
    * **Timeline (Rule of 12):** Appears in **1–2 hrs** (eyelids → jaw → neck → limbs: **proximodistal**), fully developed in **12 hrs**, persists for **12 hrs**, disappears in **12 hrs** (total ~36 hrs in India).
-   * *Differentiation from Cadaveric Spasm:* **Cadaveric spasm** is **instantaneous stiffening** of a group of muscles at the moment of violent death (e.g., suicide weapon/weeds clutched tightly in hand; cannot be simulated!).
+   * *Differential Diagnosis:* Cold stiffening, **Heat stiffening** (>65°C, **pugilistic posture**), Putrefactive stiffening, and **Cadaveric spasm** (instantaneous stiffening at moment of violent death; cannot be simulated!).
 
 ### C. Late Changes (Decomposition & Preservation — **10-Mark LAQ in Mar & Sep 2026 RS-7!**)
 1. **Putrefaction (Decomposition):**

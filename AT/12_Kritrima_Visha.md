@@ -124,15 +124,25 @@ flowchart TD
     KV --> OX["Oxalic Acid<br/>IV Calcium Gluconate (Specific Antidote)"]
 ```
 
-### Post-Mortem Hallmarks in Kritrima Visha
+### Post-Mortem Hallmarks & Bedside Clues in Kritrima Visha
 | Poison | Key Post-Mortem Appearance |
 | :--- | :--- |
-| **$H_2SO_4$** | **Black/brown charring** of lips & gastric mucosa; stomach perforation ("blotting paper" softness) |
-| **$HNO_3$** | **Yellow staining** of tissues (Xanthoproteic reaction) |
-| **Carbolic Acid** | **White leathery** gastric mucosa; phenolic smell; dark green urine |
-| **$CO$ / Cyanide** | **Cherry-red** PM lividity ($CO$); **bright-red** blood & **bitter almond** odour (Cyanide) |
-| **Yellow Phosphorus** | **Acute yellow atrophy of liver**, garlic odour, luminous GI contents |
+| **$H_2SO_4$ / $HCl$** | **Gray / Black** charring from altered blood; large irregular gastric perforations & acute peritonitis ($H_2SO_4$) |
+| **$HNO_3$** | **Brown / Yellow** staining of tissues (Xanthoproteic reaction) |
+| **Carbolic Acid** | **Greyish-white** hardened, shrunken gastric mucosa; phenolic smell; dark green urine |
+| **Oxalic Acid / Alkalis** | Oxalic: **gray/black** (blood); Caustic alkalis: **greyish-white** (liquefaction necrosis) |
+| **$CO$ / $CO_2$ / Cyanide** | **Cherry-red** ($CO$); **Deep blue** ($CO_2$); **Bright red/pink** & **bitter almond** odour (Cyanide) |
+| **Phosphorus / Copper** | **Dark brown/yellow** PM staining; acute yellow atrophy of liver & garlic odour (Phosphorus) |
+| **$H_2S$ / Nitrites / Opiates** | **Bluish-green** ($H_2S$, rotten egg); **Chocolate-brown** (Nitrites/aniline/chlorates — MetHb); **Black** (Opiates) |
 | **OPC** | **Kerosene/garlic smell**, pulmonary oedema, froth at mouth/nostrils |
+
+### High-Yield Bedside Clues (Odour, Froth, BP & Arrhythmias)
+| Clinical Sign | Associated Poisons |
+| :--- | :--- |
+| **Odour** | **Cyanide** (Bitter almond) · **Cannabis** (Burnt rope) · **Aluminium phosphide** (Fishy) · **OPC / Arsenic** (Kerosene/garlic) · **$H_2S$** (Rotten egg) · **Nitrobenzene** (Shoe polish) |
+| **Froth** | Cocaine, Opioids, Organophosphates, Barbiturates |
+| **Blood Pressure** | **Hypertension:** Amphetamines, Cocaine · **Hypotension:** Sedatives, Hypnotics, Dehydration |
+| **Cardiac Arrhythmias** | Beta-blockers, Organophosphates, Theophylline, Barbiturates |
 
 ### Organophosphorus (OPC) — 3 Clinical Syndromes & Atropinization (10-Mark Booster)
 1. **Acute Cholinergic Crisis (<24 hrs):** DUMBBELLS + fasciculations → **Atropine + Pralidoxime (PAM)**.
