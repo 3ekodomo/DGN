@@ -222,6 +222,17 @@ Because **पञ्च महाभूत** combine in varying proportions, **�
 
 ---
 
+### Additional Classical Shlokas & Exceptions (from DG Notebook)
+* **विपाक लक्षण (*शिवदास सेन*, *सु. सू. ४०/१०*):**
+  > **अवस्थापाकापेक्षया विशिष्टः पाको विपाकः ।**
+  * *Meaning:* *Vipaka* is the specific final transformation (*निष्ठा पाक*) distinct from *Avasthapaka*.
+* **द्विविध विपाक (*सुश्रुत संहिता, सूत्रस्थान ४०/१०–१२*):**
+  > **आगमस्त्वाह — द्विविध एव पाको मधुरः, कटुकश्च; तयोर्मधुराख्यो गुरुः, कटुकाख्यो लघुरिति ।**
+  * *Meaning:* Sushruta accepts only **2 *Vipakas***: *Madhura (Guru — Prithvi+Ap, Chirapaki)* and *Katuka (Laghu — Agni+Vayu+Akasha, Achirapaki)*, rejecting *Amla Vipaka* as a manifestation of *Vidagdhavastha* of *Pitta*.
+* **High-Yield Exceptions to *Prayashah* Rule (*च. सू. २६/५७–५८*):** *Vrihi* (*Madhura* → ***Amla***) · *Sauvarchala* (*Lavana* → ***Katu***) · *Dadima* (*Amla* → ***Madhura***) · *Patola* (*Tikta* → ***Madhura***) · *Pippali* (*Katu* → ***Madhura***) · *Kulattha* (*Kashaya* → ***Amla***).
+
+---
+
 ## PYQ Summary & Recently Asked Points (2014–2026)
 * **Exam Frequency:** 86 total appearances — **LAQ (10M):** 8 | **SAQ (5M):** 44 | **Short Answer (3M):** 28 | **MCQ (1M):** 6
 * **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**

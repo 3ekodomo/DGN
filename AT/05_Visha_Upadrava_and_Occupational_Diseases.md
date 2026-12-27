@@ -103,7 +103,7 @@ flowchart TD
 ### Classical Shlokas
 * **विषार्तानां षोडश उपद्रवाः (16 Complications of Visha — *अष्टाङ्ग संग्रह, उत्तरस्थान ४७/२*):**
   > **ज्वरकासवमिश्वासहिध्मातृष्णातिमूर्च्छनम् ।**
-  > **विशो भेदोऽतिकाठिन्यमानाहो बस्तिमुर्ध्दरूक् ॥**
+  > **विड्भेदोऽतिकाठिन्यमानाहो बस्तिमूर्धरुक् ॥**
   > **श्वयथुः पूतिदंशत्वं रक्तस्रावो विषानिलः ।**
   > **इति षोडश निर्दिष्टाः विषार्तानामुपद्रवाः ॥**
   * *Meaning:* The 16 complications of poisoning are fever (*ज्वर*), cough (*कास*), vomiting (*वमि*), dyspnoea (*श्वास*), hiccup (*हिध्मा*), thirst (*तृष्णा*), fainting (*मूर्च्छा*), diarrhoea (*विड्भेद*), constipation (*अतिकाठिन्य*), abdominal distention (*आनाह*), bladder pain (*बस्तिरुक्*), headache (*मूर्धरुक्*), oedema (*श्वयथु*), gangrenous bite (*पूतिदंश*), bleeding (*रक्तस्राव*), and *Vishanila* (*Vata* vitiation by poison).

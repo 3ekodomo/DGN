@@ -1,7 +1,8 @@
 ### **भूम्यामलकी (Bhumyamalaki)**
 
 > **Syllabus:** Topic 24 (2.1) | **Priority:** MK
-> *"भूधात्री वातकृत्तिक्ता कषाया मधुरा हिमा। पिपासाकासपित्तास्रकफकण्डूक्षतापहा॥"* — भावप्रकाश निघण्टु (गुडूच्यादि वर्ग)
+> *"भूधात्री वातकृत्तिक्ता कषाया मधुरा हिमा।*
+> *पिपासाकासपित्तास्रकफकण्डूक्षतापहा॥"* — भावप्रकाश निघण्टु (गुडूच्यादि वर्ग)
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Phyllanthus niruri* L. (syn. *Phyllanthus amarus* Schumach. & Thonn., *Phyllanthus fraternus* G.L.Webster)

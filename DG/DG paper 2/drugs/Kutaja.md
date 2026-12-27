@@ -1,7 +1,8 @@
 ### **कुटज (Kutaja)**
 
 > **Syllabus:** Topic 24 (2.1) | **Priority:** MK
-> *"कुटजः कटुको ग्राही दीपनो वातरक्तजित्। कफपित्तास्रतृड्दाहकुष्ठार्शोऽतीसारनुत्॥"* — भावप्रकाश निघण्टु, गुडूच्यादि वर्ग
+> *"कुटजः कटुको ग्राही दीपनो वातरक्तजित्।*
+> *कफपित्तास्रतृड्दाहकुष्ठार्शोऽतीसारनुत्॥"* — भावप्रकाश निघण्टु, गुडूच्यादि वर्ग
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Holarrhena pubescens* Wall. ex G.Don (Syn. *Holarrhena antidysenterica* (Roth) Wall. ex A.DC.)

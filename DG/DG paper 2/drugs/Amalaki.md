@@ -1,7 +1,8 @@
 ### **आमलकी (Amalaki)**
 
 > **Syllabus:** Topic 24 (2.1) | **Priority:** MK
-> *"आमलकी वयस्था च वृष्या धात्रीफलं तथा। ... हन्ति वातं तदम्लत्वात् पित्तं माधुर्यशैत्यतः। कफं रूक्षकषायत्वात् फलं धात्र्यास्त्रिदोषजित्॥"* — भावप्रकाश निघण्टु (हरीतक्यादि वर्ग)
+> *"आमलकी वयस्था च वृष्या धात्रीफलं तथा। ... हन्ति वातं तदम्लत्वात् पित्तं माधुर्यशैत्यतः।*
+> *कफं रूक्षकषायत्वात् फलं धात्र्यास्त्रिदोषजित्॥"* — भावप्रकाश निघण्टु (हरीतक्यादि वर्ग)
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Emblica officinalis* Gaertn. (syn. *Phyllanthus emblica* L.)
@@ -67,6 +68,14 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat pencil diagram of a feathery branchlet bearing small distichous linear-oblong leaves alongside a 6-ridged globose fruit and its transverse section showing 6-lobed stony endocarp.
+
+* **Classical *Agrya* & *Amayika Prayoga* Shlokas (from DG Notebook):**
+  * *अग्र्य कर्म (*च.सू. २५/४०*):* **आमलकं वयःस्थापनानाम् ।** *(Best anti-aging/rejuvenative drug).*
+  * *प्रमेह (*च.चि. ६/२६*):* **...हरिद्रां पिबेद्रसेनामलकीफलानाम् ।** *(Nishamalaki in Prameha).*
+  * *ज्वर (*च.चि. ३/२३०*):* **रसमामलकानां वा घृतभृष्टं ज्वरापहम् ।**
+  * *पाण्डु (*सु.उ. ४४/२७*):* **धात्रीफलं वा मधुनाऽवलिह्यात् ।**
+  * *रक्तपित्त (*च.चि. ४/५७–५८*):* **विरेचनं प्रयुञ्जीत प्रभूतमधुशर्करम् । रसः प्रशस्यते तेषां रक्तपित्ते विशेषतः ॥**
+  * *वातरक्त (*सु.चि. ५/१०*):* **आमलकहरिद्राकषायं मधुमधुरं पाययेत् ।**
 
 #### **10. PYQ Summary & Recently Asked Points**
 * **Exam Frequency (2014–2026):** 24 total appearances — **LAQ (10M):** 4 | **SAQ (5M):** 15 | **Short Answer (3M):** 3 | **MCQ (1M):** 2

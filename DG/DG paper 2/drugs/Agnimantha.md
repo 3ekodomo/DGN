@@ -1,7 +1,8 @@
 ### **अग्निमन्थ (Agnimantha)**
 
 > **Syllabus:** Topic 24 (2.1) | **Priority:** MK
-> *"अग्निमन्थः श्वयथुनुद् वीर्योष्णः कफवातहृत्। पाण्डुनुत् कटुकस्तिक्तस्तुवरो मधुरोऽग्निदः॥"* — भावप्रकाश निघण्टु, गुडूच्यादि वर्ग
+> *"अग्निमन्थः श्वयथुनुद् वीर्योष्णः कफवातहृत्।*
+> *पाण्डुनुत् कटुकस्तिक्तस्तुवरो मधुरोऽग्निदः॥"* — भावप्रकाश निघण्टु, गुडूच्यादि वर्ग
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Premna integrifolia* L. (Syn. *Premna obtusifolia* R.Br., *Premna serratifolia* L. — *Brihat Agnimantha*); *Clerodendrum phlomidis* L.f. (*Laghu Agnimantha* / official substitute)

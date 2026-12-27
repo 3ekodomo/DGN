@@ -1,7 +1,8 @@
 ### **अश्वगन्धा (Ashwagandha)**
 
 > **Syllabus:** Topic 24 (2.1) | **Priority:** MK
-> *"अश्वगन्धाऽनिलश्लेष्मश्वित्रशोथक्षयापहा। बल्या रसायनी तिक्ता कषायोष्णाऽतिशुक्रला॥"* — भावप्रकाश निघण्टु (गुडूच्यादि वर्ग)
+> *"अश्वगन्धाऽनिलश्लेष्मश्वित्रशोथक्षयापहा।*
+> *बल्या रसायनी तिक्ता कषायोष्णाऽतिशुक्रला॥"* — भावप्रकाश निघण्टु (गुडूच्यादि वर्ग)
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Withania somnifera* (L.) Dunal
@@ -64,6 +65,16 @@
 * Withanolides exhibit neuroprotective, anti-inflammatory (NF-κB inhibition), and thyroid-modulating effects (supporting subclinical hypothyroidism).
 
 #### **9. Quick Exam & Diagram Tips**
+* **Classical *Amayika Prayoga* Shlokas (from DG Notebook):**
+  * *रसायन (*अ.हृ.उ. ३९/१५८*):*
+    > **पीताऽश्वगन्धा पयसाऽर्धमासं घृतेन तैलेन सुखाम्बुना वा ।**
+    > **कृशस्य पुष्टिं वपुषो विधत्ते बालस्य सस्यस्य यथा सुवृष्टिः ॥**
+  * *निद्रानाश (*वङ्गसेन*):*
+    > **चूर्णं हयगन्धायाः सितया सहितञ्च सर्पिषा लीढम् ।**
+    > **विदधाति नष्टनिद्रे निद्रामाशु सिद्धिदम् ॥**
+  * *गर्भधारण (*भा.प्र.चि. ७०/२६*):*
+    > **क्वाथेन हयगन्धायाः साधितं सघृतं पयः ।**
+    > **ऋतुस्नाताऽबला पीत्वा गर्भं धत्ते न संशयः ॥**
 * Draw an ovate leaf alongside the characteristic fruit enclosed in an inflated, lantern-like persistent calyx, and a transverse section of the cylindrical root showing radial xylem rays.
 
 #### **10. PYQ Summary & Recently Asked Points**

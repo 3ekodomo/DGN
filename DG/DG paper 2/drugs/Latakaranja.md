@@ -1,7 +1,8 @@
 ### **लताकरञ्ज (Latakaranja)**
 
 > **Syllabus:** Topic 24 (2.1) | **Priority:** MK
-> *"कुबेराक्षी कटुस्तिक्ता चोष्णा कफकफार्तिनुत्। श्वयथुव्रणगुल्मार्शोहृद्रोगविषनाशिनी॥"* — भावप्रकाश निघण्टु, गुडूच्यादि वर्ग
+> *"कुबेराक्षी कटुस्तिक्ता चोष्णा कफकफार्तिनुत्।*
+> *श्वयथुव्रणगुल्मार्शोहृद्रोगविषनाशिनी॥"* — भावप्रकाश निघण्टु, गुडूच्यादि वर्ग
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Caesalpinia bonduc* (L.) Roxb. (Syn. *Caesalpinia crista* L. / *Guilandina bonduc* L.)

@@ -1,7 +1,8 @@
 ### **शाल्मली / मोचरस (Shalmali / Mocharasa)**
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 > **Classical Reference (Bhavaprakasha Nighantu, Vatadi Varga):**
-> *शाल्मली शीतला स्वाद्वी रसे पाके रसायनी । श्लेष्मला पित्तवातास्रहारिणी रक्तपित्तजित् ॥*
+> *शाल्मली शीतला स्वाद्वी रसे पाके रसायनी ।*
+> *श्लेष्मला पित्तवातास्रहारिणी रक्तपित्तजित् ॥*
 > *मोचरसो हिमो ग्राही स्निग्धो वृष्यः कषायकः ।*
 
 #### **1. Botanical Identity & Classification**

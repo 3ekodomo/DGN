@@ -324,6 +324,18 @@
 
 ---
 
+### Additional Classical Shlokas: Panchabhautika Basis of Drug Action (from DG Notebook)
+* **भूताग्नि एवं धात्वग्नि पाक (*चरक संहिता, चिकित्सास्थान १५/१३–१५*):**
+  > **भौमाप्याग्नेयवायव्याः पञ्चोष्माणः सनाभसाः ।**
+  > **पञ्चाहारगुणान्स्वान्स्वान्पार्थिवादीन्पचन्ति हि ॥** *(च. चि. १५/१३)*
+  > **यथा स्वं च पुष्णन्ति देहे द्रव्यगुणाः पृथक् ।**
+  > **पार्थिवाः पार्थिवानेव शेषाः शेषांश्च कृत्स्नशः ॥** *(च. चि. १५/१४)*
+  > **सप्तभिर्देहधातारो धातवो द्विविधं पुनः ।**
+  > **यथा स्वमग्निभिः पाकं यान्ति किट्टप्रसादवत् ॥** *(च. चि. १५/१५)*
+  * *Meaning:* The five *Bhutagnis* digest their respective *Panchabhautika* components of food/drugs to nourish corresponding bodily *Bhutas*; thereafter, the seven *Dhatvagnis* transform them into *Prasada* (nutritive essence) and *Kitta* (waste).
+
+---
+
 ## PYQ Summary & Recently Asked Points (2014–2026)
 * **Exam Frequency:** 260 total appearances — **LAQ (10M):** 26 | **SAQ (5M):** 117 | **Short Answer (3M):** 108 | **MCQ (1M):** 9
 * **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**

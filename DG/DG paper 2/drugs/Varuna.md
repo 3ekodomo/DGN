@@ -1,7 +1,8 @@
 ### **वरुण (Varuna)**
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 > **Classical Reference (Bhavaprakasha Nighantu, Vatadi Varga):**
-> *वरुणः पित्तलो भेदी श्लेष्मकृच्छ्राश्ममारुतान् । निहन्ति गुल्मवातास्रकृमींश्चोष्णोऽग्निदीपनः ॥*
+> *वरुणः पित्तलो भेदी श्लेष्मकृच्छ्राश्ममारुतान् ।*
+> *निहन्ति गुल्मवातास्रकृमींश्चोष्णोऽग्निदीपनः ॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Crateva religiosa* G.Forst. (Syn. *Crateva nurvala* Buch.-Ham.)

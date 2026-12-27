@@ -1,7 +1,8 @@
 ### **विडङ्ग (Vidanga)**
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 > **Classical Reference (Bhavaprakasha Nighantu, Haritakyadi Varga):**
-> *विडङ्गं कटु तीक्ष्णोष्णं रूक्षं वह्निकरं लघु । शूलाध्मानोदरश्लेष्मकृमिवातविबन्धनुत् ॥*
+> *विडङ्गं कटु तीक्ष्णोष्णं रूक्षं वह्निकरं लघु ।*
+> *शूलाध्मानोदरश्लेष्मकृमिवातविबन्धनुत् ॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Embelia ribes* Burm.f.

@@ -2,7 +2,8 @@
 
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 
-> *सैरेयः कुष्ठवातास्रकफकण्डूविषापहः। तिक्तोष्णो मधुरश्चापि दन्तशूलविनाशनः॥* (भावप्रकाश निघण्टु, पुष्प वर्ग / धन्वन्तरि निघण्टु)
+> *सैरेयः कुष्ठवातास्रकफकण्डूविषापहः।*
+> *तिक्तोष्णो मधुरश्चापि दन्तशूलविनाशनः॥* (भावप्रकाश निघण्टु, पुष्प वर्ग / धन्वन्तरि निघण्टु)
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Barleria prionitis* L. *(Yellow-flowered / Pita Saireyaka — most widely accepted)*

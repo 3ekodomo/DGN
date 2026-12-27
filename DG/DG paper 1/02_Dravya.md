@@ -214,6 +214,20 @@ Divided into **६ रस स्कन्ध** (Taste-based drug groups):
 
 ---
 
+### Additional Classical Shlokas (from DG Notebook)
+* **पाञ्चभौतिकत्व (*अष्टाङ्ग हृदय, सूत्रस्थान ९/१–२*):**
+  > **पञ्चभूतात्मकं तत्तु क्षमामधिष्ठाय जायते ।**
+  > **अम्बुयोन्यग्निपवननभसां समवायतः ।**
+  > **तन्निर्वृत्तिर्विशेषश्च, व्यपदेशस्तु भूयसा ॥**
+  * *Meaning:* All *Karya Dravyas* are composed of the five *Mahabhutas*, with *Prithvi* as substratum (*अधिष्ठान*), *Jala* as *Yoni* (binding medium), and naming based on the predominant *Bhuta* (*व्यपदेशस्तु भूयसा*).
+* **द्रव्य का युक्तियुक्त प्रयोग (*चरक संहिता, सूत्रस्थान १/१२६*):**
+  > **योगादपि विषं तीक्ष्णं उत्तमं भेषजं भवेत् ।**
+  > **भेषजं चापि दुर्युक्तं तीक्ष्णं सम्पद्यते विषम् ॥**
+  * *Meaning:* Even a potent poison becomes the best medicine when used with *Yukti*, whereas an improperly administered medicine acts like poison.
+* **आहार vs औषध द्रव्य (Chakrapani):** *Ahara Dravya* is **Rasa-pradhana** (nourishes *Rasa-Raktadi Dhatus*, e.g., *Yava, Godhuma*), whereas *Aushadha Dravya* is **Virya-pradhana** (e.g., *Pippali, Shunthi*).
+
+---
+
 ## PYQ Summary & Recently Asked Points (2014–2026)
 * **Exam Frequency:** 316 total appearances — **LAQ (10M):** 18 | **SAQ (5M):** 140 | **Short Answer (3M):** 139 | **MCQ (1M):** 19
 * **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**

@@ -207,5 +207,16 @@ The Ayurvedic **रस–गुण–वीर्य–विपाक–प्�
 
 ---
 
+### Additional Classical References (from DG Notebook)
+* **रस–गुण सम्बन्ध (*चरक संहिता, सूत्रस्थान २६/३६*):**
+  > **गुणा गुणाश्रया नोक्तास्तस्माद्रसगुणान् भिषक् ।**
+  > **विद्याद्रव्यगुणान्...॥**
+  * *Meaning:* A *Guna* cannot reside in another *Guna*; qualities ascribed to a *Rasa* actually belong to the *Dravya* itself.
+* **वीर्यस्य रसविपाकजयनम् (*अरुणदत्त, अ. हृ. सू. ९/२१*):**
+  > **वीर्यं हि रसविपाकौ विजयते ।**
+  * *Meaning:* *Virya* overpowers *Rasa* and *Vipaka* (e.g., *Tikta–Kashaya* drugs with *Shita Virya* act as *Pittahara* despite *Katu Vipaka*).
+
+---
+
 ## PYQ Summary & Recently Asked Points (2014–2026)
 * **Exam Frequency:** 1 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 1 | **Short Answer (3M):** 0 | **MCQ (1M):** 0

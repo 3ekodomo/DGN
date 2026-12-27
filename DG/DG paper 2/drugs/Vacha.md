@@ -1,7 +1,8 @@
 ### **वचा (Vacha)**
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 > **Classical Reference (Bhavaprakasha Nighantu, Haritakyadi Varga):**
-> *वचोग्रगन्धा कटुका तिक्तोष्णा वान्तिवह्निकृत् । विबन्धाध्मानशूलघ्नी शकृन्मूत्रविशोधनी ॥*
+> *वचोग्रगन्धा कटुका तिक्तोष्णा वान्तिवह्निकृत् ।*
+> *विबन्धाध्मानशूलघ्नी शकृन्मूत्रविशोधनी ॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Acorus calamus* L.

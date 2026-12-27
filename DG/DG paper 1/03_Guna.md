@@ -322,6 +322,16 @@ According to **सुश्रुत संहिता (सूत्रस्�
 
 ---
 
+### Additional Classical Shlokas (from DG Notebook)
+* **पित्त एवं कफ शमन गुण (*चरक संहिता, सूत्रस्थान १/६०–६१*):**
+  > **सस्नेहमुष्णं तीक्ष्णं च द्रवमम्लं सरं कटु ।**
+  > **विपरीतगुणैः पित्तं द्रव्यैराशु प्रशाम्यति ॥** *(च. सू. १/६०)*
+  > **गुरुशीतमृदुस्निग्धमधुरस्थिरपिच्छिलाः ।**
+  > **श्लेष्मणः प्रशमं यान्ति विपरीतगुणैर्गुणाः ॥** *(च. सू. १/६१)*
+  * *Meaning:* *Pitta* (unctuous, hot, sharp, liquid, sour, mobile, pungent) and *Kapha* (heavy, cold, soft, unctuous, sweet, stable, slimy) are quickly pacified by substances possessing opposite *Gunas*.
+
+---
+
 ## PYQ Summary & Recently Asked Points (2014–2026)
 * **Exam Frequency:** 274 total appearances — **LAQ (10M):** 30 | **SAQ (5M):** 89 | **Short Answer (3M):** 137 | **MCQ (1M):** 18
 * **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**

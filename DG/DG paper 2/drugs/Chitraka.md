@@ -1,7 +1,8 @@
 ### **चित्रक (Chitraka)**
 
 > **Syllabus:** Topic 24 (2.1) | **Priority:** MK
-> *"चित्रकः कटुकः पाके वह्निकृत् पाचनो लघुः। रूक्षोष्णो ग्रहणीकुष्ठशोथार्शकृमिकासानुत्॥"* — भावप्रकाश निघण्टु (हरीतक्यादि वर्ग)
+> *"चित्रकः कटुकः पाके वह्निकृत् पाचनो लघुः।*
+> *रूक्षोष्णो ग्रहणीकुष्ठशोथार्शकृमिकासानुत्॥"* — भावप्रकाश निघण्टु (हरीतक्यादि वर्ग)
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Plumbago zeylanica* L. (*Shweta Chitraka*); *Plumbago indica* L. / *P. rosea* (*Rakta Chitraka*)

@@ -1,7 +1,8 @@
 ### **शङ्खपुष्पी (Shankhapushpi)**
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 > **Classical Reference (Bhavaprakasha Nighantu, Guduchyadi Varga):**
-> *शङ्खपुष्पी सरा मेध्या वृष्या मानसरोगहृत् । रसायनी कषायोष्णा स्मृतिकान्तिबलाग्निदा ॥*
+> *शङ्खपुष्पी सरा मेध्या वृष्या मानसरोगहृत् ।*
+> *रसायनी कषायोष्णा स्मृतिकान्तिबलाग्निदा ॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Convolvulus prostratus* Forssk. (Syn. *Convolvulus pluricaulis* Choisy)

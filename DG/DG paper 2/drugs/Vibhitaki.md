@@ -1,7 +1,8 @@
 ### **विभीतकी (Vibhitaki)**
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 > **Classical Reference (Bhavaprakasha Nighantu, Haritakyadi Varga):**
-> *विभीतकं स्वादुपाकं कषायं कफपित्तनुत् । उष्णवीर्यं हिमस्पर्शं भेदनं कासनाशनम् ॥*
+> *विभीतकं स्वादुपाकं कषायं कफपित्तनुत् ।*
+> *उष्णवीर्यं हिमस्पर्शं भेदनं कासनाशनम् ॥*
 > *रूक्षं नेत्रहितं केश्यं कृमिवैस्वर्यनाशनम् ।*
 
 #### **1. Botanical Identity & Classification**

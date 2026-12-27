@@ -15,7 +15,8 @@
 
 **वृक्षायुर्वेद** (literally *"Ayurveda for Trees"*) is a dedicated Sanskrit treatise by **सुरपाल** that applies **पञ्चमहाभूत** and **त्रिदोष** principles to soil science, seed treatment, plant nutrition, pathology, and horticulture. Ancient Indian tradition revered tree planting as equal to raising ten sons:
 
-> **दशकूपसमा वापी दशवापीसमो ह्रदः। दशह्रदसमः पुत्रो दशपुत्रसमो द्रुमः॥** *(मत्स्य पुराण / वृक्षायुर्वेद परम्परा)*
+> **दशकूपसमा वापी दशवापीसमो ह्रदः।**
+> **दशह्रदसमः पुत्रो दशपुत्रसमो द्रुमः॥** *(मत्स्य पुराण / वृक्षायुर्वेद परम्परा)*
 
 ### A. भूमि निरूपण (Soil Classification)
 Soil (**भूमि**) is classified according to **देश**, color, taste (**षड्रस**), and **त्रिदोष** dominance:

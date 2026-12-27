@@ -203,6 +203,16 @@ Modern pharmacology deciphers **प्रभाव** (**अचिन्त्य
 
 ---
 
+### Additional Classical Shlokas (from DG Notebook)
+* **समान एवं विचित्र प्रत्यारब्ध (*अष्टाङ्ग हृदय, सूत्रस्थान ९/२७–२८*):**
+  > **इति सामान्यतः कर्म द्रव्यादीनां पुनश्च तत् ।**
+  > **विचित्रप्रत्यारब्धद्रव्यभेदेन शिष्यते ॥**
+  > **स्वादुर्गुरुश्च गोधूमो वातजित्वातकृद्यवः ।**
+  > **उष्णा मत्स्याः पयः शीतं कटुः सिंहो न शूकरः ॥**
+  * *Meaning:* In *Samana Pratyayarabdha*, *Rasa–Guna–Virya–Vipaka* align with *Panchabhautika* composition (*Godhuma, Payas*); in *Vichitra Pratyayarabdha*, they deviate (*Yava* is sweet/heavy yet *Vatakara*; *Amalaki* is sour yet *Shita Virya*; *Guduchi/Arka* are bitter yet *Ushna Virya*).
+
+---
+
 ## PYQ Summary & Recently Asked Points (2014–2026)
 * **Exam Frequency:** 47 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 25 | **Short Answer (3M):** 17 | **MCQ (1M):** 4
 * **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**

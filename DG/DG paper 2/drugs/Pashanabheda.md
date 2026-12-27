@@ -2,7 +2,8 @@
 
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 
-> *पाषाणभेदो हिमस्तिक्तः कषायो बस्तिशोधनः। भेदनो हन्ति शूलाश्मकृच्छ्रगुल्मज्वरव्रणान्॥* (भावप्रकाश निघण्टु, हरीतक्यादि वर्ग)
+> *पाषाणभेदो हिमस्तिक्तः कषायो बस्तिशोधनः।*
+> *भेदनो हन्ति शूलाश्मकृच्छ्रगुल्मज्वरव्रणान्॥* (भावप्रकाश निघण्टु, हरीतक्यादि वर्ग)
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Bergenia ciliata* (Haw.) Sternb. (syn. *Bergenia ligulata* (Wall.) Engl., *Saxifraga ligulata* Wall.)

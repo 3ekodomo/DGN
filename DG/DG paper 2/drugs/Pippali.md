@@ -2,7 +2,8 @@
 
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 
-> *पिप्पली दीपनी वृष्या स्वादुपाका रसायनी। अनुष्णा कफवातघ्नी लघुः स्निग्धा च शस्यते॥* (भावप्रकाश निघण्टु, हरीतक्यादि वर्ग)
+> *पिप्पली दीपनी वृष्या स्वादुपाका रसायनी।*
+> *अनुष्णा कफवातघ्नी लघुः स्निग्धा च शस्यते॥* (भावप्रकाश निघण्टु, हरीतक्यादि वर्ग)
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Piper longum* L.
@@ -82,6 +83,10 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * **Pencil Diagram:** Draw a **cordate-ovate lower leaf** and **stem-clasping (amplexicaul) upper leaf** with 5–7 basal nerves, alongside a **cylindrical composite fruiting spike (sorosis)** showing spirally arranged minute fruitlets.
+
+* **Classical *Nirukti* & *Agrya* (from DG Notebook):**
+  * *निरुक्ति:* **पिपर्ति पालयति पुरुषं पूरयति च क्षीणान् धातूनिति ।** *(Replenishes depleted Dhatus and acts as Rasayana).*
+  * *अग्र्य कर्म:* **पिप्पलीमूलं दीपनीयपाचनीयानाहप्रशमनानाम् ।** *(Root is foremost appetizer, digestant, and carminative).*
 
 #### **10. PYQ Summary & Recently Asked Points**
 * **Exam Frequency (2014–2026):** 30 total appearances — **LAQ (10M):** 2 | **SAQ (5M):** 9 | **Short Answer (3M):** 16 | **MCQ (1M):** 3

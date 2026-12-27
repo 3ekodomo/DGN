@@ -1,7 +1,9 @@
 ### **मदनफल (Madanphala)**
 
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
-> **श्लोक (भावप्रकाश निघण्टु):** *मदनो मधुरस्तिक्तो वीर्योष्णो लेखनो लघुः। वान्तिकृद्विद्रधिहरः प्रतिश्यायव्रणान्तकृत्॥*
+> **श्लोक (भावप्रकाश निघण्टु):**
+> *मदनो मधुरस्तिक्तो वीर्योष्णो लेखनो लघुः।*
+> *वान्तिकृद्विद्रधिहरः प्रतिश्यायव्रणान्तकृत्॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Catunaregam spinosa* (Thunb.) Tirveng. (Syn. *Randia dumetorum* (Retz.) Poir., *Xeromphis spinosa* (Thunb.) Keay)

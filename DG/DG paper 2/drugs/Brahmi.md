@@ -1,7 +1,8 @@
 ### **ब्राह्मी (Brahmi)**
 
 > **Syllabus:** Topic 24 (2.1) | **Priority:** MK
-> *"ब्राह्मी हिमा सरा तिक्ता लघुर्मेध्या च शीतला। कषाया मधुरा स्वादुपाकायुष्या रसायनी॥"* — भावप्रकाश निघण्टु (गुडूच्यादि वर्ग)
+> *"ब्राह्मी हिमा सरा तिक्ता लघुर्मेध्या च शीतला।*
+> *कषाया मधुरा स्वादुपाकायुष्या रसायनी॥"* — भावप्रकाश निघण्टु (गुडूच्यादि वर्ग)
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Bacopa monnieri* (L.) Wettst. (syn. *Herpestis monniera* (L.) Kunth)
@@ -65,6 +66,14 @@
 * Exhibits potent anxiolytic, antidepressant, and neuroprotective effects against beta-amyloid toxicity in Alzheimer's models.
 
 #### **9. Quick Exam & Diagram Tips**
+* **Classical *Shlokas* & *Agrya Karma* (from DG Notebook):**
+  * *कैयदेव निघण्टु (ओषधिवर्ग ७२२–७२३):*
+    > **ब्राह्मी शीता सरा तिक्ता कषाया मधुरा लघुः ।**
+    > **मेध्या स्वर्या स्वादुपाका हृद्यायुष्या रसायनी ॥**
+  * *अग्र्य कर्म (*अ.हृ.उ. ४०*):* **व्यपस्मृतिं ब्राह्मी ।** *(Best for loss of memory).*
+  * *अपस्मार (*च.चि. १०/२५*):*
+    > **ब्राह्मीरसवचाकुष्ठशङ्खपुष्पीभिरेव च ।**
+    > **पुराणं घृतमुन्मादलक्ष्म्यपस्मारपापनुत् ॥**
 * Draw a prostrate creeping stem rooting at nodes with opposite, sessile, spatulate/obovate fleshy leaves and solitary axillary bell-shaped flowers; clearly distinguish from *Mandukaparni* (*Centella asiatica*) which has reniform leaves.
 
 #### **10. PYQ Summary & Recently Asked Points**

@@ -219,6 +219,22 @@ Normally, **मधुर-तिक्त-कषाय** Rasas are **शीत �
 
 ---
 
+### Additional Classical Shlokas & Exam Points (from DG Notebook)
+* **वीर्य स्वरूप (*शिवदास सेन, द्र. गु. सं. १/८*):**
+  > **वीर्यं शक्तिः सा च पृथिव्यादीनां भूतानां यः सारभागस्तदतिशयरूपा बोध्या ।**
+  * *Meaning:* *Virya* is the supreme potency representing the concentrated essence (*सारभाग*) of the five *Mahabhutas*.
+* **अष्टविध वीर्य (*अष्टाङ्ग संग्रह, सूत्रस्थान १७*):**
+  > **गुर्वाद्या वीर्यमुच्यन्ते शक्तिमन्तोऽन्यथा गुणाः ।**
+  > **परसामर्थ्यहीनत्वाद् गुणाश्चावेतरे गुणाः ॥**
+  * *Meaning:* Among the 20 *Gurvadi Gunas*, the 8 most potent (*Guru, Laghu, Snigdha, Ruksha, Tikshna, Manda, Shita, Ushna*) are termed *Virya*.
+* **अष्ट वीर्य कारणानि (*अष्टाङ्ग हृदय, सूत्रस्थान ९/१४–१६* — 5-Mark SAQ!):**
+  > **गुर्वादिष्वेव वीर्याख्या तेनान्वर्थेति वर्ण्यते ।**
+  > **समग्रगुणसारेषु शक्त्युत्कर्षविवर्तिषु ॥**
+  > **व्यवहाराय मुख्यत्वाद् बहुग्रहणादपि ।**
+  * *4 Reasons:* (1) **समग्रगुणसारता** (stable against *Jatharagni*), (2) **शक्त्युत्कर्षता** (superior potency), (3) **व्यवहाराय मुख्यत्व** (primary in clinical usage), (4) **बहुग्रहणत्व** (abundant & mentioned prior to *Rasa*).
+
+---
+
 ## PYQ Summary & Recently Asked Points (2014–2026)
 * **Exam Frequency:** 113 total appearances — **LAQ (10M):** 2 | **SAQ (5M):** 55 | **Short Answer (3M):** 46 | **MCQ (1M):** 10
 * **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**

@@ -218,6 +218,23 @@ Unlike आहार, **औषध सेवनक्रम** does **not** follow 
 
 ---
 
+### Additional Classical Shlokas & Exam Points (from DG Notebook)
+* **रस पाञ्चभौतिकत्व (*अष्टाङ्ग हृदय, सूत्रस्थान १०/१*):**
+  > **क्ष्माम्भोऽग्निक्ष्माम्बुतेजःखवाय्वग्न्यनिलगोऽनिलैः ।**
+  > **द्वयोल्बणैः क्रमाद्भूतैर्मधुरादिरसोद्भवः ॥**
+  * *Meaning:* The six *Rasas* arise sequentially from pairs of predominant *Mahabhutas* (*Madhura*: *Prithvi+Ap*; *Amla*: *Prithvi+Agni*; *Lavana*: *Ap+Agni*; *Katu*: *Vayu+Agni*; *Tikta*: *Vayu+Akasha*; *Kashaya*: *Vayu+Prithvi*).
+* **रस एवं अनुरस भेद (*चरक संहिता, सूत्रस्थान २६*):**
+  > **व्यक्तः शुष्कस्य चादौ च रसो द्रव्यस्य लक्ष्यते ।**
+  > **विपर्ययेणानुरसो रसो नास्तीह सप्तमः ॥**
+  * *Meaning:* Primary *Rasa* is perceived immediately, distinctly, and persists even in the dry state; *Anurasa* is obscure, perceived later, and unstable. Hence there is **no seventh *Rasa***.
+* **रस–गुण सम्बन्ध (*चरक संहिता, सूत्रस्थान २६/३६*):**
+  > **गुणा गुणाश्रया नोक्तास्तस्माद्रसगुणान् भिषक् ।**
+  > **विद्याद्रव्यगुणान्...॥**
+  * *Meaning:* Since a *Guna* cannot reside inside another *Guna*, qualities attributed to a *Rasa* actually belong to the *Dravya* itself.
+* **षड्रस तारतमता (*चरक संहिता, सूत्रस्थान २६/५३–५६* — High-Yield MCQ!):** Best (*Uttama*) *Rasa* for **रूक्ष** = *Kashaya* · **स्निग्ध** = *Madhura* · **उष्ण** = *Lavana* · **शीत** = *Kashaya* · **गुरु** = *Madhura* · **लघु** = *Tikta*.
+
+---
+
 ## PYQ Summary & Recently Asked Points (2014–2026)
 * **Exam Frequency:** 249 total appearances — **LAQ (10M):** 18 | **SAQ (5M):** 100 | **Short Answer (3M):** 119 | **MCQ (1M):** 12
 * **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**

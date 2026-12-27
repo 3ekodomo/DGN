@@ -1,7 +1,8 @@
 ### **तालीशपत्र (Talisapatra)**
 > **Syllabus:** Topic 25 (2.2) | **Priority:** NK
 > **Classical Reference (Bhavaprakasha Nighantu, Karpuradi Varga):**
-> *तालीशं लघु तीक्ष्णोष्णं श्वासकासकफानिलान् । निहन्त्यरुचिगुल्मामवह्निमान्द्यक्षयामयान् ॥*
+> *तालीशं लघु तीक्ष्णोष्णं श्वासकासकफानिलान् ।*
+> *निहन्त्यरुचिगुल्मामवह्निमान्द्यक्षयामयान् ॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Abies webbiana* Lindl. (Syn. *Abies spectabilis* (D.Don) Mirb.) *(Note: Taxus wallichiana Zucc. is also used in trade)*

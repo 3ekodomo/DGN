@@ -2,7 +2,8 @@
 
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 
-> *रास्ना वातहरा श्रेष्ठा सन्धिशूलविनाशिनी। तिक्ता गुरुश्चोष्णवीर्या शोथकासामवातनुत्॥* (भावप्रकाश निघण्टु, हरीतक्यादि वर्ग)
+> *रास्ना वातहरा श्रेष्ठा सन्धिशूलविनाशिनी।*
+> *तिक्ता गुरुश्चोष्णवीर्या शोथकासामवातनुत्॥* (भावप्रकाश निघण्टु, हरीतक्यादि वर्ग)
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Pluchea lanceolata* (DC.) Oliv. & Hiern *(Accepted API/North Indian source; South Indian source: Alpinia galanga (L.) Willd.)*

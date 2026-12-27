@@ -1,7 +1,8 @@
 ### **तुलसी (Tulasi)**
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 > **Classical Reference (Bhavaprakasha Nighantu, Pushpa Varga):**
-> *तुलसी कटुका तिक्ता हृद्योष्णा दाहपित्तकृत् । दीपनी कुष्ठकृच्छ्रास्रपार्श्वरुक्कफवातजित् ॥*
+> *तुलसी कटुका तिक्ता हृद्योष्णा दाहपित्तकृत् ।*
+> *दीपनी कुष्ठकृच्छ्रास्रपार्श्वरुक्कफवातजित् ॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Ocimum tenuiflorum* L. (Syn. *Ocimum sanctum* L.)
@@ -79,6 +80,8 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat labeled pencil diagram of a quadrangular stem bearing opposite serrate ovate leaves and a terminal verticillaster spike (*Manjari*) with whorled flowers.
+
+* **Classical *Nirukti* (from DG Notebook):** **तोलयति प्रतिष्ठते, ओषधिषु प्रतिष्ठितेत्यर्थः ।** *(Most revered/eminent among medicinal herbs).*
 
 #### **10. PYQ Summary & Recently Asked Points**
 * **Exam Frequency (2014–2026):** 15 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 7 | **Short Answer (3M):** 5 | **MCQ (1M):** 2

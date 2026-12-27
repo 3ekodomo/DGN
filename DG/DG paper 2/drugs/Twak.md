@@ -1,7 +1,8 @@
 ### **त्वक् (Twak)**
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 > **Classical Reference (Bhavaprakasha Nighantu, Karpuradi Varga):**
-> *त्वचं लघूष्णं कटुकं मधुरं तिक्तकं मतम् । वातपित्तकफध्वंसि कण्ठशुद्धिकरं परम् ॥*
+> *त्वचं लघूष्णं कटुकं मधुरं तिक्तकं मतम् ।*
+> *वातपित्तकफध्वंसि कण्ठशुद्धिकरं परम् ॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Cinnamomum verum* J.Presl (Syn. *Cinnamomum zeylanicum* Blume)

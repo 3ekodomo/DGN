@@ -1,7 +1,8 @@
 ### **कर्कटशृङ्गी (Karkatashringi)**
 
 > **Syllabus:** Topic 24 (2.1) | **Priority:** MK
-> *"शृङ्गी कषाया तिक्तोष्णा कफवातज्वरापहा। श्वासकासवमिच्छर्दिहिक्कातीसारनाशिनी॥"* — भावप्रकाश निघण्टु, हरीतक्यादि वर्ग
+> *"शृङ्गी कषाया तिक्तोष्णा कफवातज्वरापहा।*
+> *श्वासकासवमिच्छर्दिहिक्कातीसारनाशिनी॥"* — भावप्रकाश निघण्टु, हरीतक्यादि वर्ग
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Pistacia integerrima* J.L. Stewart ex Brandis (Syn. *Pistacia chinensis* subsp. *integerrima*)

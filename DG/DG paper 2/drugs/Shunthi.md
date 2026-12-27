@@ -1,7 +1,8 @@
 ### **शुण्ठी / आर्द्रक (Shunthi / Ardraka)**
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 > **Classical Reference (Bhavaprakasha Nighantu, Haritakyadi Varga):**
-> *शुण्ठी रुच्यामवातघ्नी पाचनी कटुका लघुः । स्निग्धोष्णा मधुरा पाके कफवातविबन्धनुत् ॥*
+> *शुण्ठी रुच्यामवातघ्नी पाचनी कटुका लघुः ।*
+> *स्निग्धोष्णा मधुरा पाके कफवातविबन्धनुत् ॥*
 > *विश्वभेषजमुद्दिष्टं सर्वत्रामयनाशनम् ।*
 
 #### **1. Botanical Identity & Classification**
@@ -82,6 +83,8 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat pencil sketch of the sympodially branched palmate rhizome (*Shunthi/Ardraka*) with nodes/internodes, along with a leafy pseudostem and basal flower spike.
+
+* **Classical *Nirukti* (from DG Notebook):** **शुण्ठति शोषयति कफमामञ्चेति, स्वयमेव शुष्कत्वात् शुण्ठीति प्रसिद्धा ।** *(Dries up Kapha and Ama).*
 
 #### **10. PYQ Summary & Recently Asked Points**
 * **Exam Frequency (2014–2026):** 6 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 3 | **Short Answer (3M):** 2 | **MCQ (1M):** 1

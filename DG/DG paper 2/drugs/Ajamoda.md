@@ -1,7 +1,8 @@
 ### **अजमोदा (Ajamoda)**
 
 > **Syllabus:** Topic 24 (2.1) | **Priority:** DK
-> *"अजमोदा कटुस्तीक्ष्णा दीपनी कफवातनुत्। उष्णा विदाहिनी हृद्या वृष्या बलकरी लघुः॥"* — भावप्रकाश निघण्टु, हरीतक्यादि वर्ग
+> *"अजमोदा कटुस्तीक्ष्णा दीपनी कफवातनुत्।*
+> *उष्णा विदाहिनी हृद्या वृष्या बलकरी लघुः॥"* — भावप्रकाश निघण्टु, हरीतक्यादि वर्ग
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Apium graveolens* L. (or *Trachyspermum roxburghianum* (DC.) Craib, commonly used in Indian market as *Ajamoda*)

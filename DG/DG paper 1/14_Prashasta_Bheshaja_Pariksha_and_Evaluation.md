@@ -162,6 +162,20 @@ Measures **pharmacological potency** on living biological systems when chemical 
 
 ---
 
+### Additional Classical Shlokas (from DG Notebook)
+* **युक्तियुक्त विष–भेषज (*चरक संहिता, सूत्रस्थान १/१२६*):**
+  > **योगादपि विषं तीक्ष्णं उत्तमं भेषजं भवेत् ।**
+  > **भेषजं चापि दुर्युक्तं तीक्ष्णं सम्पद्यते विषम् ॥**
+  * *Meaning:* Even a potent poison becomes the best medicine when administered with *Yukti*, while an improperly used medicine turns into a poison.
+* **औषध परीक्षा एवं मात्रा निर्णय (*अष्टाङ्ग संग्रह, सूत्रस्थान २३/४*):**
+  > **ततश्चैवमालोचयेत् ।**
+  > **कस्यायमौषधस्य व्याधिरातुरो वा योग्यः ।**
+  > **कियतो वा ।**
+  > **दोषानुरूपो हि भैषज्यवीर्यप्रमाणविकल्पो व्याधिव्याधितबलापेक्षो भवति ॥**
+  * *Meaning:* Evaluate which drug and dose fit the disease and patient, since potency and dosage depend on *Dosha*, *Vyadhibala*, and *Vyadhitabala*.
+
+---
+
 ## PYQ Summary & Recently Asked Points (2014–2026)
 * **Exam Frequency:** 19 total appearances — **LAQ (10M):** 0 | **SAQ (5M):** 7 | **Short Answer (3M):** 12 | **MCQ (1M):** 0
 * **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**

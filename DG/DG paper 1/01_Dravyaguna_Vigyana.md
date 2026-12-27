@@ -234,6 +234,21 @@ To ensure **सम्पत्** (optimal potency), classical texts prescribe st
 
 ---
 
+### Additional Classical Shlokas (from DG Notebook)
+* **आयुर्वेद एवं द्रव्यगुण सम्बन्ध (*चरक संहिता, सूत्रस्थान ३०/२३*):**
+  > **तदायुर्वेदयतीत्यायुर्वेदः, कथमिति चेत्... यतश्चायुष्याण्यनायुष्याणि च द्रव्यगुणकर्माणि वेदयत्यतोऽप्यायुर्वेदः ।**
+  * *Meaning:* Ayurveda imparts knowledge of life (*Ayu*) through the thorough study of *Ayushyani* (life-promoting) and *Anayushyani* (life-harming) *Dravyas*, their *Gunas*, and *Karmas*.
+* **द्रव्यगुण शास्त्र लक्षण:**
+  > **द्रव्याणां गुणकर्माणि प्रयोगाः विविधास्तथा ।**
+  > **सर्वशो यत्र वर्ण्यन्ते शास्त्रं द्रव्यगुणं हि तत् ॥**
+  * *Meaning:* The science that thoroughly describes the properties (*Guna*), actions (*Karma*), and therapeutic applications (*Prayoga*) of all *Dravyas* is *Dravyaguna Shastra*.
+* **कर्म लक्षण (*चरक संहिता, सूत्रस्थान १/५२*):**
+  > **संयोगे च विभागे च कारणं द्रव्यमाश्रितम् ।**
+  > **कर्तव्यस्य क्रिया कर्म, कर्म नान्यदपेक्षते ॥**
+  * *Meaning:* *Karma* resides in *Dravya*, causes *Samyoga* (conjunction) and *Vibhaga* (disjunction), and depends on nothing else once initiated.
+
+---
+
 ## PYQ Summary & Recently Asked Points (2014–2026)
 * **Exam Frequency:** 32 total appearances — **LAQ (10M):** 3 | **SAQ (5M):** 2 | **Short Answer (3M):** 25 | **MCQ (1M):** 2
 * **Recently Asked (2025–2026 / NCISM RS-7 & RS-5/6):**

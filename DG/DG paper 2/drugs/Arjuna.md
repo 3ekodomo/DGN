@@ -1,7 +1,8 @@
 ### **अर्जुन (Arjuna)**
 
 > **Syllabus:** Topic 24 (2.1) | **Priority:** MK
-> *"ककुभः शीतलो हृद्यः क्षतक्षयविषास्रजित्। मेदोमेहव्रणान् हन्ति तुवरः कफपित्तहृत्॥"* — भावप्रकाश निघण्टु (वटादि वर्ग)
+> *"ककुभः शीतलो हृद्यः क्षतक्षयविषास्रजित्।*
+> *मेदोमेहव्रणान् हन्ति तुवरः कफपित्तहृत्॥"* — भावप्रकाश निघण्टु (वटादि वर्ग)
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Terminalia arjuna* (Roxb. ex DC.) Wight & Arn.
@@ -66,6 +67,14 @@
 * Demonstrates mild ACE-inhibitory and negative chronotropic/positive inotropic effects, supporting its classical *Hridya* status.
 
 #### **9. Quick Exam & Diagram Tips**
+* **Classical *Amayika Prayoga* Shlokas (from DG Notebook):**
+  * *भग्न (Fracture — भा.प्र.चि. ४८/२९):*
+    > **चूर्णं पुरेण संयोज्य घृतेनार्जुनलाक्षयोः ।**
+    > **भग्नः सन्धानमायाति लीढं क्षीरघृताशिना ॥**
+  * *व्यङ्ग (Pigmentation — अ.हृ.उ. ३२/१६):*
+    > **व्यङ्गेषु चार्जुनत्वग् वा मञ्जिष्ठा वा समाक्षिका ।**
+    > **लेपः सनवनीतो वा श्वेताश्वखुरजा मसी ॥**
+  * *निरुक्ति:* **अर्जयति प्रापयति हृद्यताम् ।** *(Bestows strength to the heart).*
 * Draw an elliptic-oblong leaf showing the 2 characteristic glands at the base of the lamina, alongside a 5-winged woody fruit (*Panchapaksha Phala*) and its star-shaped transverse section.
 
 #### **10. PYQ Summary & Recently Asked Points**

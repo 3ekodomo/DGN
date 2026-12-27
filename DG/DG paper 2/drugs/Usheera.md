@@ -1,7 +1,8 @@
 ### **उशीर (Usheera)**
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 > **Classical Reference (Bhavaprakasha Nighantu, Karpuradi Varga):**
-> *उशीरं पाचनं शीतं स्तम्भनं लघु तिक्तकम् । मधुरं ज्वरहृद्वान्तिमदनुत्कफपित्तहृत् ॥*
+> *उशीरं पाचनं शीतं स्तम्भनं लघु तिक्तकम् ।*
+> *मधुरं ज्वरहृद्वान्तिमदनुत्कफपित्तहृत् ॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Chrysopogon zizanioides* (L.) Roberty (Syn. *Vetiveria zizanioides* (L.) Nash)

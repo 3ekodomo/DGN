@@ -1,8 +1,10 @@
 ### **वत्सनाभ (Vatsanabha)**
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 > **Classical Reference (Bhavaprakasha Nighantu, Haritakyadi Varga / Dhatvadi):**
-> *विषं प्राणहरं प्रोक्तं व्यवायि च विकाशि च । आग्नेयं वातकफहृद्योगवाहि मदकारि च ॥*
-> *वत्सनाभोऽतिविषमः त्रिदोषशमनो लघुः । रसायनो बृंहणश्च वातश्लेष्मामयापहः ॥*
+> *विषं प्राणहरं प्रोक्तं व्यवायि च विकाशि च ।*
+> *आग्नेयं वातकफहृद्योगवाहि मदकारि च ॥*
+> *वत्सनाभोऽतिविषमः त्रिदोषशमनो लघुः ।*
+> *रसायनो बृंहणश्च वातश्लेष्मामयापहः ॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Aconitum ferox* Wall. ex Ser. / *Aconitum chasmanthum* Stapf ex Holmes

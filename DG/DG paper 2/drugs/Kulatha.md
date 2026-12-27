@@ -1,7 +1,9 @@
 ### **कुलत्थ (Kulatha)**
 
 > **Syllabus:** Topic 24 (2.1) | **Priority:** NK
-> **श्लोक (भावप्रकाश निघण्टु):** *कुलत्थः कटुकः पाके कषायोष्णो लघुः सरः। अश्मरीशुक्रदाहार्शःकासश्वासकफानिलान् हन्ति॥*
+> **श्लोक (भावप्रकाश निघण्टु):**
+> *कुलत्थः कटुकः पाके कषायोष्णो लघुः सरः।*
+> *अश्मरीशुक्रदाहार्शःकासश्वासकफानिलान् हन्ति॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Macrotyloma uniflorum* (Lam.) Verdc. (Syn. *Dolichos biflorus* auct. non L.)

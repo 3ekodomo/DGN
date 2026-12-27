@@ -1,7 +1,8 @@
 ### **शिग्रु (Shigru)**
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 > **Classical Reference (Bhavaprakasha Nighantu, Guduchyadi Varga):**
-> *शिग्रुः कटुः कटुः पाके तीक्ष्णोष्णो मधुरो लघुः । दीपनी रोचनस्तिक्तो हृद्यः पित्तास्रवर्धनः ॥*
+> *शिग्रुः कटुः कटुः पाके तीक्ष्णोष्णो मधुरो लघुः ।*
+> *दीपनी रोचनस्तिक्तो हृद्यः पित्तास्रवर्धनः ॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Moringa oleifera* Lam. (Syn. *Moringa pterygosperma* Gaertn.)

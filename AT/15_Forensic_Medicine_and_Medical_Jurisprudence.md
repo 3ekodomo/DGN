@@ -16,10 +16,12 @@
 * **Definition:** The application of medical and Ayurvedic knowledge to aid in the **administration of justice** and solve legal problems (e.g., autopsy, injury certification, age estimation, DNA, poisoning, sexual offences).
 * **Classical Definitions of *Vyavahara*:**
   * *Katyayana:*
-    > **विनानाऽर्थेऽवसन्देहे हरणं हार उच्यते । नाना सन्देहहरणाद् व्यवहार इति स्मृतः ॥**
+    > **विनानाऽर्थेऽवसन्देहे हरणं हार उच्यते ।**
+    > **नाना सन्देहहरणाद् व्यवहार इति स्मृतः ॥**
     * *Meaning:* Reaching a definite conclusion by removing mental confusion and doubt is *Vyavahara*.
   * *Shukraniti:*
-    > **स्वप्रजाधर्मसंस्थानं सदसत्प्रविचारतः । जायते चार्थसंसिद्धिर्व्यवहारस्त उच्येत सः ॥**
+    > **स्वप्रजाधर्मसंस्थानं सदसत्प्रविचारतः ।**
+    > **जायते चार्थसंसिद्धिर्व्यवहारस्तदुच्यते ॥**
     * *Meaning:* That by which truth and untruth are analyzed, faith in *Dharma* grows, and work succeeds is *Vyavahara*.
 * **Historical Context:** Described in *Arthashastra* (Kautilya), *Manusmriti*, *Yajnavalkya Smriti*, *Charaka*, and *Sushruta Samhita* (examination of dead bodies, *Vishadata Lakshana*, *Rajavaidya* duties).
 

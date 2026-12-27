@@ -2,7 +2,8 @@
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 > **Classical Reference (Bhavaprakasha Nighantu, Guduchyadi Varga):**
 > *त्रिवृता श्वेतवर्णा या सा तु सुखविरेचिनी ।*
-> *श्वेता त्रिवृत् रेचनी स्यात् स्वादुरूक्षा समीरजित् । कफपित्तज्वरश्लेष्मपित्तशोथोदरापहा ॥*
+> *श्वेता त्रिवृत् रेचनी स्यात् स्वादुरूक्षा समीरजित् ।*
+> *कफपित्तज्वरश्लेष्मपित्तशोथोदरापहा ॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Operculina turpethum* (L.) Silva Manso (Syn. *Ipomoea turpethum* R.Br.)

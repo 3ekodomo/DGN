@@ -70,7 +70,8 @@ A three-dimensional clinical classification complementing Rawlins–Thompson:
 ### A. औषध व्यापद् (Drug-Induced Complications — चरक & सुश्रुत)
 Classical texts emphasize that even a potent poison acts as nectar when used rationally, whereas an improperly administered medicine acts as poison:
 
-> **योगो विषमपि प्राज्ञैः कदाचित्स्यात्सुभेषजम्। भेषजं चापि दुर्युक्तं तीक्ष्णं सम्पद्यते विषम्॥** *(चरक संहिता सूत्रस्थान १/१२६)*
+> **योगो विषमपि प्राज्ञैः कदाचित्स्यात्सुभेषजम्।**
+> **भेषजं चापि दुर्युक्तं तीक्ष्णं सम्पद्यते विषम्॥** *(चरक संहिता सूत्रस्थान १/१२६)*
 
 Major factors causing **औषध व्यापद्** include:
 1. **अतिमात्रा (Improper / Excessive Dose):** Exceeding therapeutic **मात्रा** causes acute **विष** symptoms (e.g., **अतिसार, छर्दि, मूर्च्छा, दाह**).

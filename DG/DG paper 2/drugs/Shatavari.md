@@ -1,7 +1,8 @@
 ### **शतावरी (Shatavari)**
 > **Syllabus:** Topic 25 (2.2) | **Priority:** MK
 > **Classical Reference (Bhavaprakasha Nighantu, Guduchyadi Varga):**
-> *शतावरी गुरुः शीता तिक्ता स्वाद्वी रसायनी । मेधाग्निपुष्टिदा स्निग्धा नेत्र्या गुल्मातिसारजित् ॥*
+> *शतावरी गुरुः शीता तिक्ता स्वाद्वी रसायनी ।*
+> *मेधाग्निपुष्टिदा स्निग्धा नेत्र्या गुल्मातिसारजित् ॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Asparagus racemosus* Willd.
@@ -78,6 +79,8 @@
 
 #### **9. Quick Exam & Diagram Tips**
 * Draw a neat labeled pencil diagram showing a cluster of fusiform fasciculated tuberous roots (*Kanda*) and a stem branch with recurved spines and tufted needle-like cladodes.
+
+* **Classical *Nirukti* (from DG Notebook):** **शतकन्दैरावृता, अथवा शतमूली श्रेष्ठा च ।** *(Bearing numerous tuberous roots and foremost among medicines).*
 
 #### **10. PYQ Summary & Recently Asked Points**
 * **Exam Frequency (2014–2026):** 26 total appearances — **LAQ (10M):** 1 | **SAQ (5M):** 17 | **Short Answer (3M):** 8 | **MCQ (1M):** 0

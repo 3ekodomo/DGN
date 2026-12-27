@@ -1,7 +1,9 @@
 ### **लवङ्ग (Lavanga)**
 
 > **Syllabus:** Topic 24 (2.1) | **Priority:** MK
-> **श्लोक (भावप्रकाश निघण्टु):** *लवङ्गं कटुकं तिक्तं लघु नेत्रहितं हिमम्। दीपनं पाचनं रुच्यं कफपित्तास्रनाशनम्॥*
+> **श्लोक (भावप्रकाश निघण्टु):**
+> *लवङ्गं कटुकं तिक्तं लघु नेत्रहितं हिमम्।*
+> *दीपनं पाचनं रुच्यं कफपित्तास्रनाशनम्॥*
 
 #### **1. Botanical Identity & Classification**
 * **Botanical Name:** *Syzygium aromaticum* (L.) Merr. & L.M.Perry (Syn. *Eugenia caryophyllata* Thunb.)
