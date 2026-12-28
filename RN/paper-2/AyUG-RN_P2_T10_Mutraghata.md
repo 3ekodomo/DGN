@@ -29,8 +29,9 @@
 ## 3. Core Conceptual Notes (Mapped to Table 3 Learning Objectives)
 
 ### LO 1: Define **मूत्राघात** `[MK]`
-- **परिभाषा (डल्हण — सुश्रुत उत्तरतन्त्र ५८/३):**
+- **परिभाषा (श्लोक):**
   > मूत्रस्य आघातः मूत्ररोधः मूत्राघातः।
+  > — *डल्हण टीका, सुश्रुत संहिता उत्तरतन्त्र ५८/३*
   - **Exam Explanation:** Obstruction, retention, or suppression of urine (**मूत्र विघात / मूत्र रोध**) caused predominantly by **अपान वायु** vitiation, where **कृच्छ्र** (pain) is secondary or mild compared to **अवरोध / शोषण** (retention/anuria).
 
 ### LO 2: **मूत्र शोषण** vs. **मूत्र प्रतिहन्यते** Conditions `[MK]`
@@ -40,6 +41,11 @@
   - **वातकुण्डलिका, वाताष्ठीला, वातबस्ति, मूत्रातीत, मूत्रजठर, मूत्रोत्सङ्ग, मूत्रग्रन्थि, मूत्रशुक्र, विड्बिघात, बस्तिकुण्डल**.
 
 ### LO 3: **१२ Types of मूत्राघात** (*सुश्रुत उत्तर ५८ / माधव निदान ३१*) `[MK]`
+- **Classical Reference — वाताष्ठीला एवं मूत्रशुक्र (श्लोक):**
+  > शकृन्मार्गस्य बस्तेश्च वायुरन्तरमाश्रितः।
+  > अष्ठीलावद्घनां ग्रन्थिं करोत्यचलमुन्नतम्॥ (वाताष्ठीला)
+  > ... तदा भस्मोदकप्रतीकाशं मूत्रं प्रवर्तते॥ (मूत्रशुक्र)
+  > — *सुश्रुत संहिता, उत्तरतन्त्र ५८/५–१८*
 1. **वातकुण्डलिका:** **वात** moves in circular eddies inside **बस्ति** → **कुण्डलीभूत** painful, scanty, drop-by-drop urination.
 2. **वाताष्ठीला:** **वात** lodges between **बस्ति** and **गुद**, forming a **dense, elevated, fixed stony swelling (अष्ठीलावत् घन उन्नत ग्रन्थि)** obstructing **मूत्र-पुरीष** (*Correlates with **Prostatomegaly / BPH***).
 3. **वातबस्ति:** Due to **मूत्र वेगधारण**, **वात** closes **बस्तिमुख** → complete urinary retention + **बस्ति शूल**.

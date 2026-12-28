@@ -36,6 +36,11 @@
   - **Exam Explanation:** Diseases are broadly **साध्य** (Curable — **सुखसाध्य** & **कृच्छ्रसाध्य**) and **असाध्य** (Incurable — **याप्य** & **प्रत्याख्येय**).
 
 #### 1. **सुखसाध्य (Easily Curable)**
+- **Classical Reference (श्लोक):**
+  > हेतवः पूर्वरूपाणि रूपाण्यल्पानि यस्य च।
+  > न च तुल्यगुणो दूष्यो न दोषः प्रकृतिर्न च॥
+  > एकदोषानुगो नव्यो मार्ग एकः स सुखसाध्यः॥
+  > — *चरक संहिता, सूत्रस्थान १०/११–१३*
 - **निदान-पूर्वरूप-रूप:** Mild/few causes, indistinct/mild symptoms.
 - **दोष-दूष्य-देश-ऋतु-प्रकृति:** **अतुल्य** (dissimilar, e.g., **वातज** रोग in **ग्रीष्म**).
 - **रोगमार्ग & दोष:** **एकदोषज**, **एक रोगमार्ग** (**कोष्ठ**), **नव** (acute/recent), **निरुपद्रव** (no complications).
@@ -47,11 +52,18 @@
 - **विशेष अवस्था:** **गर्भिणी, वृद्ध, बाल** (pregnant, elderly, children); **द्विदोषज / द्विपथ** (2 दोष or 2 रोगमार्ग); **शस्त्र-क्षार-अग्नि साध्य**; **चिरकारी** (chronic) but **निरुपद्रव** or mild **उपद्रव**.
 
 #### 3. **याप्य (Palliable / Controllable, Not Completely Curable)**
-- **परिभाषा:** Maintained/relieved only as long as **पथ्य** and **औषध** continue (*शेषत्वादायुषो याप्यमसाध्यं पथ्यसेवया* — *चरक सूत्र १०/१८*); relapses immediately upon stopping treatment.
+- **Classical Reference (श्लोक):**
+  > शेषत्वादायुषो याप्यमसाध्यं पथ्यसेवया।
+  > — *चरक संहिता, सूत्रस्थान १०/१८*
+- **परिभाषा:** Maintained/relieved only as long as **पथ्य** and **औषध** continue; relapses immediately upon stopping treatment.
 - **लक्षण:** **गम्भीर धातुगत** (**मज्जा-शुक्र**), **प्रबल हेतु**, **द्वि-त्रि दोषज**, **अल्प शेष आयु**.
 - *Examples:* **प्रमेह (Type 2 DM), तमक श्वास (Bronchial Asthma), आमवात (RA), कुष्ठ**.
 
 #### 4. **प्रत्याख्येय / अनुपक्रम (Incurable / Rejectable)**
+- **Classical Reference (श्लोक):**
+  > सर्वमार्गानुसारित्वान्मर्मस्थत्वाच्च संश्रयात्।
+  > ... अरिष्टलक्षणं यत्र स प्रत्याख्येय उच्यते॥
+  > — *चरक संहिता, सूत्रस्थान १०/१९–२०*
 - **लक्षण (चरक सूत्र १०/१९–२०):**
   - Involves **सर्व मार्ग (all 3 रोगमार्ग)** *(Exact RS-7 MCQ!)*, **मर्माश्रित** (vital organs), **सर्वलिङ्ग पूर्ण**, **उत्सुकता-अरति-प्रमोह** (severe restlessness/delirium), **अरिष्ट लक्षण** present, **इन्द्रिय नाश**, **क्षीणाग्नि-बल-मांस**.
   - Physician should **not** falsely promise cure (**प्रत्याख्येय**).

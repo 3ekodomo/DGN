@@ -40,10 +40,14 @@
 - **Two Types (स्वाभाविक vs. आभ्यासिक / युक्तिज):** Corresponds to **Innate** and **Acquired** immunity. *(Exact RS-7 MCQ!)*
 
 ### LO 2: **त्रिविध बल**, **बलवृद्धिकर भाव** & **शरीरवृद्धिकर भाव** `[MK]`
-- **त्रिविध बल (चरक सूत्रस्थान ११/३६):**
-  1. **सहज बल (Innate/Constitutional Strength):** Present from birth due to **प्रकृति** of **शुक्र-शोणित**.
-  2. **कालज बल (Seasonal/Age-related Strength):** Varies with **ऋतु** (highest in **हेमन्त-शिशिर**, lowest in **ग्रीष्म-वर्षा**) and **वय** (highest in **मध्यम वय**).
-  3. **युक्तिकृत बल (Acquired Strength):** Gained through **आहार** (घृत, क्षीर), **चेष्टा/व्यायाम**, and **रसायन/वाजीकरण** yoga.
+- **Classical Reference (श्लोक):**
+  > त्रिविधं बलमिति— सहजं, कालजं, युक्तिकृतं च।
+  > सहजं यच्छरीरसत्त्वयोः प्राकृतम्, कालकृतमृतुविभागजं वयःकृतं च, युक्तिकृतं पुनस्तद्यदाहारचेष्टायोगजम्॥
+  > — *चरक संहिता, सूत्रस्थान ११/३६*
+  - **Word-to-Word Meaning & Exam Explanation:**
+    - **सहज बल (Innate/Constitutional Strength):** Natural strength of body & mind present from birth.
+    - **कालज बल (Seasonal/Age-related Strength):** Strength varying with season (**हेमन्त-शिशिर** highest) and age (**मध्यम वय** highest).
+    - **युक्तिकृत बल (Acquired Strength):** Strength gained through wholesome diet, exercise, and **रसायन**.
 - **बलवृद्धिकर भाव (१३ Factors — चरक शारीर ६/१३):** **बलवत्पुरुष देशे/काले जन्म, सुखश्च कालयोगः, बीजक्षेत्रगुणसम्पत्, आहारसम्पत्, शरीरसम्पत्, सात्म्यसम्पत्, सत्त्वसम्पत्, स्वभावसंसिद्धि, यौवन, कर्म, संहर्ष**.
 - **शरीरवृद्धिकर भाव (४ Factors — चरक शारीर ६/१२):** **कालयोग, स्वभावसंसिद्धि, आहारसौष्ठव, अविघात**.
 
@@ -61,13 +65,20 @@
   - Also **ओकसात्म्य** (habituation to initially unwholesome substances by gradual use), **देशसात्म्य, ऋतुसात्म्य, व्याधिसात्म्य (उपशय)**.
 
 ### LO 5: **द्विविध** and **चतुर्विध ओजस्** `[MK]`
-- **परिभाषा:** Essence (**सार**) of all **सप्त धातु**; seat of **प्राण** and **बल**.
+- **Classical Reference (श्लोक):**
+  > तत्र रसादीनां शुक्रान्तानां धातूनां यत् परं तेजस्तत् खल्वोजस्तदेव बलमित्युच्यते।
+  > — *सुश्रुत संहिता, सूत्रस्थान १५/१९*
+  - **Exam Explanation:** **ओजस्** is the supreme essence (**परं तेजः**) of all seven **धातु** from **रस** to **शुक्र**, and is synonymous with **बल** (vitality/immunity).
 - **द्विविध ओजस् (चक्रपाणि — चरक सूत्र १७/७४):**
   1. **पर ओजस्:** Quantity = **अष्ट बिन्दु** (8 drops); Site = **हृदय**; even slight loss causes **सद्योमरण** (immediate death).
   2. **अपर ओजस् (श्लैष्मिक ओजस्):** Quantity = **अर्ध अञ्जलि**; circulates in **धमनी** throughout body; its derangement (**विस्रंस, व्यापद्, क्षय**) causes chronic diseases.
 - **चतुर्विध ओजस् (आयुर्वेद व्याख्या):** **रसज, धातुसारज, बलरूप, प्राणायतनरूप** (or **अपर ओजस्** manifestations).
 
 ### LO 6: **दोषपाक लक्षण** (Maturation of Doshas) `[MK]`
+- **Classical Reference (श्लोक):**
+  > लघुत्वमुत्साहो दोषमलानां प्रवर्तनम्।
+  > क्षुत्पिपासाप्रवृत्तिश्च दोषपाकस्य लक्षणम्॥
+  > — *आयुर्वेद संग्रह / चिकित्सा ग्रन्थ*
 - **परिभाषा:** Digestion/maturation of **आम** and **प्रकुपित दोष** by **जठराग्नि** and **भेषज**, restoring **निराम** state (**आरोग्य लक्षण**).
 - **Features:** **लघुता** (lightness), **उत्साह** (enthusiasm), **दोष-मल अनुलोमन** (normal excretion), **क्षुत्-पिपासा प्रवृत्ति** (return of appetite), **ज्वर-शूल उपशम** (subsidence of fever/pain). *(Beneficial stage, unlike **धातुपाक** which is harmful!)*
 

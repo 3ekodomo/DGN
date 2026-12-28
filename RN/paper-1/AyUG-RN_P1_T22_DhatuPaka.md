@@ -35,15 +35,26 @@
 ## 3. Core Conceptual Notes (Mapped to Table 3 Learning Objectives)
 
 ### A. **धातुपाक** (Tissue Catabolism / Necrosis) `[MK]`
-- **परिभाषा:** When **प्रकुपित दोष** and **उष्मा** (pathological heat/inflammation) are not pacified during **दोषपाक**, they begin digesting/destroying the body's own **धातु** (tissues), leading to **धातुक्षय** and **ओजःक्षय**.
-- **Features of धातुपाक (लक्षण):**
-  - **निद्रानाश** (insomnia), **हृदि स्तम्भ** (precordial stiffness/heaviness), **विष्टम्भ** (constipation/distension), **गौरव** (heaviness), **अरुचि** (anorexia), **अरति** (restlessness), **बलहानि** (profound weakness/loss of strength), **क्षय**. *(Exact RS-7 MCQ!)*
+- **Classical Reference (श्लोक):**
+  > निद्रानाशो हृदि स्तम्भो विष्टम्भो गौरवमरुचिः।
+  > अरतिर्बलहानिश्च धातूनां पाकलक्षणम्॥
+  > — *भेल / भावप्रकाश / चिकित्सा ग्रन्थ*
+  - **Word-to-Word Meaning & Exam Explanation:**
+    - When **प्रकुपित दोष** and **ऊष्मा** are not pacified during **दोषपाक**, they digest/destroy the body's own **धातु** (tissues), leading to **धातुक्षय** and **ओजःक्षय**.
+    - **Features:** **निद्रानाश** (insomnia), **हृदि स्तम्भ** (precordial stiffness), **विष्टम्भ** (constipation/distension), **गौरव** (heaviness), **अरुचि** (anorexia), **अरति** (restlessness), **बलहानि** (loss of strength). *(Exact RS-7 MCQ!)*
 - **Examples:** **सन्निपात ज्वर**, **राजयक्ष्मा**, **पाक/विद्रधि** (suppuration/abscess), **कोथ** (gangrene).
 
 ### B. **ओजोदुष्टि लक्षण** (*सुश्रुत संहिता, सूत्रस्थान १५/२४*) `[MK]`
-1. **ओजोविस्रंस (Displacement):** **सन्धिविश्लेष** (joint laxity), **गात्रसाद** (malaise), **दोषच्यवन** (displacement of दोष), **क्रियासन्निरोध** (impaired functions).
-2. **ओजोव्यापद् (Vitiation):** **स्तब्धगुरुगात्रता** (stiff heavy limbs), **वातशोफ** (edema), **वर्णभेद** (discoloration), **ग्लानि, तन्द्रा, निद्रा**.
-3. **ओजःक्षय (Depletion):** **मूर्च्छा, मांसक्षय, मोह, प्रलाप, मरणम्**.
+- **Classical Reference (श्लोक):**
+  > विस्रंसो व्यापदः क्षयः इति त्रयो दोषजा ओजोविकाराः।
+  > सन्धिविश्लेषो गात्राणां सदनं दोषच्यवनं क्रियासन्निरोधश्च विस्रंसलक्षणम्॥
+  > स्तब्धगुरुगात्रता वातशोफो वर्णभेदो ग्लानिस्तन्द्रा निद्रा च व्यापल्लक्षणम्॥
+  > मूर्च्छा मांसक्षयो मोहः प्रलापो मरणमिति च क्षयलक्षणम्॥
+  > — *सुश्रुत संहिता, सूत्रस्थान १५/२४*
+  - **Exam Explanation:**
+    1. **ओजोविस्रंस (Displacement):** **सन्धिविश्लेष** (joint laxity), **गात्रसाद** (malaise), **दोषच्यवन** (displacement of दोष), **क्रियासन्निरोध** (impaired functions).
+    2. **ओजोव्यापद् (Vitiation):** **स्तब्धगुरुगात्रता** (stiff heavy limbs), **वातशोफ** (edema), **वर्णभेद** (discoloration), **ग्लानि, तन्द्रा, निद्रा**.
+    3. **ओजःक्षय (Depletion):** **मूर्च्छा, मांसक्षय, मोह, प्रलाप, मरणम्**.
 
 ### C. **असात्म्य – Immune Pathology** `[MK]`
 - **असात्म्य (Incompatibility / Hypersensitivity):** Unwholesome/incompatible response of the body to food, environment, or antigens (**आमाशय/रस-रक्त** reaction).

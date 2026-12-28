@@ -33,20 +33,27 @@
 - **परिभाषा (माधव निदान ६/१४):**
   > सूचीभिरिव गात्राणि तुद्यन्ते यस्य देहिनः।
   > विसूचीं तां विजानीयात् त्रिदोषाम्...॥
+  > — *माधव निदान ६/१४*
   - **Exam Explanation:** Pricking needle-like pain (**सूचीभिः निस्तुद्यते**) all over the body due to **अजीर्ण** and **वात-पित्त-कफ** aggravation, accompanied by **प्रचुर ऊर्ध्व-अधः वेग** (simultaneous profuse vomiting and watery diarrhoea). *(Exact RS-7 MCQ!)*
 - **लक्षण:** **मूर्च्छा, अतिसार, वमथु, पिपासा, शूल, भ्रम, उद्बेग, जृम्भा, दाह, वैवर्ण्य, कम्प, हृद्-शिरो रुक्**.
 - **उपद्रव:** **निद्रानाश, अरति, कम्प, मूत्राघात, विसंज्ञता**.
 - **साध्यासाध्यता:** **श्याव दन्त-ओष्ठ-नख, क्षीण संज्ञा, उपद्रव युक्त** = **असाध्य**.
 
 #### 2. **अलसक** (Paralytic Ileus / Acute Gastric Stasis)
-- **परिभाषा & सम्प्राप्ति (माधव निदान ६/१८):**
-  - Aggravated **कफ & वात** trap **आम** inside **आमाशय** (**न याति ऊर्ध्वं न चाधः** — neither vomited nor passed downward), causing severe stasis. *(Exact RS-7 MCQ: **आमाशय**!)*
+- **परिभाषा & सम्प्राप्ति (श्लोक):**
+  > न याति योऽधो न च याति चोर्ध्वमामाशयस्थः कुपितः कफाद्यैः।
+  > आलस्ययुक्तो हि स आलसः स्यात्...॥
+  > — *माधव निदान ६/१८*
+  - **Exam Explanation:** Aggravated **कफ & वात** trap **आम** inside **आमाशय** (**न याति ऊर्ध्वं न चाधः** — neither vomited nor passed downward), causing severe stasis. *(Exact RS-7 MCQ: **आमाशय**!)*
 - **लक्षण:** **कुक्षि-आध्मान, अतिशूल, वात-पुरीष अप्रवृत्ति, स्तब्धता, तृष्णा, उद्गार-निरोध**.
 - **दण्डालसक (Fatal Complication):** **आम** spreads systemically making the body rigid like a stick (**दण्डवत् स्तब्ध**); **असाध्य (वर्जनीय)**.
 
 #### 3. **विलम्बिका** (Severe Delayed Digestion)
-- **परिभाषा (अष्टाङ्ग हृदय सूत्र ८/२८):**
-  - **दुष्ट कफ-वात** obstruct **अन्नपचन** so severely that food remains undigested for a very long time (**विलम्बात् पाक**), without vomiting or diarrhoea; **कष्टसाध्य**.
+- **परिभाषा (श्लोक):**
+  > दुष्टस्तु भुक्तं कफमारुताभ्यां प्रवर्तते नोर्ध्वमधश्च यस्य।
+  > विलम्बिकां तां भृशदुश्चिकित्स्यामाचक्षते...॥
+  > — *अष्टाङ्ग हृदय, सूत्रस्थान ८/२८*
+  - **Exam Explanation:** **दुष्ट कफ-वात** obstruct **अन्नपचन** so severely that food remains undigested for a very long time (**विलम्बात् पाक**), without vomiting or diarrhoea; **कष्टसाध्य**.
 
 ---
 
