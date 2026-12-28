@@ -13,15 +13,19 @@
 
 ## 2. Definition, Uses & Sources of Vital Statistics (5-Mark SAQ)
 
-* **Definition:** Vital Statistics are the numerical records and analysis of vital events in a population — **births, deaths, marriages, divorces, fetal deaths, and morbidity** — used to measure community health status and plan healthcare services.
-* **Uses:** Measuring health status of a community, comparing health across regions/times, planning & evaluating national health programs, forecasting population growth.
+* **Definition:** Vital Statistics are the numerical records and systematic analysis of vital events in a human population — **births, deaths, marriages, divorces, fetal deaths, and morbidity** — used to measure community health status and plan healthcare services.
+* **Uses of Health/Vital Statistics:**
+  1. Measuring the health status of a community and identifying priority health problems.
+  2. Comparing health status across regions, nations, and time periods.
+  3. Planning, administering, and evaluating National Health Programmes.
+  4. Forecasting population growth and resource needs.
 
 ### Sources of Vital / Health Statistics in India
-1. **Population Census:** Total enumeration of the population conducted every **10 years** (since 1872/1881). Provides denominator data (age, sex, literacy, occupation).
-2. **Civil Registration System (CRS):** Continuous statutory registration of births & deaths under the **Registration of Births and Deaths Act, 1969** (mandatory reporting within **21 days**).
-3. **Sample Registration System (SRS):** Dual-record system (continuous enumeration + 6-monthly independent survey) providing reliable annual **Birth Rate, Death Rate, IMR, MMR** at national/state levels.
+1. **Population Census:** Complete enumeration of the population conducted every **10 years** (since 1872/1881) under the Census Act 1948. Provides denominator data (age, sex, literacy, occupation, housing).
+2. **Civil Registration System (CRS) — Registration of Births and Deaths Act, 1969:** Statutory, continuous registration of all births and deaths; mandatory reporting within **21 days** (delayed registration up to 30 days with late fee, >1 yr via Magistrate order).
+3. **Sample Registration System (SRS):** Dual-record system (continuous enumeration by local part-time enumerator + independent 6-monthly survey by supervisor) providing reliable annual **Birth Rate, Death Rate, IMR, MMR** at national/state levels.
 4. **Hospital & Health Centre Records:** Morbidity/mortality data (ICD-coded).
-5. **Notification of Diseases** & **National Surveys** (NFHS, NSSO).
+5. **Notification of Diseases** & **National Surveys** (NFHS, NSSO, DLHS).
 
 ---
 
@@ -31,8 +35,9 @@
 1. **Crude Death Rate (CDR):**
    $$\text{CDR} = \frac{\text{Number of deaths during the year}}{\text{Mid-year population}} \times 1,000$$
 2. **Specific Death Rate:** Deaths in a specific age, sex, or disease group per 1,000 of that specific group.
-3. **Case Fatality Rate (CFR):** $\frac{\text{Deaths from a specific disease}}{\text{Total diagnosed cases of that disease}} \times 100$ (measures virulence).
-4. **IMR & MMR:** *(See Topic 18 — MCH Care).*
+3. **Case Fatality Rate (CFR):** $\frac{\text{Deaths from a specific disease}}{\text{Total diagnosed cases of that disease}} \times 100$ (measures killing power/virulence).
+4. **Proportional Mortality Rate:** $\frac{\text{Deaths from a specific cause}}{\text{Total deaths in that year}} \times 100$.
+5. **IMR & MMR:** *(See Topic 18 — MCH Care).*
 
 ### B. Fertility Rates
 1. **Crude Birth Rate (CBR):**
@@ -41,7 +46,7 @@
 3. **Total Fertility Rate (TFR):** Average number of children a woman would bear if she passes through her reproductive years conforming to current age-specific fertility rates (*Replacement level = **2.1***).
 
 ### C. Morbidity Indicators
-* **Incidence Rate** (new cases), **Prevalence Rate** (total existing cases), **Notification Rate**, **OPD/IPD attendance rates**.
+* **Incidence Rate** (new cases), **Prevalence Rate** (total existing cases), **Notification Rate**, **OPD/IPD attendance rates**, **Disability-Adjusted Life Years (DALYs)**.
 
 ---
 

@@ -13,42 +13,45 @@
 
 ## 2. Definition & Classification of Disasters (5-Mark SAQ)
 
-* **WHO Definition of Disaster:** *"Any occurrence that causes damage, ecological disruption, loss of human life, deterioration of health and health services on a scale sufficient to warrant an extraordinary response from outside the affected community or area."*
-* **Types of Disasters:**
+* **WHO Definition:** *"Any occurrence that causes damage, ecological disruption, loss of human life, deterioration of health and health services on a scale sufficient to warrant an extraordinary response from outside the affected community or area."*
+* **Classification:**
   1. **Natural Disasters:**
      * *Meteorological:* Cyclones, hurricanes, heatwaves, cold waves, droughts.
      * *Topological:* Floods, landslides, avalanches.
      * *Tectonic:* Earthquakes, tsunamis, volcanic eruptions.
      * *Biological:* Epidemics/pandemics, locust swarms.
-  2. **Man-Made Disasters:** Industrial/chemical accidents (e.g., Bhopal Gas Tragedy 1984), nuclear/radiological leaks, stampedes, building collapses, transport accidents, armed conflicts/terrorism.
+  2. **Man-Made (Anthropogenic) Disasters:**
+     * Industrial/chemical leaks (e.g., Bhopal Gas Tragedy 1984 — Methyl Isocyanate), nuclear/radiological accidents (Chernobyl, Fukushima), stampedes, building collapses, rail/air crashes, wars/terrorism.
 
 ---
 
 ## 3. Disaster Management Cycle & Triage (5-Mark SAQ Core)
 
 ### A. Four Phases of Disaster Management Cycle
-1. **Mitigation (Pre-Disaster):** Long-term measures to reduce hazard risk (earthquake-resistant building codes, flood embankments, hazard zoning).
-2. **Preparedness (Pre-Disaster):** Early warning systems, emergency drills, stockpiling drugs/ORS/vaccines, training **NDRF/SDMA** teams.
-3. **Response (During Disaster):** **First priority = Safety & Rescue**, **Triage**, emergency medical care, safe shelter, food & safe water.
-4. **Recovery & Rehabilitation (Post-Disaster):** Restoring health services, sanitation, mental health counselling, rebuilding infrastructure.
+1. **Mitigation (Pre-Disaster):** Long-term structural & non-structural measures to reduce hazard impact (earthquake-resistant building codes, flood embankments, land-use zoning).
+2. **Preparedness (Pre-Disaster):** Early warning systems, evacuation plans, mock drills, stockpiling ORS/vaccines/essential drugs, training **NDMA / SDMA / NDRF** teams.
+3. **Response (During Disaster):** **First priority = Safety & Search/Rescue**, **Triage**, emergency medical stabilization, safe temporary shelters, clean water & food.
+4. **Recovery & Rehabilitation (Post-Disaster):** Restoring healthcare infrastructure, sanitation, livelihood, PTSD/mental health counselling, "Build Back Better".
 
 ### B. Triage (5-Mark SAQ!)
-Sorting casualties based on severity and survivability to maximize lives saved when resources are limited:
-* **Red (Priority 1 — Immediate):** Life-threatening, salvageable injuries (airway obstruction, tension pneumothorax, hemorrhagic shock).
-* **Yellow (Priority 2 — Urgent):** Serious but stable for a few hours (open fractures, moderate burns).
-* **Green (Priority 3 — Delayed / Walking Wounded):** Minor lacerations, sprains.
+Rapidly sorting mass casualties by clinical urgency and survivability to maximize lives saved when resources are overwhelmed:
+* **Red (Priority 1 — Immediate):** Life-threatening but salvageable (airway obstruction, tension pneumothorax, hemorrhagic shock).
+* **Yellow (Priority 2 — Urgent):** Serious injuries stable for a few hours (open fractures, moderate burns).
+* **Green (Priority 3 — Delayed / Walking Wounded):** Minor lacerations, sprains, abrasions.
 * **Black (Priority 4 — Expectant / Deceased):** Dead or moribund with unsurvivable injuries.
 
 ---
 
 ## 4. Health Effects, Epidemiologic Surveillance & Disease Control
 
-* **Health Effects:** Acute trauma/injuries, drowning, burns, hypothermia, acute respiratory infections, **outbreaks of water-borne & vector-borne diseases** (Cholera, Typhoid, Leptospirosis, Malaria, Dengue), malnutrition, PTSD/mental trauma.
+* **Health Effects:**
+  * *Immediate:* Crush injuries, drowning, burns, hypothermia, electrocution.
+  * *Delayed:* **Outbreaks of water-borne & vector-borne diseases** (Cholera, Typhoid, Hepatitis A/E, Leptospirosis, Malaria, Dengue), Acute Respiratory Infections (overcrowded camps), malnutrition, PTSD/depression.
 * **Epidemiologic Surveillance & Disease Control:**
-  1. Rapid health needs assessment & daily surveillance of epidemic-prone diseases (*diarrhea, measles, ARI*).
-  2. **Water & Sanitation:** Super-chlorination of water, temporary trench latrines, vector control (fogging, larvicides), safe disposal of dead bodies.
-  3. **Vaccination:** Measles (if coverage <90% in camps), Tetanus prophylaxis for wounds.
-  4. **Ayurvedic Support:** *धूपन* (fumigation of camps), *उष्ण-लघु-दीपनीय आहार*, *गुडूची/आमलकी* for immunity, *योग/प्राणायाम* for PTSD.
+  1. Rapid health assessment & daily syndromic surveillance (*acute watery diarrhea, fever with rash, ARI*).
+  2. **Water & Sanitation:** Super-chlorination of water (residual Cl₂ ≥0.7 mg/L), shallow/deep trench latrines, vector control (larvicides, fogging), prompt safe disposal of dead bodies.
+  3. **Vaccination:** Measles (if camp coverage <90%), Tetanus prophylaxis for contaminated wounds.
+  4. **Ayurvedic Support:** *धूपन* (fumigation of relief camps with *निम्ब-गुग्गुलु-वचा*), *उष्ण-लघु-दीपनीय आहार*, *गुडूची/आमलकी* for immunity, *प्राणायाम/शवासन* for PTSD.
 
 ---
 

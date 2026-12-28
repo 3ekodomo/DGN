@@ -19,8 +19,8 @@
 * **WHO Definition:** *"Primary Health Care is essential health care based on practical, scientifically sound and socially acceptable methods and technology made universally accessible to individuals and families in the community through their full participation and at a cost that the community and country can afford to maintain at every stage of their development in the spirit of self-reliance and self-determination."*
 
 ### A. 4 Principles of Primary Health Care
-1. **Equitable Distribution:** Health services shared equally by all people regardless of ability to pay, urban/rural divide.
-2. **Community Participation:** Involvement of individuals, families, and communities (**ASHA, Anganwadi, Village Health Sanitation & Nutrition Committee [VHSNC]**) in planning and delivery.
+1. **Equitable Distribution:** Health services shared equally by all people regardless of ability to pay, urban/rural divide, or social status.
+2. **Community Participation:** Active involvement of individuals, families, and communities (**ASHA, Anganwadi, Village Health Sanitation & Nutrition Committee [VHSNC]**) in planning and delivery.
 3. **Intersectoral Coordination:** Collaboration between health and related sectors (agriculture, animal husbandry, education, water supply, housing, social welfare).
 4. **Appropriate Technology:** Scientifically sound, adaptable to local needs, acceptable, and affordable (e.g., ORS, growth charts, *आयुर्वेद* home remedies).
 
@@ -40,15 +40,15 @@
 ## 3. Levels of Health Care & 3-Tier Rural Health Structure in India (10-Mark LAQ!)
 
 * **3 Levels of Health Care:**
-  1. **Primary Level:** First contact (*Sub-centre / Health & Wellness Centre, PHC*).
+  1. **Primary Level:** First contact (*Sub-centre / Ayushman Arogya Mandir, PHC*).
   2. **Secondary Level:** First referral unit (*CHC, Sub-district/District Hospital*).
   3. **Tertiary Level:** Specialized/super-specialty care (*Medical Colleges, AIIMS, Regional Institutes*).
 
 ### Three-Tier Rural Health Care Structure (IPHS Norms)
 | Level | Population Covered | Key Staff & Functions |
 | :--- | :--- | :--- |
-| **Village Level** | 1,000 | **ASHA** (*Accredited Social Health Activist* — 1 per 1,000), **Anganwadi Worker (AWW)** (ICDS, 1 per 400–800), Trained Dai / TBA |
-| **Sub-Centre (SC) / Ayushman Arogya Mandir** | **5,000** *(Plain)*<br>**3,000** *(Hilly/Tribal)* | Manned by **MPW (Female/ANM)** + **MPW (Male)** + **CHO** (under AB-HWC). MCH, immunization, family planning, minor ailments |
+| **Village Level** | 1,000 | **ASHA** (*Accredited Social Health Activist* — 1 per 1,000; links community to PHC, promotes institutional delivery, DOTS, ORS), **Anganwadi Worker (AWW)** (ICDS, 1 per 400–800), Trained Dai / TBA |
+| **Sub-Centre (SC) / Ayushman Arogya Mandir** | **5,000** *(Plain)*<br>**3,000** *(Hilly/Tribal)* | Manned by **MPW (Female/ANM)** + **MPW (Male)** + **CHO** (under AB-HWC). MCH, immunization, family planning, minor ailments, NCD screening |
 | **Primary Health Centre (PHC)** | **30,000** *(Plain)*<br>**20,000** *(Hilly/Tribal)* | 1st contact with **Medical Officer (MBBS/AYUSH)** + ~14–15 staff (Staff Nurses, Pharmacist, Lab Tech, LHV, Health Assistants). **4–6 beds**; 24×7 delivery, OPD, lab, national programs |
 | **Community Health Centre (CHC)** | **1,20,000** *(Plain)*<br>**80,000** *(Hilly/Tribal)* | **First Referral Unit (FRU)**; **30 beds**; **4 Specialists** (Medicine, Surgery, OBG, Pediatrics) + Dental + AYUSH; OT, X-ray, blood storage |
 
@@ -84,11 +84,7 @@
 - **Role of Ayurveda in Primary Health Care** *(Asked 3x: 3619 Sep-2026; 1262 Mar-2025; 3040 Feb-2020)*
 
 ### SAQ (5 Marks)
-- **Functions & Staff Pattern of PHC, Sub-Centre, CHC** *(Asked 16x)*
-- **ASHA Worker & Anganwadi Worker** *(Asked 10x)*
-- **Role of Ayurveda / AYUSH in Primary Health Care** *(Asked 9x)*
-- **Voluntary Health Agencies in India & NGOs** *(Asked 7x)*
-- **Alma-Ata Declaration, Principles & Elements of PHC** *(Asked 12x)*
+- **Functions & Staff Pattern of PHC, Sub-Centre, CHC, ASHA & Anganwadi Worker, Role of Ayurveda/AYUSH, Voluntary Health Agencies, Alma-Ata Declaration, Principles & Elements** *(Asked 83x)*
 
 ### MCQ (1 Mark)
 - Sub-centre manned by (*Multipurpose Worker / ANM* — `3619 Aug-2025`)

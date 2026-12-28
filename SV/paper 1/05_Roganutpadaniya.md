@@ -18,20 +18,20 @@
 > **वेगान्न धारयेद्वातविण्मूत्रक्षवतृट्क्षुधाम् ।**
 > **निद्राकासश्रमश्वासजृम्भाश्रुच्छर्दिरेतसाम् ॥**
 >
-> *Meaning:* One must never suppress the 13 natural physiological urges (**अधारणीय वेग**): flatus (*वात*), feces (*विट्/पुरीष*), urine (*मूत्र*), sneezing (*क्षवथु*), thirst (*तृष्णा*), hunger (*क्षुधा*), sleep (*निद्रा*), cough (*कास*), exertional dyspnoea (*श्रमश्वास*), yawning (*जृम्भा*), tears (*अश्रु*), vomiting (*छर्दि*), and semen (*रेतस्/शुक्र*).
+> *Meaning:* One must never suppress the 13 natural physiological urges (**अधारणीय वेग**): flatus (*वात*), feces (*विट्*), urine (*मूत्र*), sneezing (*क्षव*), thirst (*तृट्*), hunger (*क्षुधा*), sleep (*निद्रा*), cough (*कास*), exertional dyspnoea (*श्रमश्वास*), yawning (*जृम्भा*), tears (*अश्रु*), vomiting (*छर्दि*), and semen (*रेतस्*).
 
-> **Classical Shloka (*चरक संहिता, सूत्रस्थान ७/२७* — Core Principle):**
+> **Classical Shloka (*चरक संहिता, सूत्रस्थान ७/२७*):**
 > **धार्यान् धारयतो वेगान्, अधार्यान् न च धारयेत् ।**
 > **तथा रोगा न जायन्ते, जायन्तेऽन्यथा तु ते ॥**
 
-* **वेगधारण (Suppression of Natural Urges):** Suppressing any of the 13 *Adharaniya Vegas* obstructs **वात** (*अपान, उदान, प्राण, समान*) causing **उदावर्त** and systemic morbidity.
-* **वेगोदीरण (Forcible Initiation of Unarisen Urges):** Forcefully inducing urges when they have not naturally arisen (e.g., straining during defecation/micturition, using snuff powder to force sneezing, inducing vomiting unnecessarily). This also vitiates *Vata* and damages *Srotas* (e.g., hemorrhoids, prolapse, hernia).
+* **वेगधारण (Suppression):** Suppressing any of the 13 *Adharaniya Vegas* obstructs **वात** (*अपान, उदान, प्राण, समान*) → causes **उदावर्त** (reverse/abnormal movement of *Vata*) and systemic disease (*सर्वे रोगाः वेगसन्धारणात्*).
+* **वेगोदीरण (Forcible Initiation):** Forcefully inducing urges when they have not naturally arisen (e.g., straining during defecation/micturition, using snuffing powder to force sneezing, forcing vomiting). Causes *अपान/उदान वात* vitiation, mucosal trauma, hemorrhoids, rectal prolapse, and hernia (*चरक सू. ७/२६* — *"न वेगितोऽन्यकार्यः स्यान्नावेगी चापि न प्रवर्तयेत्"*).
 
 ---
 
 ## 3. १३ अधारणीय वेग: लक्षण एवं चिकित्सा (13 Adharaniya Vegas — 5/10-Mark Master Table)
 
-*(Based on चरक सू. ७/५–२५ & अष्टाङ्ग हृदय सू. ४/२–२०)*
+*(Comparative synthesis from चरक सू. ७/५–२५, सुश्रुत उ. ५५, & अष्टाङ्ग हृदय सू. ४/२–२०)*
 
 | # | अधारणीय वेग | वेगधारण जन्य व्याधि (Symptoms) | चिकित्सा सिद्धान्त (Management Principles) |
 | :-: | :--- | :--- | :--- |
@@ -55,18 +55,18 @@
 
 ---
 
-## 4. धारणीय वेग (Dharaniya Vegas — Suppressible Mental & Ethical Urges)
+## 4. धारणीय वेग (Dharaniya Vegas — Suppressible Mental, Verbal & Physical Urges)
 
 > **Classical Shloka (*चरक संहिता, सूत्रस्थान ७/२६–३०* & *अष्टाङ्ग हृदय सू. ४/२४*):**
 > **इमांस्तु धारयेद्वेगान् हितार्थी प्रेत्य चेह च ।**
 > **लोभेष्याद्वेषमात्सर्यरागादीनां जितेन्द्रियः ॥**
 
-### Three Categories of Dharaniya Vegas (5-Mark SAQ)
-1. **मानसिक वेग (Mental Urges):** *लोभ* (greed), *ईर्ष्या* (jealousy), *द्वेष* (hatred), *मात्सर्य* (malice), *राग* (excessive attachment), *भय* (fear), *क्रोध* (anger), *शोक* (grief), *मोह* (delusion), *मान* (arrogance).
+### Three Categories of Dharaniya Vegas (5-Mark SAQ!)
+1. **मानसिक वेग (Mental Urges):** *लोभ* (greed), *ईर्ष्या* (jealousy), *द्वेष* (hatred), *मात्सर्य* (malice), *राग* (attachment), *भय* (fear), *क्रोध* (anger), *शोक* (grief), *मोह* (delusion), *मान* (pride).
 2. **वाचिक वेग (Verbal Urges):** *परुष वचन* (harsh speech), *अतिमात्र* (excessive talking), *सूचक* (backbiting), *अनृत* (lying), *अकालयुक्त* (untimely speech).
 3. **कायिक वेग (Physical Urges):** *परपीडा* (harming others), *स्त्रीभोग* (illicit sexual conduct), *स्तेय* (stealing), *हिंसा* (violence).
 
-* **Role in Mental Health:** Controlling *Dharaniya Vegas* prevents **प्रज्ञापराध**, calms *रजो-तमो दोष*, strengthens **सत्त्वगुण**, and prevents psychosomatic disorders (*ज्वर, कामला, शोकज अतिसार, उन्माद, अपस्मार*).
+* **Importance in Mental Health:** Controlling *Dharaniya Vegas* prevents **प्रज्ञापराध**, pacifies *रजो-तमस्*, strengthens **सत्त्वगुण**, and prevents psychosomatic disorders (*ज्वर, कामला, शोकज अतिसार, उन्माद, अपस्मार*).
 
 ---
 
@@ -83,5 +83,5 @@
 - **Chhardi / Jrimbha / Kasa / Kshavathu Vega Dharana** *(Asked 3x: 1261 Mar-2025; 3039 Mar-2024, Sep-2025)*
 
 ### MCQ (1 Mark)
-- Which is included in *Adharaniya Vega*? (*Jrumbha* — `3618 Mar-2026`)
-- *Pratishyaya, Shiroruja* are caused by dharana of which Vega? (*Purisha / Kshavathu* — `3618 Sep-2026`)
+- Included in *Adharaniya Vega*: (*Jrumbha* — `3618 Mar-2026`)
+- *Pratishyaya, Shiroruja* caused by dharana of: (*Purisha / Kshavathu* — `3618 Sep-2026`)

@@ -11,8 +11,8 @@
 
 ## 2. Evolution of National Health Policy in India
 
-1. **NHP 1983:** First NHP; inspired by **Alma-Ata Declaration (1978)**; aimed at universal Primary Health Care by 2000 AD, expanding rural Sub-Centres/PHCs, and community participation.
-2. **NHP 2002:** Focused on strengthening public health infrastructure, decentralization through Panchayati Raj, increasing public health expenditure, and disease eradication (Polio, Leprosy, Kala-azar).
+1. **NHP 1983:** India's first National Health Policy; inspired by the **Alma-Ata Declaration (1978)**; focused on universal **Primary Health Care** by 2000 AD, expanding rural Sub-Centres/PHCs, and community participation.
+2. **NHP 2002:** Focused on decentralizing public health through Panchayati Raj Institutions (PRIs), increasing public health expenditure (to 2% of GDP), and eradicating Polio, Leprosy, and Kala-azar.
 3. **NHP 2017 (Current Policy — High-Yield!):**
    * **Core Goal:** Attainment of the highest possible level of health and well-being for all at all ages through a **preventive and promotive health care orientation** in all developmental policies, and **universal access to good quality health care** without financial hardship.
 
@@ -32,21 +32,22 @@
 | **Public Health Expenditure** | Increase to **2.5% of GDP** | **2025** |
 | **Disease Elimination** | Kala-azar (2017), Lymphatic Filariasis (2017), Leprosy (2018), **TB Elimination (2025)** | |
 | **Premature Mortality from NCDs** | Reduce by **25%** (CVD, Cancer, Diabetes, Chronic Resp.) | **2025** |
+| **Access to Safe Water & Sanitation** | **100%** households (Swachh Bharat) | **2020** |
 
 ### B. Key Strategic Shifts in NHP 2017
-* Shift from "sick-care" to **"wellness"** (*Health & Wellness Centres*).
-* Emphasis on **Primary Health Care** (2/3rd of health budget allocated to primary care).
-* Free drugs, diagnostics, and emergency care in public hospitals.
-* Strengthening **Digital Health** (National Digital Health Authority → ABDM).
+* Shift from "sick-care" to **"wellness"** (*Health & Wellness Centres / Ayushman Arogya Mandirs*).
+* Prioritizes **Primary Health Care** (allocating **2/3rd** of health budget to primary care).
+* Free essential drugs, diagnostics, and emergency care in all public hospitals.
+* Strengthening **Digital Health** (National Digital Health Authority → **ABDM**).
 
 ---
 
 ## 4. Scope & Role of Ayurveda (AYUSH) in NHP 2017 (`MK`)
 
-1. **Mainstreaming of AYUSH:** Co-location of AYUSH facilities in at least **50% of PHCs, 70% of CHCs, and 100% of District Hospitals** to provide pluralistic healthcare choices.
-2. **Preventive & Promotive Wellness:** Integrating **Yoga** and **Ayurveda** (*दिनचर्या, ऋतुचर्या, आहार, स्वस्थवृत्त*) into schools, workplaces, and **Health & Wellness Centres (Ayushman Arogya Mandirs)**.
+1. **Mainstreaming of AYUSH:** Co-location of AYUSH facilities in at least **50% of PHCs, 70% of CHCs, and 100% of District Hospitals** to ensure pluralistic healthcare choices.
+2. **Preventive & Promotive Wellness:** Integrating **Yoga** and **Ayurveda** (*दिनचर्या, ऋतुचर्या, आहार, स्वस्थवृत्त*) into schools, workplaces, and **Health & Wellness Centres**.
 3. **NCD & Geriatric Care:** Deploying *रसायन*, *पञ्चकर्म*, and *योग* for chronic lifestyle disorders (DM, HTN, Obesity, Osteoarthritis).
-4. **Standardization & Research:** Validating AYUSH remedies, strengthening **Pharmacopoeia** & **GMP**, and creating an integrated referral network between AYUSH and modern medicine.
+4. **Standardization & Research:** Validating AYUSH remedies, strengthening **Pharmacopoeia** & **GMP**, and establishing an integrated cross-referral network between AYUSH and modern medicine.
 
 ---
 

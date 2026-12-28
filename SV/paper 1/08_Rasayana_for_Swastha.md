@@ -15,70 +15,77 @@
 
 ## 2. Definition, Nirukti & Benefits of Rasayana (5-Mark SAQ Core)
 
-### A. Nirukti & Definition
+### A. Nirukti & Classical Definitions
+* **निरुक्ति:** **रस + अयन** (*रसस्य अयनम्*) — That which optimizes the formation, circulation, and nourishment of **रस धातु** and all subsequent *सप्तधातुs*.
+
 > **Classical Shloka (*चरक संहिता, चिकित्सास्थान १/१/७–८*):**
 > **दीर्घमायुः स्मृतिं मेधामारोग्यं तरुणं वयः ।**
 > **प्रभावर्णस्वरौदार्यं देहेन्द्रियबलं परम् ॥**
 > **वाक्सिद्धिं प्रणतिं कान्तिं लभते ना रसायनात् ।**
 > **लाभोपायो हि शस्तानां रसादीनां रसायनम् ॥**
->
-> *Meaning:* That which facilitates the attainment of optimum quality of **रस** and subsequent *धातुs* (**लाभोपायो हि शस्तानां रसादीनां रसायनम्**) is called **रसायन**. It bestows longevity (*दीर्घायुः*), memory (*स्मृति*), intellect (*मेधा*), freedom from disease (*आरोग्य*), youthful vigor (*तरुण वयः*), lustre (*प्रभा*), complexion (*वर्ण*), resonant voice (*स्वरौदार्य*), supreme physical and sensory strength (*देहेन्द्रियबल*), eloquence (*वाक्सिद्धि*), and radiance (*कान्ति*).
 
 > **आचार्य सुश्रुत (*सुश्रुत संहिता, सूत्रस्थान १/७*):**
 > **रसायनतन्त्रं नाम वयःस्थापनमायुर्मेधाबलकरं रोगापहरणसमर्थं च ॥**
 
 > **आचार्य शार्ङ्गधर (*शार्ङ्गधर संहिता, पूर्वखण्ड ४/१३*):**
 > **रसायनं च तज्ज्ञेयं यज्जराव्याधिनाशनम् ।**
-> *(e.g., **अमृता [गुडूची], रुदन्ती, गुग्गुलु, हरीतकी**).*
+> *(Examples: **अमृता [गुडूची], रुदन्ती, गुग्गुलु, हरीतकी**).*
+
+### B. 11 Classical Benefits of Rasayana (*रसायन फलश्रुति*)
+1. *दीर्घायुः* (Longevity) | 2. *स्मृति* (Memory) | 3. *मेधा* (Intellect) | 4. *आरोग्य* (Health) | 5. *तरुण वयः* (Youthfulness / anti-aging) | 6. *प्रभा* (Lustre) | 7. *वर्ण* (Complexion) | 8. *स्वरौदार्य* (Resonant voice) | 9. *देहेन्द्रियबलं परम्* (Supreme physical & sensory strength) | 10. *वाक्सिद्धि* (Eloquence/truthful speech) | 11. *कान्ति & प्रणति* (Radiance & humility).
 
 ---
 
 ## 3. Classification of Rasayana with Examples (5-Mark SAQ)
 
 ### 1. According to प्रयोजन / उद्देश्य (Purpose — *सुश्रुत/डलहण*)
-* **काम्य रसायन** (Promotive in healthy):
-  * *प्राणकाम्य* (longevity — *च्यवनप्राश, ब्रह्मरसायन*)
-  * *मेध्यकाम्य* (intellect — *ब्राह्मी, मण्डूकपर्णी, शङ्खपुष्पी, यष्टिमधु, गुडूची*)
-  * *श्रीकाम्य* (lustre/prosperity — *आमलकी, कुङ्कुम*)
-* **नैमित्तिक रसायन** (Disease-specific): *शिलाजीत* (प्रमेह), *भल्लातक* (कुष्ठ/अर्श), *तुवरक* (कुष्ठ), *पिप्पली वर्धमान* (कास/श्वास/प्लीहा).
+* **काम्य रसायन** (Health-promotive in healthy):
+  * *प्राणकाम्य* (Vitality/longevity): *च्यवनप्राश, ब्रह्मरसायन, आमलकी*.
+  * *मेध्यकाम्य* (Intellect — *मेध्य रसायन चतुष्क*, *चरक चि. १/३/३०*):
+    > **मण्डूकपर्ण्याः स्वरसः प्रयोज्यः क्षीरेण यष्टीमधुकस्य चूर्णम् ।**
+    > **रसो गुडूच्यास्तु समूलपुष्प्याः कल्कः प्रयोज्यः खलु शङ्खपुष्प्याः ॥**
+    *(1. **मण्डूकपर्णी** स्वरस, 2. **यष्टिमधु** चूर्ण + क्षीर, 3. **गुडूची** स्वरस, 4. **शङ्खपुष्पी** कल्क).*
+  * *श्रीकाम्य* (Complexion/beauty): *आमलकी, कुङ्कुम, मञ्जिष्ठा*.
+* **नैमित्तिक रसायन** (Disease-specific): *शिलाजीत* (प्रमेह), *भल्लातक / तुवरक* (कुष्ठ), *पिप्पली वर्धमान* (श्वास-कास-प्लीहा), *लशुन* (वातव्याधि).
 * **अजस्रिक रसायन** (Daily dietary): *नित्य क्षीर-घृत सेवन*.
 
 ### 2. According to प्रयोग विधि (Method of Administration — *चरक चि. १/१/१६*)
-| Feature | कुटीप्रावेशिक रसायन | वातातापक रसायन |
+| Parameter | कुटीप्रावेशिक रसायन | वातातापक रसायन |
 | :--- | :--- | :--- |
-| **Setting** | Strict indoor confinement in a specially built, tri-walled, wind-free *कुटी* | Open-air, routine daily life (*वातातप* = exposed to wind & sun) |
-| **Eligibility** | Wealthy, disciplined, free from duties, able to undergo full *पञ्चकर्म* first | Busy/working individuals, general public |
-| **Potency & Safety** | Extremely potent, rapid rejuvenation | Mild, safe, convenient for all |
-| **Examples** | *ब्राह्म रसायन, च्यवनप्राश* (strict regimen) | *आमलकी रसायन, त्रिफला, अश्वगन्धा, शिलाजीत* |
+| **Environment** | Strict indoor confinement in a specially constructed, tri-walled, wind-free, auspicious **कुटी** | Open-air, normal daily routine (*वातातप* = exposed to wind & sun) |
+| **Pre-requisite** | Mandatory **पञ्चकर्म शोधन** (*वमन, विरेचन, बस्ति*) + *संसर्जन क्रम* | Optional; suitable for general public |
+| **Eligibility** | Kings/wealthy, self-controlled, free from social duties | Working individuals, elderly, general population |
+| **Examples** | *ब्रह्म रसायन, च्यवनप्राश* (classical protocol) | *आमलकी रसायन, त्रिफला, अश्वगन्धा, शिलाजीत* |
 
 ### 3. According to द्रव्य / आचार
-* **औषध रसायन** (Drug-based) | **आहार रसायन** (*क्षीर, घृत*) | **आचार रसायन** (Ethical/behavioral — *चरक चि. १/४/३०–३५*).
+* **औषध रसायन** (Herbal/mineral) | **आहार रसायन** (*क्षीर, घृत, षष्टिक-शालि*) | **आचार रसायन** (Ethical/behavioral — *चरक चि. १/४/३०–३५*).
 
 ---
 
 ## 4. ऊर्जस्कर रसायन (Urjaskara Rasayanas) by Age & Occupation (`MK`)
 
-* **ऊर्जस्कर (Health-Promotive):** Therapies meant for the healthy (*स्वस्थस्य ऊर्जस्करम्*) — comprises **रसायन** and **वाजीकरण**.
-* **Age-Wise Selection (*वाग्भट / शार्ङ्गधर दशकीय ह्रास*):**
-  * **बाल्य (Childhood — *बल-मेधा*):** *स्वर्णप्राशन, ब्राह्मी, वचा, शङ्खपुष्पी*.
+* **ऊर्जस्कर:** Therapies meant for healthy individuals (*स्वस्थस्य ऊर्जस्करम्*) — comprises **रसायन** and **वाजीकरण**.
+* **Age-Wise Selection (*शार्ङ्गधर दशकीय ह्रास*):**
+  * **बाल्य (Childhood — *बल-मेधा-वृद्धि*):** *स्वर्णप्राशन, ब्राह्मी, वचा, शङ्खपुष्पी*.
   * **मध्यम (Youth/Middle Age — *ओजस्-शुक्र-प्रभा*):** *च्यवनप्राश, अश्वगन्धा, शतावरी, आमलकी*.
-  * **वृद्ध (Old Age — *जराहर / धातुक्षय*):** *हरितकी, गुडूची, बला, शिलाजीत, पिप्पली*.
+  * **वृद्ध (Old Age — *जराहर / वात-प्रशमन*):** *हरितकी, गुडूची, बला, शिलाजीत, पिप्पली*.
 * **Occupation/Activity-Wise:**
-  * **Mental/Intellectual Workers (Students, IT):** *मेध्य रसायन* (*ब्राह्मी, मण्डूकपर्णी, शङ्खपुष्पी, यष्टिमधु*).
+  * **Intellectuals / Students / IT:** *मेध्य रसायन* (*ब्राह्मी, मण्डूकपर्णी, शङ्खपुष्पी, यष्टिमधु*).
   * **Physical Laborers / Athletes:** *बल्य-बृंहण रसायन* (*अश्वगन्धा, बला, क्षीर-घृत, च्यवनप्राश*).
-  * **Geriatric / Shift Workers:** *त्रिफला, आमलकी, गुडूची*.
+  * **Shift Workers / Elderly:** *त्रिफला, आमलकी, गुडूची*.
 
 ---
 
 ## 5. Antioxidant, Immunomodulatory Effects & Lifestyle Counselling (`NK`)
 
-* **Immunomodulatory & Antioxidant Mechanisms (Research Updates):**
-  * *Withania somnifera* (अश्वगन्धा): Enhances NK-cell activity, Th1 cytokine profile, reduces cortisol and oxidative stress (SOD, Catalase, GPx).
-  * *Emblica officinalis* (आमलकी / *च्यवनप्राश*): Rich in vitamin C, ellagic acid, gallic acid; potent free-radical scavenger and macrophage activator.
-  * *Tinospora cordifolia* (गुडूची): Activates macrophages, boosts IgG, exhibits adaptogenic and anti-inflammatory effects.
+* **Research-Backed Mechanisms:**
+  * *Withania somnifera* (अश्वगन्धा): Boosts NK-cell activity, Th1 cytokines, lowers serum cortisol, upregulates SOD & Catalase.
+  * *Emblica officinalis* (आमलकी / *च्यवनप्राश*): High polyphenol/Vit-C antioxidant capacity, macrophage activation, hepatoprotection.
+  * *Tinospora cordifolia* (गुडूची): Synergistic macrophage & T-lymphocyte activation, adaptogenic stress resilience.
+  * *Bacopa monnieri* (ब्राह्मी): Bacosides A & B enhance synaptic plasticity and reduce lipid peroxidation in hippocampus.
 * **Lifestyle Counselling Methods:**
-  * **5A's Framework:** *Ask, Advise, Assess, Assist, Arrange*.
-  * **Motivational Interviewing (MI)** & **SATTVA** (integrating *दिनचर्या, ऋतुचर्या, आहार, योग, आचार रसायन*).
+  * **5A's Model:** *Ask* (habits), *Advise* (clear personalized guidance), *Assess* (readiness to change), *Assist* (goal-setting + *दिनचर्या/आहार* plan), *Arrange* (follow-up).
+  * **Motivational Interviewing (MI):** Empathetic, non-judgmental counselling to resolve ambivalence and sustain behavioral change.
 
 ---
 

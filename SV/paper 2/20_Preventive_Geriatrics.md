@@ -16,24 +16,24 @@
 * **Geriatrics:** Branch of medicine dealing with health, diseases, and social care of older adults (≥60 years in India — *Senior Citizens*).
 
 ### A. Major Health Problems of the Elderly
-1. **Degenerative & Musculoskeletal:** Osteoarthritis (*सन्धिगत वात*), Osteoporosis (*अस्थिक्षय*), Sarcopenia, Cervical/Lumbar spondylosis, increased risk of falls & fractures.
+1. **Degenerative & Musculoskeletal:** Osteoarthritis (*सन्धिगत वात*), Osteoporosis (*अस्थिक्षय*), Sarcopenia (muscle loss), Cervical/Lumbar spondylosis, increased risk of falls & hip/wrist fractures.
 2. **Cardiovascular & Metabolic:** Hypertension, Coronary Artery Disease (CAD), Stroke, Type 2 Diabetes Mellitus, Dyslipidemia.
-3. **Sensory Impairments:** Cataract (*तिमिर/काच*), Glaucoma, Presbyopia, Presbycusis (age-related hearing loss).
-4. **Neurological & Psychological:** Dementia / Alzheimer's disease, Parkinson's disease, Depression, Loneliness, Insomnia (*अनिद्रा*).
-5. **Respiratory & Genitourinary:** COPD, Benign Prostatic Hyperplasia (BPH — *अष्ठीला*), Urinary incontinence, Constipation.
-6. **Social & Economic:** Loss of income, dependency, neglect/elder abuse.
+3. **Sensory Impairments:** Cataract (*तिमिर/काच*), Glaucoma, Presbyopia, Presbycusis (age-related sensorineural hearing loss).
+4. **Neurological & Psychological:** Dementia / Alzheimer's disease, Parkinson's disease (*कम्पवात*), Depression, Loneliness, Insomnia (*अनिद्रा*).
+5. **Respiratory & Genitourinary:** COPD, Benign Prostatic Hyperplasia (BPH — *अष्ठीला*), Urinary incontinence, Chronic constipation.
+6. **Social & Economic:** Loss of income after retirement, dependency, neglect/elder abuse.
 
 ### B. Prevention & Control Measures
-* **Primary Prevention:** Healthy diet (high fiber, Ca/Vit D, low salt/sugar), regular mild exercise (*व्यायाम*, walking, *योगासन*), avoiding tobacco/alcohol, annual **Influenza & Pneumococcal vaccination**.
-* **Secondary Prevention:** Periodic screening for BP, blood sugar, lipid profile, vision, hearing, cancer (cervix/breast/prostate).
-* **Tertiary Prevention:** Physiotherapy, assistive devices (spectacles, hearing aids, walking sticks), geriatric clubs, **National Programme for Health Care of the Elderly (NPHCE)** & **Maintenance and Welfare of Parents and Senior Citizens Act, 2007**.
+* **Primary Prevention:** Nutrient-dense balanced diet (adequate protein, Ca/Vit D, high fiber, low salt/sugar), regular mild exercise (*व्यायाम*, brisk walking, *योगासन*), smoking/alcohol cessation, annual **Influenza & Pneumococcal vaccination**.
+* **Secondary Prevention:** Periodic screening for BP, blood sugar, lipid profile, vision, hearing, osteoporosis (DEXA), and cancers (cervix/breast/prostate).
+* **Tertiary Prevention:** Physiotherapy, assistive devices (spectacles, hearing aids, walkers), geriatric day-care clubs, **National Programme for Health Care of the Elderly (NPHCE)** & **Maintenance and Welfare of Parents and Senior Citizens Act, 2007**.
 
 ---
 
 ## 3. Lifestyle, Healthy Aging & Role of Rasayana (5-Mark SAQ + Shlokas)
 
 ### A. Ayurvedic View of Aging (*जरा*)
-* Old age (*वृद्धावस्था*, >60/70 yrs) is naturally **वात-प्रधान** (*वृद्धे वातप्रकोपः*), characterized by progressive *धातुक्षय, बलहानि, इन्द्रियदौर्बल्य,* and *स्मृति-मेधा क्षय* (*शार्ङ्गधर* — *दशकीय ह्रास*).
+* Old age (*वृद्धावस्था*, >60/70 yrs) is naturally **वात-प्रधान** (*वृद्धे वातप्रकोपः*), characterized by progressive *धातुक्षय, बलहानि, इन्द्रियदौर्बल्य,* and *स्मृति-मेधा क्षय* (*शार्ङ्गधर दशकीय ह्रास* — loss of *मेधा* in 5th decade, *त्वक्* in 6th, *दृष्टि* in 7th, *शुक्र* in 8th, *विक्रम* in 9th, *बुद्धि* in 10th).
 
 > **Classical Shloka (*चरक संहिता, चिकित्सास्थान १/१/७*):**
 > **दीर्घमायुः स्मृतिं मेधामारोग्यं तरुणं वयः ।**
@@ -42,8 +42,8 @@
 
 ### B. Role of Rasayana & Lifestyle in Preventive Geriatrics
 1. **औषध रसायन (Rejuvenating Herbs):**
-   * **आमलकी / च्यवनप्राश:** Rich antioxidant, prevents cellular senescence & *धातुक्षय*.
-   * **अश्वगन्धा & बला:** Combats sarcopenia, improves muscle strength, relieves *वात*.
+   * **आमलकी / च्यवनप्राश:** Potent antioxidant, prevents cellular senescence & *धातुक्षय*.
+   * **अश्वगन्धा & बला:** Combats sarcopenia, improves muscle strength, pacifies *वात*.
    * **गुडूची & शिलाजीत:** Immunomodulatory, glycemic & metabolic balance.
    * **ब्राह्मी, मण्डूकपर्णी, शङ्खपुष्पी (*मेध्य रसायन*):** Prevents cognitive decline & dementia.
    * **हरितकी / त्रिफला:** Prevents chronic constipation (*मलावष्टम्भ*) and preserves vision.

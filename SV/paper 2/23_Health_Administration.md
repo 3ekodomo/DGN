@@ -11,30 +11,30 @@
 
 ## 2. Three-Tier Health Administration in India (5/10-Mark Core!)
 
-Health is primarily a **State Subject** under the Indian Constitution (State List), while Central Government handles international quarantine, medical education standards, national programs, and central institutions (Concurrent/Union List).
+Under the Indian Constitution, **Public Health & Sanitation** is primarily a **State Subject** (State List), while international quarantine, medical education standards, national programs, food adulteration, and population control fall under the **Union / Concurrent Lists**. Health administration operates through **3 main links**: **Central**, **State**, and **Local/Peripheral (District & Village)** levels.
 
 ### 1. Central Level Health Administration
-* **Ministry of Health & Family Welfare (MoHFW):** Headed by Union Cabinet Minister; comprises 2 departments:
-  * *Department of Health & Family Welfare*
-  * *Department of Health Research (DHR / ICMR)*
-* **Directorate General of Health Services (DGHS):** Principal technical advisor to Union Government (Public Health, Medical Care, Medical Education).
-* **Central Council of Health & Family Welfare:** Coordinates between Centre and States.
-* **Ministry of AYUSH (Est. 2014):** Dedicated ministry for **Ayurveda, Yoga & Naturopathy, Unani, Siddha, Sowa-Rigpa, Homoeopathy**; oversees **NCISM**, **NCH**, **CCRAS**, **All India Institute of Ayurveda (AIIA)**, and **National AYUSH Mission (NAM)**.
+* **Ministry of Health & Family Welfare (MoHFW):** Headed by the Union Cabinet Minister; comprises 2 departments:
+  * *Department of Health & Family Welfare* (policies, NHM, national programs, CGHS).
+  * *Department of Health Research (DHR / ICMR)* (biomedical research).
+* **Directorate General of Health Services (DGHS):** Principal technical advisor to Union Government (3 divisions: Public Health, Medical Care & Hospitals, Medical Education).
+* **Central Council of Health & Family Welfare:** Statutory body (chaired by Union Health Minister with all State Health Ministers) coordinating Centre–State health policies.
+* **Ministry of AYUSH (Est. Nov 2014):** Dedicated ministry for **Ayurveda, Yoga & Naturopathy, Unani, Siddha, Sowa-Rigpa, Homoeopathy**; regulates education via **NCISM** & **NCH**, research via **CCRAS/CCRYN/CCRI**, national institutes (**AIIA, ITRA, NIA**), and implements **National AYUSH Mission (NAM)**.
 
 ### 2. State Level Health Administration
 * **State Ministry of Health & Family Welfare:** Headed by State Health Minister & Health Secretary (IAS).
-* **State Directorate of Health Services:** Headed by **Director of Health Services (DHS)** / Director of Medical Education (DME).
-* **State Directorate of AYUSH:** Manages State Ayurvedic/AYUSH colleges, district AYUSH hospitals, and dispensaries.
+* **State Directorate of Health Services:** Headed by **Director of Health Services (DHS)** (public health, PHCs, CHCs, district hospitals) and **Director of Medical Education (DME)** (medical colleges).
+* **State Directorate of AYUSH:** Manages State Ayurvedic/AYUSH colleges, district AYUSH hospitals, dispensaries, and AYUSH-HWCs.
 
 ### 3. District Level Health Administration
 * **District Collector / District Magistrate:** Administrative head of the district.
-* **Chief Medical & Health Officer (CMHO) / District Health Officer (DHO):** Heads public health, primary health care, immunization, and national programs at District Hospital, CHCs, PHCs, and Sub-centres.
-* **District AYUSH Officer (DAO):** Supervises AYUSH dispensaries, co-located AYUSH wings, and AYUSH-HWCs.
-* **Zilla Parishad:** District-level Panchayati Raj body overseeing rural health & sanitation.
+* **Chief Medical & Health Officer (CMHO) / District Health Officer (DHO):** Heads public health, primary health care, immunization, epidemic control, and national programs across District Hospital, CHCs, PHCs, and Sub-centres.
+* **District AYUSH Officer (DAO):** Supervises AYUSH dispensaries, co-located AYUSH wings, and AYUSH Health & Wellness Centres.
+* **Zilla Parishad:** District-level Panchayati Raj body overseeing rural health, drinking water, and sanitation.
 
 ### 4. Block & Village Level (Panchayati Raj — 3-Tier Local Self-Government)
-* **Block Level:** **Panchayat Samiti** + **Block Medical Officer (BMO)** at CHC/Block PHC.
-* **Village Level:** **Gram Panchayat** + **Village Health Sanitation & Nutrition Committee (VHSNC)** + **ASHA**, **Anganwadi Worker (AWW)**, and **MPW (Sub-Centre)**.
+* **Block Level (1,00,000 pop.):** **Panchayat Samiti** + **Block Medical Officer (BMO)** at CHC/Block PHC.
+* **Village Level (1,000–5,000 pop.):** **Gram Panchayat** + **Village Health Sanitation & Nutrition Committee (VHSNC)** + **ASHA**, **Anganwadi Worker (AWW)**, and **MPW (Sub-Centre)**.
 
 ---
 
